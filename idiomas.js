@@ -1,6 +1,7 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Dano +1,75%`,`Damage +1.75%`,`Daño +1,75%`],
 [`Dá para usar a Linear duas vezes seguidas, mas a recarga fica 1,5 vez maior.`,`You can use Linear twice in a row, but its cooldown is 1.5 times as long.`,`Puedes usar Linear dos veces seguidas, pero su recarga es 1,5 veces más larga.`],[`A Blast aplica queimadura ao acertar.`,`Blast applies burn on hit.`,`Blast aplica quemadura al acertar.`],[`Duração do sangramento +10,5%`,`Bleed duration +10.5%`,`Duración del sangrado +10,5%`],
 [`Dá para usar a Stonespray duas vezes seguidas, mas a recarga fica 1,5 vez maior.`,`You can use Stonespray twice in a row, but its cooldown is 1.5 times as long.`,`Puedes usar Stonespray dos veces seguidas, pero su recarga es 1,5 veces más larga.`],[`Chegue ao Andar 2 para subir o rank. Vende por 460 Col.`,`Reach Floor 2 to rank it up. Sells for 460 Col.`,`Llega al Piso 2 para subirle el rango. Se vende por 460 Col.`],
 [`Lançado`,`Released`,`Lanzado`],[`em 11/12/2026`,`on 12/11/2026`,`el 11/12/2026`],
