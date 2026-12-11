@@ -1,6 +1,9 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+ [`Mapa do Andar 3`,`Floor 3 map`,`Mapa del Piso 3`],
+ [`Mapa do Andar 3 com o nome de cada lugar`,`Floor 3 map with the name of each place`,`Mapa del Piso 3 con el nombre de cada lugar`],
+ [`O labirinto fica bem no meio. O Teleport Gate fica ao sul, <b>Kales'Oh</b> a oeste e <b>Lyusula</b> a leste.`,`The labyrinth is right in the middle. The Teleport Gate is in the south, <b>Kales'Oh</b> in the west and <b>Lyusula</b> in the east.`,`El laberinto está justo en el centro. El Teleport Gate está al sur, <b>Kales'Oh</b> al oeste y <b>Lyusula</b> al este.`],
  [`Lançamento completo em`,`Full release in`,`Lanzamiento completo en`],
  [`horas`,`hours`,`horas`],
  [`minutos`,`minutes`,`minutos`],

@@ -562,7 +562,7 @@ main [hidden]{display:none!important}
 .ti{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--h)}
 /* tela inicial */
 #home{display:grid;gap:26px}
-.hero{padding-bottom:26px}.hnow{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:14px}.hnow .alert{margin:0;padding:16px 18px;border-radius:14px;font-size:16px}
+.hero{padding-bottom:26px}.mapa{display:grid;grid-template-columns:minmax(0,496px) minmax(0,1fr);gap:18px;align-items:start;margin-top:14px}.mapa img{display:block;width:100%;height:auto;border-radius:12px}.mapa .tags{margin-top:10px}@media(max-width:760px){.mapa{grid-template-columns:minmax(0,1fr)}}.hnow{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:14px}.hnow .alert{margin:0;padding:16px 18px;border-radius:14px;font-size:16px}
 #hcod{display:grid;gap:8px;align-content:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}#hcod h3{font-size:17px}#hcod>a{font-size:14px;justify-self:start}
 .hcl{display:flex;align-items:center;gap:10px}.hcl b{font-size:21px;letter-spacing:.06em;color:var(--acck)}.hcl span{flex:1;font-size:14px;color:var(--mut)}
 #hgr{display:grid;gap:26px}.hg h2{display:flex;align-items:center;gap:11px;font-size:24px;margin:0 0 12px}.hg h2::before{content:"";width:11px;height:11px;transform:rotate(45deg);background:var(--h)}.hg h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,color-mix(in srgb,var(--h) 60%,transparent),transparent)}
@@ -786,6 +786,7 @@ main [hidden]{display:none!important}
   <div class="card" data-f><div class="art" id="f2"><span class="pill o">Andar 2</span></div><h3>A Savana</h3><p>Terra dos Taurus. A cidade é <b>Urbus</b>, no portão sul, com Teleport Gate, banco, loja de poções e ferreiro. Nível 12 a 20.</p><div class="tags"><span>Cow Meadow</span><span>Ox Plains</span><span>Waterhole</span><span>Beetle Hollow</span><span>Martial Arts Peak</span><span>Marome</span><span>Old Mine</span><span>Streamside Cave</span><span>Bullbous Bow's Den</span><span>Sandstone Canyon</span><span>Highland Lookout</span><span>Taran</span><span>Taurus Outpost</span><span>Red Wastes</span><span>Outlaw Camp</span></div><p>Criaturas daqui podem ser domadas a partir de <b>Taming 10</b>.</p><p><b>Chefe:</b> Asterius the Taurus King</p></div>
   <div class="card" data-f><div class="art" id="f3"><span class="pill o">Andar 3</span></div><h3>Forest of Wavering Mists</h3><p>Floresta enevoada com aranhas, corujas, treants e uma guerra entre elfos e elfos negros. Ao chegar, uma cena apresenta a guerra. Siga a elfa <b>Lirael</b> até o povoado de <b>Kales'Oh</b>. O labirinto fica dentro da própria árvore.</p><p class="mut">A bandeira da sua facção aparece ao lado da bateria de vidas.</p><p><b>Chefe:</b> Nerius the Evil Treant</p></div>
  </div>
+ <div class="card mapa" data-f><a href="img/g_mapa3.jpg" target="_blank" rel="noopener"><img src="img/g_mapa3.jpg" width="496" height="459" alt="Mapa do Andar 3 com o nome de cada lugar" loading="lazy" decoding="async"></a><div><h3>Mapa do Andar 3</h3><p>O labirinto fica bem no meio. O Teleport Gate fica ao sul, <b>Kales'Oh</b> a oeste e <b>Lyusula</b> a leste.</p><div class="tags"><span data-noi18n>Kales'Oh</span><span data-noi18n>Lyusula</span><span data-noi18n>Lakeside Village</span><span data-noi18n>The Lake</span><span data-noi18n>Mistfall</span><span data-noi18n>Western Spirit Tree</span><span data-noi18n>Eastern Spirit Tree</span><span data-noi18n>Northern Woods</span><span data-noi18n>Outlaw Camp</span><span data-noi18n>The Pass</span><span data-noi18n>Queen Spider's Nest</span><span data-noi18n>Forest of Wavering Mists</span><span data-noi18n>Deep Mists</span><span data-noi18n>Meeting Ground</span><span data-noi18n>Misty Monument</span><span data-noi18n>The Hollow Road</span><span data-noi18n>The Webway</span><span data-noi18n>Teleport Gate</span><span data-noi18n>Stair Pavilion</span><span data-noi18n>Labyrinth</span></div></div></div>
  <div style="margin-top:14px">
   <div class="card" data-f><h3>Teleport Gate</h3><p>A praça com pilares de pedra azul brilhante em cada cidade. Liga todos os andares que você já liberou, então não precisa subir tudo de novo a cada sessão.</p><p class="mut">O Teleport Crystal leva direto ao portão da cidade.</p></div>
  </div>
@@ -3316,7 +3317,7 @@ renderMb();renderCt();
 })();
 }
 </script>
-<script src="idiomas.js?v=a48340a3"></script>
+<script src="idiomas.js?v=a082dab6"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
