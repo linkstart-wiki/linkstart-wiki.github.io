@@ -625,7 +625,7 @@ main [hidden]{display:none!important}
 .hcl{display:flex;align-items:center;gap:10px}.hcl b{font-size:21px;letter-spacing:.06em;color:var(--acck)}.hcl span{flex:1;font-size:14px;color:var(--mut)}
 #hgr{display:grid;gap:26px}.hg h2{display:flex;align-items:center;gap:11px;font-size:24px;margin:0 0 12px}.hg h2::before{content:"";width:11px;height:11px;transform:rotate(45deg);background:var(--h)}.hg h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,color-mix(in srgb,var(--h) 60%,transparent),transparent)}
 .mems{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.mem{--t:#3a6fc0;display:flex;flex-direction:column;gap:7px;padding:12px 16px;border-radius:14px;text-align:center;background:linear-gradient(165deg,color-mix(in srgb,var(--t) 24%,var(--card)),var(--card) 62%);border:2px solid color-mix(in srgb,var(--t) 75%,transparent)}.mem.mpa{--t:#9b5de5}
+.mem{--t:#3a6fc0;display:flex;flex-direction:column;gap:7px;padding:12px 16px;border-radius:14px;text-align:center;background:linear-gradient(165deg,color-mix(in srgb,var(--t) 24%,var(--card)),var(--card) 62%);border:2px solid color-mix(in srgb,var(--t) 75%,transparent)}.mem.mpa{--t:#9b5de5}.mem.mpc{--t:#7d8aa3}
 .mem .mt{display:flex;justify-content:space-between;align-items:center;min-height:26px}.mtr{width:26px;height:26px;border-radius:8px;background:var(--t);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}.mst{min-width:34px;padding:2px 8px;border-radius:8px;border:1px solid var(--line);font-weight:700;font-size:13px}
 .mem>b{font-size:18px;line-height:1.2}.mfx{margin:0!important;font-weight:700;font-size:13.5px;text-transform:uppercase;letter-spacing:.02em}.mfx.mfl{text-transform:none;font-weight:500;font-style:italic;color:var(--mut)}.mem small{color:var(--mut);font-size:12.5px}
 .mft{display:flex;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px;border-top:1px solid var(--line);font-size:12px;font-weight:700;text-transform:uppercase;color:var(--t)}.mft span:last-child{color:var(--mut)}
@@ -1020,6 +1020,9 @@ main [hidden]{display:none!important}
   <div class="mem" data-f><div class="mt"><span class="mtr">B</span></div><b data-noi18n>Hiougi: Open Fan</b><p class="mfx mfl">Quando você abre a guarda do inimigo, seus aliados veem onde cortar.</p><small>Vende por 138 Col. Efeito exato ainda não registrado.</small><div class="mft"><span>Tier B</span><span>Katana</span></div></div>
   <div class="mem mpa" data-f><div class="mt"><span class="mtr">A</span></div><b data-noi18n>Oblique: Feint and Thrust</b><p class="mfx mfl">Você deixa o golpe do inimigo vir e enfia a ponta por baixo.</p><small>Vende por 460 Col. Efeito exato ainda não registrado.</small><div class="mft"><span>Tier A</span><span>Rapieira</span></div></div>
   <div class="mem mpa" data-f><div class="mt"><span class="mtr">A</span><span class="mst">5</span></div><b data-noi18n>Stonespray: Second Scoop</b><p class="mfx">Dá para usar a Stonespray duas vezes seguidas, mas a recarga fica 1,5 vez maior.</p><small>Chegue ao Andar 2 para subir o rank. Vende por 460 Col.</small><div class="mft"><span>Tier A</span><span>Martelão</span></div></div>
+  <div class="mem mpa" data-f><div class="mt"><span class="mtr">A</span><span class="mst">5</span></div><b data-noi18n>Linear: Double Tap</b><p class="mfx">Dá para usar a Linear duas vezes seguidas, mas a recarga fica 1,5 vez maior.</p><small>Chegue ao Andar 2 para subir o rank.</small><div class="mft"><span>Tier A</span><span>Rapieira</span></div></div>
+  <div class="mem" data-f><div class="mt"><span class="mtr">B</span><span class="mst">4</span></div><b data-noi18n>Blast: Firestorm</b><p class="mfx">A Blast aplica queimadura ao acertar.</p><small>Chegue ao Andar 2 para subir o rank.</small><div class="mft"><span>Tier B</span><span>Espadão</span></div></div>
+  <div class="mem mpc" data-f><div class="mt"><span class="mtr">C</span><span class="mst">4</span></div><b data-noi18n>Open Wounds</b><p class="mfx">Duração do sangramento +10,5%</p><small>Chegue ao Andar 2 para subir o rank.</small><div class="mft"><span>Tier C</span><span>Personagem</span></div></div>
  </div>
  <p class="mut" style="margin-top:12px">O número no canto da carta deve ser o strain. Tem print de outra memória? Mande na <a href="#comunidade">Comunidade</a>.</p>
 </section>
@@ -3566,7 +3569,7 @@ renderMb();renderCt();hsMostra();
 })();
 }
 </script>
-<script src="idiomas.js?v=64c2de6f"></script>
+<script src="idiomas.js?v=fb39605b"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
