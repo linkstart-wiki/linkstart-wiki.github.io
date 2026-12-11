@@ -1027,6 +1027,7 @@ main [hidden]{display:none!important}
   <div class="mem" data-f><div class="mt"><span class="mtr">B</span><span class="mst">4</span></div><b data-noi18n>Kobold Lord's Buckler</b><p class="mfx">+10,5% de postura recuperada quando você apara um inimigo</p><div class="mft"><span>Tier B</span><span>Personagem</span></div></div>
   <div class="mem mpa" data-f><div class="mt"><span class="mtr">A</span><span class="mst">5</span></div><b data-noi18n>Lord's Rush: Kobold Fury</b><p class="mfx">A Lord's Rush causa 14% mais dano, mas custa 5% do seu HP máx.</p><div class="mft"><span>Tier A</span><span>Katana</span></div></div>
   <div class="mem" data-f><div class="mt"><span class="mtr">B</span><span class="mst">4</span></div><b data-noi18n>Rage Spike: Last Word</b><p class="mfx">A Rage Spike causa 17,5% mais dano em monstros com menos de 25% de HP.</p><div class="mft"><span>Tier B</span><span>Espada de uma mão</span></div></div>
+  <div class="mem mpc" data-f><div class="mt"><span class="mtr">C</span><span class="mst">2</span></div><b data-noi18n>Charging Horn</b><p class="mfx">+5,25% de dano de postura no primeiro golpe depois de correr</p><small>Cai do Red Spotted Beetle.</small><div class="mft"><span>Tier C</span><span>Personagem</span></div></div>
  </div>
  <p class="mut" style="margin-top:12px">O número no canto da carta deve ser o strain. Tem print de outra memória? Mande na <a href="#comunidade">Comunidade</a>.</p>
 </section>
@@ -2229,7 +2230,7 @@ const B={
  2:{zones:[
   {z:"Tableland Savanna",mobs:[
    {id:"beetle",n:"Red Spotted Beetle",k:"spider",tint:"#b3261e",tint2:"#1d1c1f",r:"m",h:["Tableland Savanna","East Grassland","The Jungle","Beetle Hollow"],d:"Besouro do tamanho de uma carroça, de casco vermelho com manchas pretas.",
-    dr:[["Spotted Carapace",20,"Material"],["Healing Potion Lv. 1",1,"Consumível"],["Spotback",1,"Escudo"]],tip:"A frente dele é blindada. Ataque pelos lados."},
+    dr:[["Spotted Carapace",20,"Material"],["Healing Potion Lv. 1",1,"Consumível"],["Spotback",1,"Escudo"]],tip:"A frente dele é blindada. Ataque pelos lados.",notes:["Também pode dropar a memória Charging Horn. A chance ainda não é conhecida."]},
    {id:"windwasp",n:"Windwasp",k:"spider",tint:"#2f8f4a",tint2:"#1b1d1c",r:"m",h:["Tableland Savanna","Windwasp Bluffs","Bullbous Bow's Den","The Jungle"],d:"Vespa preta de listras verdes, com um ferrão fino como agulha. É a menor criatura do jogo.",
     dr:[["Needle of Windwasp",8,"Material"],["Healing Potion Lv. 1",1,"Consumível"]],tip:"Olhe a pose: mandíbula aberta é mordida, corpo dobrado é ferroada."}]},
   {z:"East Grassland",mobs:[
@@ -2689,7 +2690,7 @@ const BUILDS=[
  race:['Elf','r_elf','Chance de crítico +8%, a melhor para a maioria das armas. Com rapieira ou lança, vá de Teyl: +12% de dano Pierce.'],
  trait:['Warrior','Prowess até 100. No Deathblow, você conta como 2 jogadores aparando.'],
  pts:[['Prowess',100],['Agility',75],['Taming',25]],
- mem:[['Honed Edge','C',4,'Dano +1,75%','O dano extra vale em todo golpe.'],['Quick Hands','B',4,'Recarga de skill −2,45%','Menos espera entre as sword skills.'],['Open Wounds','C',4,'Duração do sangramento +10,5%','Só se a sua arma ou skill causa sangramento.']],memx:'Na aba da sua arma, use as memórias das skills que você mais usa: Rage Spike: Last Word (espada de uma mão), Lord\'s Rush: Kobold Fury (katana), Linear: Double Tap (rapieira), Blast: Firestorm (espadão) e Stonespray: Second Scoop (martelão).',
+ mem:[['Honed Edge','C',4,'Dano +1,75%','O dano extra vale em todo golpe.'],['Quick Hands','B',4,'Recarga de skill −2,45%','Menos espera entre as sword skills.'],['Open Wounds','C',4,'Duração do sangramento +10,5%','Só se a sua arma ou skill causa sangramento.'],['Charging Horn','C',2,'+5,25% de dano de postura no primeiro golpe depois de correr','Entre na luta correndo para quebrar a postura mais rápido. Cai do Red Spotted Beetle.']],memx:'Na aba da sua arma, use as memórias das skills que você mais usa: Rage Spike: Last Word (espada de uma mão), Lord\'s Rush: Kobold Fury (katana), Linear: Double Tap (rapieira), Blast: Firestorm (espadão) e Stonespray: Second Scoop (martelão).',
  fam:['Ragout Rabbit','rabbit','Com Taming 20: dano +4,8% e velocidade +3,6. O dano vale em todo golpe, até nas sword skills.'],
  cons:[['Acacia-Grilled Ox Steak','Comida','O melhor dano pelo custo. Os bois e a acácia ficam no Andar 2.'],['Heartroot Draught','Poção','A poção com mais dano, e mesmo assim uma das mais baratas.'],['Pine Tar','Resina da arma','A outra opção é a Oak Resin: em vez de dano, +1,5% de chance de crítico.'],['Silentwing Draught','Outra poção','A única poção com regen de SP, para usar mais sword skills.'],['Nightroast Spider Leg','Comida mais forte','O dobro de abates por só +1% de dano. Vale se você já caça aranhas.'],['Ragout Rabbit Stew','Comida só para chefe','A mais forte do jogo, mas o coelho é raro. Dura 40 min: guarde para vários chefes seguidos.','Coelho raro'],['Fireball Draught','Poção do Andar 2','Para usar enquanto você não chega ao Andar 3.']],
  tips:['Evite a Strength Potion: custa uns 29 abates por +2% de dano. A Heartroot custa uns 6 e dá +3,5%.','Com a Ragout no lugar do Ox Steak, o dano do set sobe mais 3%.','Prowess 100 soma +10% de dano e libera Battle Rhythm, Skill Mastery, Overdrive e Bloodlust.','Afterimage (Agility 75): toda esquiva perfeita deixa uma cópia sua que golpeia.','Quase não acerta a esquiva perfeita? Troque para Agility 25 e Taming 75: perde o Afterimage e ganha mais 2% de dano.','Outros pets: a Owl é a mais próxima (24% do golpe leve e mais 30% em sangramento, a cada 12 s com Taming 25), mas só rende igual se você bate devagar. O Squirrel dá menos.','Se você vive de sword skill, o set Silkweave (capuz, wrap e calça) tira 9% da recarga de skill, mas sem o dano do Circlet e do Coat of Midnight.','Em grupo, o traço Leader (G) dá +20% de dano a todos por 30 s.','O Circlet (Asterius) e o Coat of Midnight (Illfang) só vão para quem causa mais dano ao chefe. Enquanto não vêm, use Thornback Crest e Thornback Mantle.','O Goldvein Mantle cai do Nerius (1%). Enquanto não vem, use o Taurus King\'s Mantle (Asterius, 1%) ou a Silverbough Underarmor, que dá para costurar.',BNP]},
@@ -3578,7 +3579,7 @@ renderMb();renderCt();hsMostra();
 })();
 }
 </script>
-<script src="idiomas.js?v=669e6953"></script>
+<script src="idiomas.js?v=5a796cd9"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
