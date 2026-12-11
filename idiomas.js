@@ -1,6 +1,7 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Pessoas com a wiki aberta agora`,`People with the wiki open right now`,`Personas con la wiki abierta ahora`],
  [`na wiki`,`on the wiki`,`en la wiki`],
  [`Cada hora na wiki vale 1 nível`,`Every hour on the wiki is worth 1 level`,`Cada hora en la wiki vale 1 nivel`],
  [`Mapa do Andar 1`,`Floor 1 map`,`Mapa del Piso 1`],
