@@ -1,6 +1,12 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+ [`Mapa do Andar 1`,`Floor 1 map`,`Mapa del Piso 1`],
+ [`Mapa do Andar 1 com o nome de cada lugar`,`Floor 1 map with the name of each place`,`Mapa del Piso 1 con el nombre de cada lugar`],
+ [`<b>Town of Beginnings</b> fica ao sul e o labirinto fica ao norte. <b>Medai</b> e <b>Horunka</b> ficam do lado oeste, e o lago fica a leste.`,`<b>Town of Beginnings</b> is in the south and the labyrinth is in the north. <b>Medai</b> and <b>Horunka</b> are on the west side, and the lake is in the east.`,`<b>Town of Beginnings</b> está al sur y el laberinto está al norte. <b>Medai</b> y <b>Horunka</b> están en el lado oeste, y el lago está al este.`],
+ [`Labirinto do Andar 1`,`Floor 1 labyrinth`,`Laberinto del Piso 1`],
+ [`Labirinto do Andar 1 com o caminho da entrada até o chefe`,`Floor 1 labyrinth with the route from the entrance to the boss`,`Laberinto del Piso 1 con el camino de la entrada al jefe`],
+ [`Siga a linha verde da entrada, no lado sul, até a passagem no topo. Ela leva ao chefe, <b>Illfang the Kobold Lord</b>.`,`Follow the green line from the entrance, on the south side, to the passage at the top. It leads to the boss, <b>Illfang the Kobold Lord</b>.`,`Sigue la línea verde desde la entrada, en el lado sur, hasta el paso de arriba. Lleva al jefe, <b>Illfang the Kobold Lord</b>.`],
  [`Mapas`,`Maps`,`Mapas`],
  [`Mapa do Andar 2`,`Floor 2 map`,`Mapa del Piso 2`],
  [`Mapa do Andar 2 com o nome de cada lugar`,`Floor 2 map with the name of each place`,`Mapa del Piso 2 con el nombre de cada lugar`],
