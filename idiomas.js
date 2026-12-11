@@ -1,6 +1,17 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+ [`Mapas`,`Maps`,`Mapas`],
+ [`Mapa do Andar 2`,`Floor 2 map`,`Mapa del Piso 2`],
+ [`Mapa do Andar 2 com o nome de cada lugar`,`Floor 2 map with the name of each place`,`Mapa del Piso 2 con el nombre de cada lugar`],
+ [`O labirinto fica ao norte. <b>Urbus</b> fica ao sul, <b>Marome</b> a oeste e <b>Taran</b> logo acima do centro.`,`The labyrinth is in the north. <b>Urbus</b> is in the south, <b>Marome</b> in the west and <b>Taran</b> just above the center.`,`El laberinto está al norte. <b>Urbus</b> está al sur, <b>Marome</b> al oeste y <b>Taran</b> justo encima del centro.`],
+ [`Labirinto do Andar 2`,`Floor 2 labyrinth`,`Laberinto del Piso 2`],
+ [`Labirinto do Andar 2 com o caminho da entrada até o chefe`,`Floor 2 labyrinth with the route from the entrance to the boss`,`Laberinto del Piso 2 con el camino de la entrada al jefe`],
+ [`Siga a linha verde da entrada até a sala do chefe, <b>Asterius the Taurus King</b>. A entrada fica no lado sul, virada para o resto do andar.`,`Follow the green line from the entrance to the boss room, <b>Asterius the Taurus King</b>. The entrance is on the south side, facing the rest of the floor.`,`Sigue la línea verde desde la entrada hasta la sala del jefe, <b>Asterius the Taurus King</b>. La entrada está en el lado sur, hacia el resto del piso.`],
+ [`Entrada do labirinto`,`Labyrinth entrance`,`Entrada del laberinto`],
+ [`Caminho certo`,`Correct route`,`Camino correcto`],
+ [`Chegada no chefe`,`Boss room door`,`Llegada al jefe`],
+ [`Mapa feito antes do lançamento. O labirinto pode mudar depois.`,`Map made before release. The labyrinth may change afterwards.`,`Mapa hecho antes del lanzamiento. El laberinto puede cambiar después.`],
  [`Mapa do Andar 3`,`Floor 3 map`,`Mapa del Piso 3`],
  [`Mapa do Andar 3 com o nome de cada lugar`,`Floor 3 map with the name of each place`,`Mapa del Piso 3 con el nombre de cada lugar`],
  [`O labirinto fica bem no meio. O Teleport Gate fica ao sul, <b>Kales'Oh</b> a oeste e <b>Lyusula</b> a leste.`,`The labyrinth is right in the middle. The Teleport Gate is in the south, <b>Kales'Oh</b> in the west and <b>Lyusula</b> in the east.`,`El laberinto está justo en el centro. El Teleport Gate está al sur, <b>Kales'Oh</b> al oeste y <b>Lyusula</b> al este.`],
