@@ -122,6 +122,11 @@ button{font-family:inherit}
 .bat{display:flex;gap:4px}
 .bat span{width:18px;height:9px;border:1.5px solid #5fae2d;border-radius:2px;position:relative}
 .bat span::after{content:"";position:absolute;inset:1.5px;background:#7fcc3f}
+.cdw{width:fit-content;max-width:100%;margin-top:18px;padding:12px 16px 13px;border-radius:14px;background:rgba(13,22,41,.88);border:1px solid rgba(125,185,255,.4);color:#fff}.cdw[hidden],.cdw [hidden]{display:none}
+.cdw small{display:block;font-size:14px;color:#d5def0}.cdw strong{display:block;font-size:20px}
+.cdn{display:flex;gap:8px;margin:7px 0 9px}.cdn div{min-width:84px;padding:5px 10px 7px;border-radius:10px;background:rgba(125,185,255,.14);text-align:center}
+.cdn b{display:block;font-size:34px;line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums}.cdn span{font-size:13px;color:#d5def0}.cdl{font-size:14px;color:#d5def0}.cdl b{color:#fff}
+@media(max-width:380px){.cdn div{min-width:0;flex:1}.cdn b{font-size:28px}}
 .facts{display:flex;flex-wrap:wrap;gap:8px}
 .facts div{background:rgba(13,22,41,.88);color:var(--ink);border-radius:12px;padding:6px 16px;animation:pop .6s both;animation-delay:calc(.3s + var(--i)*.08s)}
 .facts b{display:block;font-size:19px;font-weight:700}
@@ -290,7 +295,6 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 .road div{flex:1 1 150px;background:var(--s2);border-radius:10px;padding:8px 12px;position:relative}
 .road b{display:block}.road small{color:var(--mut);font-size:12px}
 .road span{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--dark);border-radius:99px;padding:1px 8px;margin-bottom:4px}
-.card.soon{background:repeating-linear-gradient(135deg,var(--card) 0 12px,var(--s2) 12px 24px)}
 
 /* blocos novos (conteúdo do Trello) */
 .alert{display:flex;gap:12px;align-items:flex-start;background:var(--warn);border:1px solid var(--warnl);border-radius:12px;padding:12px 16px;margin-bottom:14px}
@@ -558,7 +562,7 @@ main [hidden]{display:none!important}
 .ti{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--h)}
 /* tela inicial */
 #home{display:grid;gap:26px}
-.hnow{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:14px}.hnow .alert{margin:0;padding:16px 18px;border-radius:14px;font-size:16px}
+.hero{padding-bottom:26px}.hnow{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:14px}.hnow .alert{margin:0;padding:16px 18px;border-radius:14px;font-size:16px}
 #hcod{display:grid;gap:8px;align-content:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}#hcod h3{font-size:17px}#hcod>a{font-size:14px;justify-self:start}
 .hcl{display:flex;align-items:center;gap:10px}.hcl b{font-size:21px;letter-spacing:.06em;color:var(--acck)}.hcl span{flex:1;font-size:14px;color:var(--mut)}
 #hgr{display:grid;gap:26px}.hg h2{display:flex;align-items:center;gap:11px;font-size:24px;margin:0 0 12px}.hg h2::before{content:"";width:11px;height:11px;transform:rotate(45deg);background:var(--h)}.hg h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,color-mix(in srgb,var(--h) 60%,transparent),transparent)}
@@ -621,8 +625,14 @@ main [hidden]{display:none!important}
    <span class="tag">Fan wiki · não oficial</span>
    <div class="h1w"><span class="glow" aria-hidden="true">LINK START!</span><h1>LINK START!</h1></div>
    <p>Guia feito por fãs do RPG de mundo aberto do Roblox: suba os andares, domine as Sword Skills e não perca suas três vidas.</p>
+   <div class="cdw" id="cdw" role="timer" hidden>
+    <div id="cdon"><small>Lançamento completo em</small>
+     <div class="cdn"><div><b id="cdh" data-noi18n>00</b><span>horas</span></div><div><b id="cdm" data-noi18n>00</b><span>minutos</span></div><div><b id="cds" data-noi18n>00</b><span>segundos</span></div></div></div>
+    <div id="cdoff" hidden><strong>Chegou a hora do lançamento!</strong><small>Se o jogo ainda não abriu, espere alguns minutos e tente de novo.</small></div>
+    <div class="cdl" id="cdl"><span>No seu horário:</span> <b id="cdt" data-noi18n></b></div>
+   </div>
    <div class="cta"><a class="btn jg" href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 6 3.5z"/></svg><span>Jogar no Roblox</span></a><a class="btn o" href="#bestiario">Abrir o Bestiário</a><a class="btn" href="#inicio">Guia para começar</a></div>
-   <div class="facts"><div style="--i:0"><b>Beta</b><span>versão atual</span></div><div style="--i:1"><b>4 andares</b><span>no bestiário do jogo</span></div><div style="--i:2"><b>3 vidas</b><span>por personagem</span></div><div style="--i:3"><b>24</b><span>jogadores/servidor</span></div></div>
+   <div class="facts"><div style="--i:0"><b>Beta</b><span>versão atual</span></div><div style="--i:1"><b>3 andares</b><span>abertos no jogo</span></div><div style="--i:2"><b>3 vidas</b><span>por personagem</span></div><div style="--i:3"><b>24</b><span>jogadores/servidor</span></div></div>
   </div>
  </div>
  <div class="fade"></div>
@@ -633,7 +643,7 @@ main [hidden]{display:none!important}
 
 <div id="home">
  <div class="hnow">
-  <div class="alert"><span class="pill o">Aviso oficial</span><div><b>O jogo sai da BETA em 11 de dezembro, com reset de dados para todos.</b> Você mantém os slots e raças que pagou. O Andar 3 entrou em 4 de dezembro e ficou uma semana em teste. Depois do lançamento, os planos são o Andar 4 e o evento de Natal do anime, <b>Nicholas the Renegade</b>, num mapa temporário do Andar 35.</div></div>
+  <div class="alert"><span class="pill o">Aviso oficial</span><div><b>O jogo sai da BETA em 11 de dezembro, com reset de dados para todos.</b> Você mantém os slots e raças que pagou. O Andar 3 entrou em 4 de dezembro e ficou uma semana em teste. Depois do lançamento, o plano é o evento de Natal do anime, <b>Nicholas the Renegade</b>, num mapa temporário do Andar 35.</div></div>
  <div id="hcod"></div></div>
  <div id="hgr"></div>
 </div>
@@ -718,7 +728,7 @@ main [hidden]{display:none!important}
   <div class="det" id="det" aria-live="polite"></div>
  </div>
  <div class="g2" style="margin-top:14px">
-  <div class="card" data-f><h3>Como funciona no jogo</h3><ul><li>Cada criatura tem as abas Moves, Drops, Habitat e Your Record.</li><li>Ela fica <b>Studied</b> com 10 abates e <b>Mastered</b> com 50.</li><li>O botão Track Nearest mostra a mais próxima.</li><li>Abas por andar (do 1 ao 4) e filtros All, Missing e New. O Andar 1 tem <b>27 criaturas</b>.</li></ul></div>
+  <div class="card" data-f><h3>Como funciona no jogo</h3><ul><li>Cada criatura tem as abas Moves, Drops, Habitat e Your Record.</li><li>Ela fica <b>Studied</b> com 10 abates e <b>Mastered</b> com 50.</li><li>O botão Track Nearest mostra a mais próxima.</li><li>Abas por andar (do 1 ao 3) e filtros All, Missing e New. O Andar 1 tem <b>27 criaturas</b>.</li></ul></div>
   <div class="card" data-f><h3>Zonas do Andar 1</h3><p class="mut">Boar Fields, West Fields, Wolf Plains, Howling Crag, North Fields e The Forest, ao redor da Town of Beginnings.</p></div>
  </div>
 </section>
@@ -776,8 +786,7 @@ main [hidden]{display:none!important}
   <div class="card" data-f><div class="art" id="f2"><span class="pill o">Andar 2</span></div><h3>A Savana</h3><p>Terra dos Taurus. A cidade é <b>Urbus</b>, no portão sul, com Teleport Gate, banco, loja de poções e ferreiro. Nível 12 a 20.</p><div class="tags"><span>Cow Meadow</span><span>Ox Plains</span><span>Waterhole</span><span>Beetle Hollow</span><span>Martial Arts Peak</span><span>Marome</span><span>Old Mine</span><span>Streamside Cave</span><span>Bullbous Bow's Den</span><span>Sandstone Canyon</span><span>Highland Lookout</span><span>Taran</span><span>Taurus Outpost</span><span>Red Wastes</span><span>Outlaw Camp</span></div><p>Criaturas daqui podem ser domadas a partir de <b>Taming 10</b>.</p><p><b>Chefe:</b> Asterius the Taurus King</p></div>
   <div class="card" data-f><div class="art" id="f3"><span class="pill o">Andar 3</span></div><h3>Forest of Wavering Mists</h3><p>Floresta enevoada com aranhas, corujas, treants e uma guerra entre elfos e elfos negros. Ao chegar, uma cena apresenta a guerra. Siga a elfa <b>Lirael</b> até o povoado de <b>Kales'Oh</b>. O labirinto fica dentro da própria árvore.</p><p class="mut">A bandeira da sua facção aparece ao lado da bateria de vidas.</p><p><b>Chefe:</b> Nerius the Evil Treant</p></div>
  </div>
- <div class="g2" style="margin-top:14px">
-  <div class="card soon" data-f><span class="pill d">Ainda não lançado</span><h3>Andar 4: Rovia</h3><p>Já aparece como aba no Bestiário e como insígnia no Roblox: canais e rios que vão da cidade de <b>Rovia</b> até o labirinto.</p><p class="mut">Previsto para depois do lançamento de 11 de dezembro.</p></div>
+ <div style="margin-top:14px">
   <div class="card" data-f><h3>Teleport Gate</h3><p>A praça com pilares de pedra azul brilhante em cada cidade. Liga todos os andares que você já liberou, então não precisa subir tudo de novo a cada sessão.</p><p class="mut">O Teleport Crystal leva direto ao portão da cidade.</p></div>
  </div>
  <h3 class="h3s" id="missoes">Missões</h3>
@@ -926,7 +935,7 @@ main [hidden]{display:none!important}
   <form id="cof" class="card" autocomplete="off"><fieldset id="cofs" disabled>
    <h3>Adicionar um item</h3>
    <div class="f2"><label>Tipo<select name="cat"><option value="comida">Comida</option><option value="peixe">Peixe</option><option value="arma">Arma</option><option value="armadura">Armadura</option><option value="acessorio">Acessório</option><option value="pocao">Poção ou consumível</option><option value="material">Material</option><option value="criatura">Criatura</option><option value="missao">Missão</option><option value="outro">Outro</option></select></label>
-   <label>Andar<select name="andar"><option value="">Não sei</option><option value="1">Andar 1</option><option value="2">Andar 2</option><option value="3">Andar 3</option><option value="4">Andar 4</option></select></label></div>
+   <label>Andar<select name="andar"><option value="">Não sei</option><option value="1">Andar 1</option><option value="2">Andar 2</option><option value="3">Andar 3</option></select></label></div>
    <label>Nome do item<input name="nome" type="text" maxlength="60" placeholder="Como aparece no jogo"></label>
    <p class="cdup" id="codup" hidden>Já existe um item com esse nome na wiki. Se for uma correção, pode enviar.</p>
    <label>O que faz<textarea name="info" rows="3" maxlength="400" placeholder="Bônus, duração, receita, chance"></textarea></label>
@@ -2181,7 +2190,7 @@ const ML=79,MLB=73,luckRate=p=>Math.min(100,Math.round(p*(100+ML)/10)/10);
 const all=f=>B[f].zones.flatMap(z=>z.mobs.filter(m=>!m.unk));
 const find=id=>Object.keys(B).flatMap(all).find(m=>m.id===id);
 
-function renderFloors(){$('floors').innerHTML=[1,2,3,4].map(f=>`<button type="button" class="${st.floor===f?'on':''}" data-fl="${f}" ${B[f]?'':'disabled title="Ainda sem dados"'}>Andar ${f}</button>`).join('')}
+function renderFloors(){$('floors').innerHTML=[1,2,3].map(f=>`<button type="button" class="${st.floor===f?'on':''}" data-fl="${f}" ${B[f]?'':'disabled title="Ainda sem dados"'}>Andar ${f}</button>`).join('')}
 function passes(m){if(st.filt==='boss')return m.r!=='m';if(st.filt==='drops')return !!m.dr;return true}
 function renderList(){
  $('list').innerHTML=B[st.floor].zones.map(z=>{
@@ -3065,6 +3074,15 @@ document.addEventListener('click',e=>{if(!e.target.closest('#tabs,#menub'))close
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const g=document.querySelector('#tabs .g.open .gb')||($('tabs').classList.contains('open')&&$('menub'));closeNav();if(g)g.focus()}});
 /* ao trocar de idioma, refaz o que copia texto já traduzido */
 new MutationObserver(()=>{paintToc();paintTitle()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+/* contador do lançamento: 11/12/2026 às 17h de Brasília (20:00 UTC); some sozinho 1 dia depois */
+{const FIM=Date.UTC(2026,11,11,20),p2=n=>String(n).padStart(2,'0');
+ const quando=()=>{const l=document.documentElement.lang,nv=navigator.language||'',o={weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit',timeZoneName:'short'};
+  $('cdt').textContent=new Date(FIM).toLocaleString(nv.slice(0,2)===l.slice(0,2)?nv:l==='en'?'en-US':l,o)};
+ const passo=()=>{const r=FIM-Date.now();if(r<-864e5){$('cdw').hidden=true;return}
+  const s=Math.max(0,Math.ceil(r/1000));$('cdon').hidden=s<1;$('cdoff').hidden=s>0;$('cdl').hidden=s<1;
+  $('cdh').textContent=p2(Math.floor(s/3600));$('cdm').textContent=p2(Math.floor(s/60)%60);$('cds').textContent=p2(s%60);$('cdw').hidden=false;
+  setTimeout(passo,s?(r%1000)+15:6e4)};
+ quando();passo();new MutationObserver(quando).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
 go(location.hash.slice(1),{push:false});
 /* partículas */
 const cv=$('fx'),cx=cv.getContext('2d');let P=[],vis=true,raf=0;
@@ -3298,7 +3316,7 @@ renderMb();renderCt();
 })();
 }
 </script>
-<script src="idiomas.js?v=81e13101"></script>
+<script src="idiomas.js?v=a48340a3"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
