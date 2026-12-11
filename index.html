@@ -3021,14 +3021,22 @@ function fiMob({m,f}){
  <div>${fiB('Onde encontrar',m.h?m.h.map(x=>`<div class="row">${esc(x)}</div>`).join('')+(m.t?`<p class="mut">${esc(m.t)}</p>`:''):'<p class="ob pend">Habitat ainda não registrado.</p>')}
  ${pet?fiB('Também dá para domar',fiRs([fiR('p',pet,ficon(pet),fiS([`Andar ${FTMF[pet]}`]))])):''}${fiB('Drops',pn('drops'))}${m.mv?fiB('Golpes',pn('mv')):''}</div>`}
 const fiFarm=n=>{const on=fm.l.some(t=>nk(t.n)===nk(n));return`<div class="cbtn" data-fbx><button type="button" class="btn sm o" ${on?'data-go="farm"':`data-add="${esc(n)}"`}>${on?'Ver lista de farm':'Adicionar ao farm'}</button></div>`};
+/* ===== endereços: em inglês e sem # (/floors). Página nova precisa entrar aqui e na lista do publicar.ps1 =====
+   Aberto direto do arquivo, ou dentro do Claude, o endereço usa # porque lá não existe servidor. Os links antigos (#andares) continuam valendo. */
+const SLUG={inicio:'start',builds:'builds',calc:'calculator',farm:'farm',bestiario:'bestiary',rota:'fast-route',andares:'floors',missoes:'quests',mecanicas:'mechanics',personagem:'character',domar:'taming',equip:'gear',alquimia:'alchemy',comidas:'food',pesca:'fishing',comunidade:'community',vidas:'lives',codigos:'codes',dicas:'tips',conta:'account'};
+const SLID=new Map(Object.entries(SLUG).map(([i,s])=>[s,i])),LIMPO=/^https?:$/.test(location.protocol)&&!window.claude&&!/claude/.test(location.hostname);
+const urlDe=id=>{const e=id&&$(id),s=e&&e.closest('section.sec'),n=s?SLUG[id]||SLUG[s.id]||s.id:'';return LIMPO?'/'+n:'#'+(n||'home')};
+const rotaDe=()=>{let s=location.hash.slice(1)||(LIMPO?location.pathname.replace(/^\/+|\/+$/g,''):'');try{s=decodeURIComponent(s)}catch(_){}return SLID.get(s.toLowerCase())||s};
+const urlOk=id=>{const x=urlDe(id);if(/[?&#](code|error)=/.test(location.search+location.hash)||!LIMPO||location.pathname+location.search+location.hash===x)return;try{history.replaceState(history.state,'',x)}catch(_){}};
+const aqui=()=>location.pathname+location.hash;
 const fiD=$('fi');let fiQ=[],fiH=false,fiU='';
 function fiDraw(y=0){const r=fiQ[fiQ.length-1];$('fit').textContent=r.n;$('fib').hidden=fiQ.length<2;$('fic').innerHTML=r.k==='m'?fiMob(r.o):r.k==='p'?fiPet(r.n):fiItem(r.n);$('fic').scrollTop=y}
 function fiOpen(key){const r=fires(key);if(!r)return;const last=fiQ[fiQ.length-1];
  if(fiD.open){if(last&&last.k===r.k&&last.n===r.n)return;last.y=$('fic').scrollTop;fiQ.push(r);fiDraw();fiD.focus();return}
- fiQ=[r];if(!fiH)try{history.replaceState({y:scrollY},'');history.pushState({fi:1},'');fiH=true;fiU=location.hash}catch(_){}
+ fiQ=[r];if(!fiH)try{history.replaceState({y:scrollY},'');history.pushState({fi:1},'');fiH=true;fiU=aqui()}catch(_){}
  fiDraw();fiD.showModal();$('fic').scrollTop=0;fiD.focus()}
 /* o "voltar" do navegador ou do celular fecha a ficha em vez de sair da página */
-function fipop(e){const eu=fiH&&!!e.state&&e.state.y!=null&&location.hash===fiU,ab=fiD.open;fiH=false;if(ab)fiD.close();if(!eu)return false;if(!ab)history.back();return true}
+function fipop(e){const eu=fiH&&!!e.state&&e.state.y!=null&&aqui()===fiU,ab=fiD.open;fiH=false;if(ab)fiD.close();if(!eu)return false;if(!ab)history.back();return true}
 fiD.addEventListener('close',()=>{fiQ=[]});
 const fiGo=id=>{fiD.close();go(id)};
 $('fixx').addEventListener('click',()=>fiD.close());
@@ -3110,6 +3118,7 @@ $('hcod').innerHTML='<h3>Códigos ativos</h3>'+[...document.querySelectorAll('#c
 $('hgr').innerHTML=PAG.map(g=>`<section class="hg" data-g="${g.g}"><h2>${g.n}</h2><div class="tiles">${g.p.map(([id,n,d,a,w])=>`<a class="tile${w?' wide':''}${id==='andares'?' sc':''}" href="#${id}"><span class="ta" aria-hidden="true">${id==='andares'?[1,2,3].map(f=>`<i><img src="img/b_mini${f}.jpg" alt="" decoding="async"></i>`).join(''):artOf(w?a:a.slice(0,1))}</span><span class="ti">${icoOf(id)}</span><b>${n}</b><small>${d}</small></a>`).join('')}</div></section>`).join('');
 /* troca de página */
 const closeNav=()=>{$('tabs').classList.remove('open');$('menub').setAttribute('aria-expanded','false');document.querySelectorAll('#tabs .g.open').forEach(g=>{g.classList.remove('open');g.querySelector('.gb').setAttribute('aria-expanded','false')})};
+const ancDe=a=>{if(a._h!=null)return a._h;const h=a.getAttribute('href')||'';return h[0]==='#'?h.slice(1):null};
 let PG='';
 /* atalhos para os blocos de uma página longa */
 function paintToc(){const s=PG&&$(PG),t=$('toc');if(!s){t.hidden=true;return}
@@ -3120,12 +3129,12 @@ function paintTitle(){document.title=(PG?$(PG).querySelector('h2').textContent.t
 function go(id,o={}){
  const el=id?$(id):null,sec=el&&el.closest('section.sec'),was=PG;
  if(q.value){q.value='';q.dispatchEvent(new Event('input'))}
- if(o.push!==false)try{const u='#'+(sec?id:'topo');if(fiH){fiH=false;history.replaceState(null,'',u)}else{history.replaceState({y:scrollY},'');history.pushState(null,'',u)}}catch(_){}
+ if(o.push!==false)try{const u=urlDe(sec?id:'');if(fiH){fiH=false;history.replaceState(null,'',u)}else{history.replaceState({y:scrollY},'');history.pushState(null,'',u)}}catch(_){}
  PG=sec?sec.id:'';const f=FLAT.findIndex(p=>p.id===PG),cur=FLAT[f];
  document.body.classList.toggle('home',!PG);
  if(cur)document.body.dataset.g=cur.g.g;else delete document.body.dataset.g;
  SECS.forEach(s=>s.classList.toggle('aberta',s===sec));
- document.querySelectorAll('#tabs a').forEach(a=>{const on=a.getAttribute('href')==='#'+(PG||'topo');a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ document.querySelectorAll('#tabs a').forEach(a=>{const on=ancDe(a)===(PG||'topo');a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  document.querySelectorAll('#tabs .g').forEach(g=>g.classList.toggle('has',!!cur&&g.dataset.g===cur.g.g));
  closeNav();
  if(cur&&was!==PG){
@@ -3139,9 +3148,13 @@ function go(id,o={}){
  else if(sec&&el!==sec)el.scrollIntoView({behavior:'instant',block:'start'});
  else scrollTo({top:0,behavior:'instant'});
  if(o.push!==false&&sec&&el===sec){const h=sec.querySelector('h2');h.tabIndex=-1;h.focus({preventScroll:true})}}
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();go(a.getAttribute('href').slice(1))});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href]'),id=a&&ancDe(a);if(id==null||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();go(id)});
+/* com o mouse, o dedo ou o foco em cima, o link mostra o endereço limpo (para ver, copiar ou abrir em outra aba); depois volta ao #id, que a tradução usa */
+const ancSai=a=>{if(a._h!=null){a.setAttribute('href','#'+a._h);a._h=null}},ancLk=e=>e.target.closest&&e.target.closest('a[href]');
+for(const n of['pointerover','focusin'])document.addEventListener(n,e=>{const a=ancLk(e),id=a&&a._h==null?ancDe(a):null;if(id!=null){a._h=id;a.setAttribute('href',urlDe(id))}});
+for(const n of['pointerout','focusout'])document.addEventListener(n,e=>{const a=ancLk(e);if(a&&!a.contains(e.relatedTarget))ancSai(a)});
 try{history.scrollRestoration='manual'}catch(_){}
-addEventListener('popstate',e=>{if(fipop(e))return;go(location.hash.slice(1),{push:false,y:e.state&&e.state.y})});
+addEventListener('popstate',e=>{if(fipop(e))return;const r=rotaDe();go(r,{push:false,y:e.state&&e.state.y});urlOk(r)});
 $('toc').addEventListener('click',e=>{const b=e.target.closest('button');if(b)$(PG).querySelectorAll('.h3s')[+b.dataset.i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})});
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('.gb');if(!b)return;const g=b.parentNode,o=!g.classList.contains('open');closeNav();if(o){g.classList.add('open');b.setAttribute('aria-expanded','true')}});
 $('menub').addEventListener('click',()=>{const o=$('tabs').classList.toggle('open');$('menub').setAttribute('aria-expanded',o)});
@@ -3158,7 +3171,7 @@ new MutationObserver(()=>{paintToc();paintTitle()}).observe(document.documentEle
   $('cdh').textContent=p2(Math.floor(s/3600));$('cdm').textContent=p2(Math.floor(s/60)%60);$('cds').textContent=p2(s%60);$('cdw').hidden=false;
   setTimeout(passo,s?(r%1000)+15:6e4)};
  quando();passo();new MutationObserver(quando).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
-go(location.hash.slice(1),{push:false});
+{const r=rotaDe();go(r,{push:false});urlOk(r)}
 /* partículas */
 const cv=$('fx'),cx=cv.getContext('2d');let P=[],vis=true,raf=0;
 const size=()=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);cv.width=r.width*d;cv.height=r.height*d;cx.setTransform(d,0,0,d,0,0)};
@@ -3344,10 +3357,10 @@ async function sbTok(){const job=async()=>{const s=ctR('ls-conta');if(!s||!s.r)t
  return navigator.locks?navigator.locks.request('ls-conta',job):job()}
 const sbA=async(p,o={})=>sbF(p,{...o,tok:await sbTok()});
 async function sbGo(p){const v=b64u(crypto.getRandomValues(new Uint8Array(48))),c=b64u(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v))));ctW('ls-pkce',{v,t:Date.now(),y:PG||'conta'});
- location.assign(`${SBU}/auth/v1/authorize?provider=${encodeURIComponent(PROV[p][0])}&redirect_to=${encodeURIComponent(location.origin+location.pathname.replace(/index\.html$/,''))}&code_challenge=${c}&code_challenge_method=s256`)}
+ location.assign(`${SBU}/auth/v1/authorize?provider=${encodeURIComponent(PROV[p][0])}&redirect_to=${encodeURIComponent(location.origin+(LIMPO?'/':location.pathname.replace(/index\.html$/,'')))}&code_challenge=${c}&code_challenge_method=s256`)}
 /* volta do Discord/Google com ?code= na barra de endereço */
 async function sbBack(){const q0=new URLSearchParams(location.search),h=new URLSearchParams(location.hash.slice(1)),code=q0.get('code'),err=q0.get('error')||h.get('error'),k=ctR('ls-pkce');if(!code&&!err)return false;
- ctW('ls-pkce',null);try{history.replaceState(null,'',location.pathname+'#conta')}catch(_){}go('conta',{push:false});
+ ctW('ls-pkce',null);try{history.replaceState(null,'',LIMPO?urlDe('conta'):location.pathname+'#conta')}catch(_){}go('conta',{push:false});
  if(err){say(err==='access_denied'?'Entrada cancelada.':'Não deu para entrar. Tente de novo.');return false}
  if(!k||!k.v||Date.now()-k.t>6e5){say('O tempo para entrar acabou. Tente de novo.');return false}
  try{sbKeep(await sbF('/auth/v1/token?grant_type=pkce',{m:'POST',body:{auth_code:code,code_verifier:k.v}}));return true}catch(_){say('Não deu para entrar. Tente de novo.');return false}}
