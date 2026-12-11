@@ -7,6 +7,7 @@
 <script>document.documentElement.classList.add('wl')</script>
 <style>@keyframes wl{to{opacity:1}}.wl body>:is(header,main,footer,nav,.bar){opacity:0;animation:wl .01s 4s forwards}</style>
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
+<meta name="author" content="abad0nz">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -76,17 +77,17 @@ button{font-family:inherit}
 .tabs{display:flex;gap:6px;flex:1;min-width:0}
 .tabs>a,.gb{flex:none;display:flex;align-items:center;gap:7px;height:40px;padding:0 15px;border:0;border-radius:99px;background:var(--s3);color:var(--ink);font:500 15px "Saira",sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .2s}
 .tabs>a:hover,.gb:hover{background:#2a4374}.tabs>a.on,.g.has .gb{background:var(--acc);color:#fff}
-.g{position:relative}.gb svg{transition:transform .2s}.g.open .gb svg{transform:rotate(180deg)}
+.g{position:relative;flex:none}.gb svg{transition:transform .2s}.g.open .gb svg{transform:rotate(180deg)}
 .mm{position:absolute;left:0;top:calc(100% + 14px);width:310px;display:none;gap:2px;padding:7px;border-radius:14px;border:1px solid var(--line);background:rgba(18,29,52,.99);box-shadow:0 14px 34px rgba(4,9,20,.6)}.g.open .mm{display:grid}
 .mm a{display:grid;gap:1px;padding:9px 13px;border-radius:10px;color:var(--ink);text-decoration:none}.mm a:hover{background:var(--s3)}.mm b{font-weight:600;font-size:16px}.mm small{font-size:13px;line-height:1.35;color:var(--mut)}.mm a.on{background:var(--acc);color:#fff}.mm a.on small{color:#e3ecff}
 .menub{display:none;flex:none;align-items:center;gap:8px;height:44px;padding:0 16px;border:0;border-radius:99px;background:var(--acc);color:#fff;font:600 15px "Saira",sans-serif;cursor:pointer}
 .tabs>a.jgm{background:#1b7d43;color:#fff}@media(min-width:1181px){.tabs>a.jgm{display:none}}
-@media(max-width:1180px){.menub{display:flex}#q{flex:1!important}
+@media(min-width:1181px){.tabs{min-width:max-content}}@media(min-width:1181px) and (max-width:1500px){.bar .logo b{display:none!important}.tabs>a,.gb{padding:0 12px}}@media(max-width:1180px){.menub{display:flex}.qbx{flex:1!important}
 .tabs{display:none;position:absolute;left:0;right:0;top:calc(100% + 8px);max-height:calc(100dvh - 92px);overflow-y:auto;padding:14px;border-radius:14px;border:1px solid var(--line);background:rgba(15,24,43,.995);box-shadow:0 18px 44px rgba(4,9,20,.7)}.tabs.open{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px;align-items:start}
 .tabs>a{grid-column:1/-1}.tabs>a.dir{display:none}.gb,.g.has .gb{height:28px;padding:0 6px;background:none!important;color:var(--h);font-weight:700;pointer-events:none}.gb svg{display:none}
 .mm{display:grid;position:static;width:auto;padding:0;border:0;background:none;box-shadow:none}.mm a{background:var(--card)}}
 @media(max-width:600px){.menub{padding:0 13px}.menub span{display:none}.mm{grid-template-columns:1fr 1fr;gap:6px}.mm small{display:none}.mm a{padding:11px 13px}.bar .in{gap:8px!important}.bar .x{display:none}}
-#q{flex:0 1 210px;font:16px "Saira",sans-serif;height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--s2);color:var(--ink)}
+.qbx{position:relative;flex:0 1 270px;min-width:130px}#q{width:100%;font:16px "Saira",sans-serif;height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--s2);color:var(--ink)}
 #q:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px rgba(80,150,255,.25)}
 .x{flex:none;width:40px;height:40px;border-radius:50%;background:var(--red);border:0;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 6px rgba(232,96,90,.4);transition:transform .15s}
 .x:hover{transform:scale(1.08)}
@@ -347,6 +348,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 .cur span{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 .cur span::before{content:"";width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-top:12px solid var(--c)}
 .cur p{margin:0;font-size:14px;color:var(--mut)}
+.trh{display:flex;align-items:center;gap:13px;margin-bottom:10px}.trh h3,.trh p{margin:0}.trh h3{font-size:20px}.tri{flex:none;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--tile);border:1px solid var(--hov);color:#14305f}.inh.cem{background:none;border:1px solid var(--line)}
 .races{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}
 .race{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;transition:transform .2s,border-color .2s}
 .race:hover{transform:translateY(-2px);border-color:var(--hov)}
@@ -452,7 +454,21 @@ button.ing{color:inherit;font-family:inherit;line-height:inherit;text-align:left
 .fo b{display:block;font-size:16px;font-weight:600;line-height:1.25;color:var(--ink);overflow-wrap:anywhere}.fo b mark{background:none;color:#8fc0ff}.fo small{display:flex;flex-wrap:wrap;gap:0 6px;font-size:13px;line-height:1.35;color:var(--mut)}.fo small span+span::before{content:"· "}
 .fo .mais{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--mut);font-size:20px;line-height:1}
 .fo.at{background:#1d3767}.fo.at .mais{background:var(--acc);border-color:var(--acc);color:#fff}.fo.tem .mais{color:#7be0a0;font-size:15px;font-weight:700}.fo.tem.at .mais{color:#fff}
-.fop .empty{margin:0;padding:16px 12px}.fform .fcl{background:var(--s2);border:1px solid var(--line)}
+.fop .empty{margin:0;padding:16px 12px}
+/* pets e montarias */
+.tga{display:flex;align-items:center;gap:12px;margin:26px 0 4px;font-size:26px;font-weight:700}.tga span{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--h);color:#0a1425}.tga.mon span{background:#f0b64a}.tga+p{margin:0 0 12px}.searching .tga,.searching .tga+p{display:none}
+.tame{position:relative}.tse{position:absolute;left:24px;top:24px;z-index:2;padding:3px 11px;border-radius:99px;font-size:13px;font-weight:700;background:#14503f;color:#b6f5dd}.tse.mon{background:#f0b64a;color:#2b1c00}
+.tame:not(:has(.tim,.tesc)) .tse{position:static;display:inline-block;margin-bottom:8px}.tame.mon{border-color:rgba(240,182,74,.55)}.tame.mon .tim{height:210px}
+.tesc{position:relative;height:130px;margin:0 0 10px;border-radius:10px;overflow:hidden;background:var(--tile)}.tesc img{position:absolute;display:block}.tesc .tgr{width:400px;right:-150px;bottom:-22px;filter:brightness(0);opacity:.17}.tesc .tpe{width:80px;left:24%;bottom:9px;filter:drop-shadow(0 3px 3px rgba(0,0,0,.3))}.tesc em{position:absolute;right:10px;top:10px;max-width:52%;font-style:normal;font-size:12.5px;font-weight:600;line-height:1.25;text-align:right;color:#16294d}
+/* crédito de quem fez a wiki */
+.cria{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;width:fit-content;max-width:100%;margin:0 0 16px;padding:10px 12px;border:1px solid var(--line);border-radius:16px;background:rgba(15,24,43,.92)}.crn{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,#4b8dff,#9a82ff);color:#fff;font-size:22px;font-weight:800}.cria small{display:block;font-size:13px;line-height:1.3;color:var(--mut)}.cria b{display:block;font-size:19px;line-height:1.2;color:var(--ink)}.cria .btn{display:inline-flex;align-items:center;justify-content:center;height:42px;padding:0 18px;margin-left:8px;background:#5865f2;color:#fff;gap:8px;text-decoration:none}.hcr{color:#dbe7ff;font-size:14px;font-weight:600;text-decoration:none}.hcr b{color:#fff}.hcr:hover b{text-decoration:underline}
+/* lista da pesquisa do topo */
+.fo small b{display:inline;font-size:inherit;color:inherit}.qo .fot{color:#14305f}
+.qop{left:auto;right:0;top:calc(100% + 16px);width:min(520px,94vw);max-height:min(600px,72vh)}.qo{grid-template-columns:46px minmax(0,1fr) auto}.qo .fot .ph,.qo .fot img{width:100%;height:100%;object-fit:contain}.qo .fot .rim2{object-fit:cover;object-position:50% 15%}.qo .fot.pgi{background:var(--h);border-color:transparent;color:#0a1425}.qo .fot.pgi svg{width:25px;height:25px;stroke:#0a1425}.qo .fot.let{font-weight:700;font-size:20px;color:#16294d}
+.qo em{font-style:normal;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--s3);color:#c6d3ea;white-space:nowrap}.qo.at em{background:rgba(255,255,255,.16);color:#fff}
+.qtd{border-top:1px solid var(--line);margin-top:6px;border-radius:0 0 12px 12px}.qtd .fot{background:var(--s3);color:var(--ink)}.qtd .fot svg{width:20px;height:20px}
+@media(max-width:760px){.qbx{position:static;min-width:0}.qop{left:0;right:0;width:auto;top:calc(100% + 8px);max-height:min(560px,62dvh)}}
+.acha{animation:acha 2.600s ease-out}@keyframes acha{0%,55%{box-shadow:0 0 0 3px var(--acc),0 0 34px rgba(80,150,255,.6)}100%{box-shadow:0 0 0 3px transparent,0 0 0 transparent}}.fform .fcl{background:var(--s2);border:1px solid var(--line)}
 #farm input:focus-visible{outline:3px solid rgba(80,150,255,.35);border-color:var(--acc)}#farm .card:hover{transform:none}.fopt{margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}.fopt button{flex:none;white-space:nowrap}
 .flist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;align-items:start;min-width:0}.flist>.empty{grid-column:1/-1}
 .ft .ih input{width:62px;height:36px;padding:0 8px;text-align:center;border:1px solid var(--line);border-radius:10px;background:var(--s2);color:var(--ink);font:600 15px "Saira",sans-serif}.ft .ii{overflow:hidden}.fx{flex:none;width:36px;height:36px;border:0;border-radius:50%;background:var(--s2);color:var(--mut);font-size:20px;line-height:1;cursor:pointer}.fx:hover{background:var(--red);color:#fff}
@@ -540,7 +556,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .rota .rh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.rota .rh b{font-size:18px}.rota .rh .pill{height:24px;padding:0 10px;font-size:12.5px}.rota p{margin:5px 0 0;max-width:72ch}.rota .rc{margin-top:9px}
 .rota label{display:flex;align-items:center;gap:8px;min-height:40px;cursor:pointer;font-size:14px;color:var(--mut)}.rota input{width:22px;height:22px;margin:0;accent-color:var(--acc)}.rota .feito{opacity:.6}.rota .feito .rn{background:var(--s3)}
 @media(max-width:600px){.rota li{grid-template-columns:32px minmax(0,1fr);gap:8px 12px}.rota .rn{width:32px;height:32px}.rota label{grid-column:2}}
-.rota .rx{color:var(--mut);font-size:15px}.pv{margin-top:10px}.pv summary{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:99px;border:1px solid var(--hov);background:var(--s3);font-weight:600;font-size:14px;cursor:pointer;list-style:none}.pv summary::-webkit-details-marker{display:none}.pv summary:hover{border-color:var(--acc)}.pv summary:focus-visible{outline:3px solid rgba(80,150,255,.55);outline-offset:2px}
+.rota .rx{color:var(--mut);font-size:15px}
 .pv img,.gimg{display:block;max-width:100%;height:auto;margin-top:10px;border-radius:10px;border:1px solid var(--line)}.gimg{margin:0 0 14px;width:100%;max-width:860px}
 .twr{overflow-x:auto}.twr td:not(:first-child),.twr th:not(:first-child){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .xpt{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin:10px 0}.xpt div{background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:8px 10px}.xpt small{display:block;color:var(--mut);font-size:12.5px}.xpt b{font-size:18px;font-variant-numeric:tabular-nums}.xpt .calc{border-style:dashed}.xpt .calc b{font-weight:500}
@@ -556,7 +572,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 #coadm{display:grid;gap:10px}#coadm[hidden]{display:none}#coadm h3{margin:0}#coadm .mut{margin:0}#copl{display:grid;gap:10px}#copb{justify-self:start}#cocfg{display:grid;gap:8px;justify-items:start;border-top:1px solid var(--line);padding-top:12px}#cocfg label{width:100%}.cnum{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 8px;border-radius:99px;background:var(--acc);color:#fff;font-size:15px}
 .comm .cofo{width:64px;height:64px;flex:none;border-radius:10px;object-fit:cover;background:var(--s2)}.ob.pre{white-space:pre-line;overflow-wrap:anywhere}.comm .in b{overflow-wrap:anywhere}.cby{margin:0;font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:2px 8px}
 /* pessoas com a wiki aberta agora: só em tela de computador */
-#onl{position:fixed;left:18px;bottom:18px;z-index:30;display:none;align-items:center;gap:8px;padding:7px 14px 7px 12px;border-radius:99px;background:rgba(13,24,46,.88);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.35);color:var(--mut);font-size:14px;line-height:1.3;cursor:default;animation:onin .4s ease-out}
+#onl{position:fixed;left:18px;bottom:18px;z-index:29;display:none;align-items:center;gap:8px;padding:7px 14px 7px 12px;border-radius:99px;background:rgba(13,24,46,.88);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.35);color:var(--mut);font-size:14px;line-height:1.3;cursor:default;animation:onin .4s ease-out}
 #onl b{color:var(--ink);font-size:15px;font-variant-numeric:tabular-nums}
 #onl i{position:relative;width:9px;height:9px;border-radius:50%;background:#3ddc84}
 #onl i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#3ddc84;animation:onp 2.4s ease-out infinite}
@@ -576,7 +592,7 @@ footer{margin-top:20px;font-size:14px;color:var(--mut)}
 @media(max-width:600px){.mv{grid-template-columns:minmax(0,1fr) auto}.mv>div:nth-child(2){grid-column:1/-1;order:3}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 8px;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}.stack td:empty{display:none}.wh .sub{padding-left:0}}
 /* páginas: a tela inicial mostra os atalhos e cada seção abre sozinha; cada grupo tem a sua cor (--h) */
 :root{--h:#4b8dff;--pad:clamp(14px,2vw,22px)}
-[data-g=mundo]{--h:#35b592}[data-g=itens]{--h:#ec8a55}[data-g=ferramentas]{--h:#9a82ff}[data-g=guia]{--h:#4b8dff}
+[data-g=mundo]{--h:#35b592}[data-g=itens]{--h:#ec8a55}[data-g=ferramentas]{--h:#9a82ff}[data-g=guia]{--h:#4b8dff}[data-g=heroi]{--h:#f07fa8}
 section.sec{display:none;margin-top:12px;scroll-margin-top:400px}section.sec.aberta,.searching section.sec{display:block}.searching section.sec{margin-top:18px}
 body:not(.home) #topo,body:not(.home) #home,body.home :is(#crumb,#pn),.searching :is(#topo,#home,#crumb,#toc,#pn,.h3s){display:none!important}
 main [hidden]{display:none!important}
@@ -680,7 +696,7 @@ main [hidden]{display:none!important}
  <a class="logo" href="#topo" aria-label="LINK START! Wiki, ir ao topo"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M4 4h16M6 4v16M18 4v16M4 20h16M10 9h4v6h-4z"/></svg></i><b>LINK START! Wiki</b></a>
  <button type="button" class="menub" id="menub" aria-expanded="false" aria-controls="tabs" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></button>
  <nav class="tabs" id="tabs" aria-label="Seções"></nav>
- <input id="q" type="search" placeholder="Buscar…" aria-label="Buscar na wiki">
+ <div class="qbx"><input id="q" type="search" placeholder="Buscar…" aria-label="Buscar na wiki" role="combobox" aria-expanded="false" aria-controls="qop" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><div class="fop qop" id="qop" role="listbox" aria-label="Buscar na wiki" hidden></div></div>
  <div class="lang" id="lang" data-noi18n><button type="button" id="langb" aria-haspopup="true" aria-expanded="false" aria-label="Idioma"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span id="langc">PT</span><svg class="cv" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
   <div class="lm" id="langm" role="menu"><button type="button" role="menuitemradio" data-l="en"><b>EN</b>English</button><button type="button" role="menuitemradio" data-l="pt"><b>PT</b>Português</button><button type="button" role="menuitemradio" data-l="es"><b>ES</b>Español</button></div></div>
  <a id="ctb" href="#conta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-4.5 4-7 8-7s7.4 2.5 8 7"/></svg><span>Entrar</span></a>
@@ -697,7 +713,7 @@ main [hidden]{display:none!important}
    <a class="player" id="ply" href="#conta" title="Cada hora na wiki vale 1 nível"><span class="plf" id="plf"></span><span class="pli"><span class="nm"><span id="pln" data-noi18n>Player</span><span class="plv" id="plv" data-noi18n>Lv. 1</span></span><span class="hp" aria-hidden="true" style="display:block"><i></i></span><span class="plr"><span class="bat" aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span></span><span class="plt"><b id="plh" data-noi18n>0 min</b> <span>na wiki</span></span></span></span></a>
   </div>
   <div class="title">
-   <span class="tag">Fan wiki · não oficial</span>
+   <span class="tag">Fan wiki · não oficial</span> <a class="hcr" href="https://discord.com/users/315638619119419394" target="_blank" rel="noopener"><span>Wiki criada por</span> <b data-noi18n>abad0nz</b></a>
    <div class="h1w"><span class="glow" aria-hidden="true">LINK START!</span><h1>LINK START!</h1></div>
    <p>Guia feito por fãs do RPG de mundo aberto do Roblox: suba os andares, domine as Sword Skills e não perca suas três vidas.</p>
    <div class="cdw" id="cdw" role="timer" hidden>
@@ -820,7 +836,7 @@ main [hidden]{display:none!important}
  <h3 class="h3s">A rota</h3>
  <p class="rpg"><span>Passos feitos:</span> <b id="rfe">0</b> <button type="button" class="btn sm" id="rlim">Desmarcar tudo</button></p>
  <ol class="rota" id="rolist"></ol>
- <p class="mut">Rota baseada no guia de lançamento de <b>Artorias</b>, testado na beta em 10 de dezembro. Missões e recompensas podem mudar depois do lançamento.</p><p class="mut">Os prints também são desse guia, que ainda não tem a parte do Andar 2.</p>
+ <p class="mut">Rota baseada no guia de lançamento de <b>Artorias</b>, testado na beta em 10 de dezembro. Missões e recompensas podem mudar depois do lançamento.</p><p class="mut">O guia ainda não tem a parte do Andar 2.</p>
  <h3 class="h3s">Você está no ritmo?</h3>
  <div class="card" data-f><p>O que a conta do guia tinha ao terminar cada passo, sem grupo e sem poção de EXP. Deu quase o nível 8 em menos de meia hora.</p>
   <div class="twr"><table><thead><tr><th>Depois do passo</th><th>Nível</th><th>EXP</th></tr></thead><tbody>
@@ -832,7 +848,6 @@ main [hidden]{display:none!important}
    <tr><td>11, repetindo a missão dos lobos</td><td>8</td><td>5734 / 9216</td></tr>
   </tbody></table></div></div>
  <h3 class="h3s">Em grupo grande</h3>
- <img class="gimg" src="img/g_grupo.jpg" width="860" height="312" alt="Grupo de jogadores reunido na beta, com os nomes escondidos" loading="lazy" decoding="async">
  <div class="grid">
   <div class="card" data-f><h3>Combinem antes</h3><p>O plano é para 20 pessoas, em 5 grupos de 4. Escolham o servidor antes de o jogo abrir.</p><p class="mut">O guia conta com 2 ou 3 servidores: um dos brasileiros, um do grupo Carnival e um dos aliados.</p></div>
   <div class="card" data-f><h3>Guardem para o Andar 3</h3><p>Se cair Cardinal Heart ou Divine Stone of Returning Soul no Illfang, não vendam. São mais úteis no Andar 3.</p></div>
@@ -849,8 +864,8 @@ main [hidden]{display:none!important}
  <div class="card" data-f><p>Quanto falta para subir de cada nível. Do 1 ao 10 são 41.040 EXP no total.</p><div class="xpt" id="xpt"></div><p class="mut">A conta é 144 × nível × nível. Ela bate com os seis níveis vistos no jogo (2, 3, 4, 5, 7 e 8). Os outros foram calculados.</p></div>
  <h3 class="h3s">Preços no Andar 1</h3>
  <div class="g2">
-  <div class="card" data-f><h3>Ferreiro</h3><dl class="kv"><dt>Iron Dagger</dt><dd>260 Col</dd><dt>Iron Sword</dt><dd>400 Col</dd><dt>Iron Spear</dt><dd>450 Col</dd><dt>Iron Greatsword</dt><dd>520 Col</dd><dt>Iron Shield</dt><dd>380 Col</dd><dt>Coal</dt><dd>75 Col</dd><dt>Fishing Rod</dt><dd>150 Col</dd><dt>Lumbering Axe</dt><dd>200 Col</dd><dt>Pickaxe</dt><dd>200 Col</dd></dl><details class="pv"><summary>Ver print</summary><img src="img/g_ferreiro.jpg" width="1000" height="509" alt="Loja do ferreiro, com os preços" loading="lazy" decoding="async"></details></div>
-  <div class="card" data-f><h3>Alfaiate</h3><dl class="kv"><dt>Hood</dt><dd>150 Col</dd><dt>Leather Cap</dt><dd>120 Col</dd><dt>Leather Underarmor</dt><dd>300 Col</dd><dt>Leather Coat</dt><dd>260 Col</dd><dt>Leather Pants</dt><dd>200 Col</dd></dl><p class="mut">O Hood vem em preto, marrom, cinza e branco, todos pelo mesmo preço.</p><details class="pv"><summary>Ver print</summary><img src="img/g_alfaiate.jpg" width="1000" height="522" alt="Loja do alfaiate, com os preços" loading="lazy" decoding="async"></details></div>
+  <div class="card" data-f><h3>Ferreiro</h3><dl class="kv"><dt>Iron Dagger</dt><dd>260 Col</dd><dt>Iron Sword</dt><dd>400 Col</dd><dt>Iron Spear</dt><dd>450 Col</dd><dt>Iron Greatsword</dt><dd>520 Col</dd><dt>Iron Shield</dt><dd>380 Col</dd><dt>Coal</dt><dd>75 Col</dd><dt>Fishing Rod</dt><dd>150 Col</dd><dt>Lumbering Axe</dt><dd>200 Col</dd><dt>Pickaxe</dt><dd>200 Col</dd></dl></div>
+  <div class="card" data-f><h3>Alfaiate</h3><dl class="kv"><dt>Hood</dt><dd>150 Col</dd><dt>Leather Cap</dt><dd>120 Col</dd><dt>Leather Underarmor</dt><dd>300 Col</dd><dt>Leather Coat</dt><dd>260 Col</dd><dt>Leather Pants</dt><dd>200 Col</dd></dl><p class="mut">O Hood vem em preto, marrom, cinza e branco, todos pelo mesmo preço.</p></div>
  </div>
 </section>
 <section class="sec win" id="andares">
@@ -957,18 +972,21 @@ main [hidden]{display:none!important}
  </div>
 </section>
 
-<section class="sec win" id="personagem">
- <div class="wh"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></span><h2>Criação de personagem</h2><span class="sub">O traço vale para a vida inteira do personagem.</span></div>
- <h3 class="h3s">Raças <span class="pill o">12</span></h3>
- <p class="mut" style="margin:-4px 0 12px">A barra mostra a chance de sortear cada raça. Dá para trocar com Race Reroll.</p>
+<section class="sec win" id="racas">
+ <div class="wh"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></span><h2>Raças</h2><span class="sub">A barra mostra a chance de sortear cada raça. Dá para trocar com Race Reroll.</span></div>
  <div class="races" id="races"></div>
- <h3 class="h3s">Traços <span class="pill o">9</span></h3>
- <p class="mut" style="margin:-4px 0 12px">Cada traço deixa um atributo passar de 75 e ir até 100, e dá uma habilidade herdada.</p>
+ </section>
+<section class="sec win" id="tracos">
+ <div class="wh"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.600 6.100.800-4.500 4.200 1.100 6.100L12 16.800l-5.400 2.900 1.100-6.100L3.200 9.400l6.100-.800z"/></svg></span><h2>Traços</h2><span class="sub">O traço vale para a vida inteira do personagem.</span></div>
+ <p class="mut" style="margin:0 0 12px">Cada traço deixa um atributo passar de 75 e ir até 100, e dá uma habilidade herdada.</p>
  <div class="grid" id="traits"></div>
- <h3 class="h3s">Atributos</h3>
- <p class="mut" style="margin:-4px 0 12px">Cada atributo dá um bônus a cada 10 pontos e libera habilidades com 25, 50, 75 e 100 pontos.</p>
+ </section>
+<section class="sec win" id="atributos">
+ <div class="wh"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-6M12 20V4M19 20v-10"/></svg></span><h2>Atributos</h2><span class="sub">Cada atributo dá um bônus a cada 10 pontos e libera habilidades com 25, 50, 75 e 100 pontos.</span></div>
  <div class="grid" id="stats"></div>
- <h3 class="h3s">Aparência e cabelo</h3>
+ </section>
+<section class="sec win" id="aparencia">
+ <div class="wh"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c5 1 7-2 7-5M9.500 13.500L18 4a2 2 0 0 1 3 3l-8.500 9"/></svg></span><h2>Aparência</h2><span class="sub">Rosto, cores e cabelos do catálogo do Roblox.</span></div>
  <div class="g2"><div class="card" data-f><h3>Aparência</h3><ul><li>Masculino ou feminino, com listas de nome e sobrenome</li><li>Cor dos olhos e da pele, com olho “swordsman”, e expressão do rosto</li><li>Botão <b>Begin</b> embaixo do boneco, para começar</li></ul></div>
   <div class="card" data-f><h3>Cabelos do catálogo</h3><ol class="steps"><li>No catálogo do Roblox, abra o cabelo que quiser e copie o link ou o número que vem depois de <b>/catalog/</b>.</li><li>Na criação, na caixa <b>Additional Hairs</b>, cole em “Paste a hair's id or link” e clique em Add.</li><li>Dá para empilhar até <b>5 cabelos</b>. Se o cabelo do seu avatar atrapalhar, marque “Hide avatar's hair”.</li></ol></div></div>
 </section>
@@ -1095,7 +1113,7 @@ main [hidden]{display:none!important}
 </section>
 
 <nav id="pn" aria-label="Páginas"></nav>
-<footer><p><a href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener">Jogar no Roblox</a></p><p><b>LINK START! Fan Wiki</b> é feita por fãs, sem ligação com os criadores do jogo ou com o Roblox. Imagens das criaturas, raças e familiares: <a href="https://linkstart.fandom.com/wiki/LinkStart_Wiki">LinkStart Wiki (Fandom)</a>, licença CC BY-SA. As outras ilustrações são desta wiki. Informações da beta de dezembro de 2026, de prints do jogo e destas fontes: <a href="https://trello.com/b/RXPuVmHp/link-start-fan-made">Trello Link Start [Fan Made]</a> · <a href="https://linkstart.wiki/">linkstart.wiki</a> · <a href="https://link-start-game.wiki/">link-start-game.wiki</a> · <a href="https://www.treyexgaming.com/roblox-link-start-beginner-guide/">Treyex Gaming</a> · <a href="https://grindnstrat.com/link-start-weapon-tier-list/">Grind n Strat</a> · <a href="https://bloxidex.com/games/link-start/">Bloxidex</a></p></footer>
+<footer><div class="cria"><span class="crn" aria-hidden="true">A</span><div><small>Wiki criada por</small><b data-noi18n>abad0nz</b></div><a class="btn" href="https://discord.com/users/315638619119419394" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.319 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.042-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.011c3.928 1.794 8.18 1.794 12.061 0a.074.074 0 0 1 .079.01c.12.099.246.198.373.292a.077.077 0 0 1-.007.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span data-noi18n>Discord</span></a></div><p><a href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener">Jogar no Roblox</a></p><p><b>LINK START! Fan Wiki</b> é feita por fãs, sem ligação com os criadores do jogo ou com o Roblox. Imagens das criaturas, raças e familiares: <a href="https://linkstart.fandom.com/wiki/LinkStart_Wiki">LinkStart Wiki (Fandom)</a>, licença CC BY-SA. As outras ilustrações são desta wiki. Informações da beta de dezembro de 2026, de prints do jogo e destas fontes: <a href="https://trello.com/b/RXPuVmHp/link-start-fan-made">Trello Link Start [Fan Made]</a> · <a href="https://linkstart.wiki/">linkstart.wiki</a> · <a href="https://link-start-game.wiki/">link-start-game.wiki</a> · <a href="https://www.treyexgaming.com/roblox-link-start-beginner-guide/">Treyex Gaming</a> · <a href="https://grindnstrat.com/link-start-weapon-tier-list/">Grind n Strat</a> · <a href="https://bloxidex.com/games/link-start/">Bloxidex</a></p></footer>
 </main>
 
 <dialog id="pk" aria-labelledby="pkt" tabindex="-1">
@@ -2334,7 +2352,6 @@ const RIM={"Human":"r_human","Varenni":"r_varenni","Kaith":"r_kaith","Saelith":"
 $('races').innerHTML=RACES.map(([n,p,a])=>`<div class="race${p?'':' dev'}" data-f>${RIM[n]?`<img class="rim" src="img/${RIM[n]}.webp" alt="" loading="lazy">`:''}<div class="rh"><b>${n}</b><span class="pc">${p?p+'%':'Dev'}</span></div><div class="rb"><i style="width:${Math.max(3,p/20*100)}%"></i></div><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 
 const TRAITS=[["Warrior","Prowess","Iron Guard","Seu Parry é 25% maior."],["Rogue","Agility","Habilidade herdada","Esquivas dão 0,05 s a mais de invencibilidade (e mantêm a imunidade a veneno)."],["Leader","Command","Venom Blood","Aperte G: todos perto de você batem 20% mais forte por 30 s. Recarga de 5 min."],["Blacksmith","Craftsmanship","Fine Make","O Fine Make (50) dobra um dos stats extras das armas que você forja, em vez do bônus de 10% de dano. O Masterpiece (100) também muda. Suas armas saem em tier mais alto com um pouco mais de frequência."],["Alchemist","Brewing","Arremessar poções","Com uma poção na mão, aperte R para arremessá-la. Algumas não podem ser arremessadas e outras ficam mais fracas. Soma Toxicidade e não funciona com ela cheia. Você continua com o caldeirão."],["Beast Tamer","Taming","Beast Whisperer","Criaturas domáveis se interessam por você 10 vezes mais que pelos outros."],["Survivalist","Survival","Second Wind","Abaixo de 20% de HP, recupera 10% em 3 s e para veneno e queimadura. Recarga de 3 min. Você continua com a fogueira."],["Strategist","Intelligence","New Map","Seu mapa mostra o andar inteiro, mesmo sem explorar, amigos, guilda e grupo em qualquer lugar, e todos os outros a até 250 studs como pontos vermelhos."],["Jack of All Trades","","Um pouco de tudo","Nenhum atributo passa de 75, mas a cada 10 níveis você ganha 5 pontos extras: 250 no nível 100 em vez de 200."]];
-$('traits').innerHTML=TRAITS.map(([n,s,k,t])=>`<div class="card trait" data-f><h3>${n}</h3><p class="mut">${s?`${s} pode ir até <b>100</b>`:'Sem atributo acima de 75'}</p><div class="inh"><span class="lbl">Herdada</span><b>${k}</b><p>${t}</p></div></div>`).join('');
 
 const STATS=[["Prowess","Dano +1% a cada 10 pontos",[["Battle Rhythm","Cada golpe da sequência básica bate 3% mais forte que o anterior, até 15%."],["Skill Mastery","A espera entre sword skills cai de 0,5 s para 0,4 s."],["Overdrive","Um skill connect custa 1 segmento de SP em vez de 2."],["Bloodlust","Cada ataque que acerta cura 3% do dano causado."]]],
 ["Craftsmanship","A cada 10 pontos, arma forjada com mais chance de sair tier S (+0,09%), A (+0,81%) ou B (+1,6%). Reparo −3% e +0,2% de chance de criar em dobro.",[["Thrift","Cada lingote fundido tem 25% de chance de render outro. Reparos custam metade."],["Fine Make","Toda arma que você forja é 10% mais forte."],["Enchant","No ferreiro, coloque Fogo, Veneno ou Paralisia numa arma (só funciona em jogadores)."],["Masterpiece","Toda arma forjada ganha mais um stat extra, 50% mais forte, que o Fine Make pode dobrar. Dá para dar nome a ela."]]],
@@ -2344,6 +2361,9 @@ const STATS=[["Prowess","Dano +1% a cada 10 pontos",[["Battle Rhythm","Cada golp
 ["Intelligence","SP máx. +4 a cada 10 pontos (cada 10 de SP é mais um segmento)",[["Appraisal","Veja tudo de itens que não são seus (durabilidade, tentativas de melhoria, qualidade, criador e encantamento) no bazar e em bolsas no chão. Trave num jogador para ver o que ele veste."],["Analyze","Trave num monstro para ver nível, HP exato, postura e o dano dos golpes."],["Mind's Eye","Ainda desconhecido."],["Bestiary Mastery","Monstros com página Mastered no bestiário dropam 25% mais para você, e os drops raros saem com o dobro de frequência."]]],
 ["Brewing","Força das poções +1,5% a cada 10 pontos",[["Slow Steep","As poções que você bebe duram 50% mais."],["Hidden Brew","Você sabe fazer poções contaminadas."],["Potent Brews","Poções que você faz são 20% mais fortes para quem beber."],["Philosophers' Draught","Sua barra de Toxicidade aguenta o dobro."]]],
 ["Taming","Habilidade do familiar +10% e +4% de chance de animais gostarem de você, a cada 10 pontos",[["Recarga do familiar","A habilidade do familiar recarrega 25% mais rápido."],["Quick Bond","Ao morrer, aparece a opção de sacrificar um familiar para voltar sem perder vida. Sem limite: 5 familiares, 5 voltas. Dá para desligar."],["Long Heart","Permite domar montarias."],["Beast Master","A cada 3 s o familiar ataca o último alvo que você acertou a até 60 studs, ou o chefe. Contra jogadores em duelo ou fora do grupo e da guilda, só a cada 6 s e com metade da força."]]]];
+/* um ícone por traço (a wiki ainda não tem os ícones do jogo) */
+const TRI={Warrior:'<path d="M20 4l-9.5 9.5M20 4h-4L8 12l4 4 8-8zM6 13l5 5M8.5 15.5L4 20"/>',Rogue:'<path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>',Leader:'<path d="M5 21V4M5 4h13l-3 4.5L18 13H5"/>',Blacksmith:'<path d="M13 5l6 6M15.5 2.5l6 6-4 4-6-6zM13.5 8.5L3.5 18.5l2 2 10-10"/>',Alchemist:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M7.5 14h9"/>','Beast Tamer':'<circle cx="5.5" cy="10" r="2"/><circle cx="18.5" cy="10" r="2"/><circle cx="9.5" cy="5.5" r="2"/><circle cx="14.5" cy="5.5" r="2"/><path d="M12 11.5c-3 0-5 3-5 5.5 0 2 2 3 5 3s5-1 5-3c0-2.500-2-5.500-5-5.500z"/>',Survivalist:'<path d="M12 3c1 4 5 5.500 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 .3 1.500 1 2 1.500 2C10 8 10.500 5 12 3zM4 21l16-2M4 19l16 2"/>',Strategist:'<path d="M9 4L3 6.500v13L9 17l6 3 6-2.500v-13L15 7zM9 4v13M15 7v13"/>','Jack of All Trades':'<path d="M12 2.500l3.500 4-3.500 4-3.500-4zM12 13.500l3.500 4-3.500 4-3.500-4zM6 8l3.500 4L6 16l-3.500-4zM18 8l3.500 4-3.500 4-3.500-4z"/>'};
+$('traits').innerHTML=TRAITS.map(([n,s,k,t])=>{const c=s&&STATS.find(x=>x[0]===s)[2][3];return`<div class="card trait" data-f><div class="trh"><span class="tri" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${TRI[n]||''}</svg></span><div><h3>${n}</h3><p class="mut">${s?`${s} pode ir até <b>100</b>`:'Sem atributo acima de 75'}</p></div></div><div class="inh"><span class="lbl">Herdada</span><b>${k}</b><p>${t}</p></div>${c?`<div class="inh cem"><span class="lbl">Libera com 100 pontos</span><b>${c[0]}</b><p>${c[1]}</p></div>`:''}</div>`}).join('');
 $('stats').innerHTML=STATS.map(([n,b,sk])=>`<div class="card stat" data-f><h3>${n}</h3><p class="mut">${b}</p><ol class="tiers">${sk.map(([k,t],i)=>`<li><span>${(i+1)*25}</span><div><b>${k}</b><p>${t}</p></div></li>`).join('')}</ol></div>`).join('');
 
 const TIM={"Truffle Mole":"t_truffle","Giant Truffle Mole":"t_giant","Ragout Rabbit":"rabbit","Squirrel":"squir","Owl":"owl","Whip Spider":"whip","Leo Tiger":"leo","Burl":"lurker"};
@@ -2366,7 +2386,11 @@ Owl:['Mergulha no alvo e deixa sangrando.',['24% do golpe leve + 30% em sangrame
 const tmx=(n,f,ef)=>{const m=TMM[n],box=(l,t,v,c)=>`<div class="${c}"><small><b>${l}</b><span>Taming ${t}</span></small>${v.map(s=>s[0]==='+'?`<p data-src="${esc(s)}">${esc(tr(s))}</p>`:`<p>${s}</p>`).join('')}</div>`;
  if(!m)return`<p class="fxp">${ef}</p>${/Taming 75/.test(ef)?'':'<p class="ob pend">Ninguém anotou com quanto de Taming isso foi medido, então ainda não dá para calcular o mínimo e o máximo.</p>'}`;
  return`<p class="fxp">${m[0]}</p><div class="tmm">${box('Mínimo',(f-1)*10,m[1],'mn')}${box('Máximo',100,m[2],'mx')}</div>`};
-$('tames').innerHTML=TAMES.map(([f,ms])=>`<h3 class="h3s">Andar ${f}</h3><div class="grid">${ms.map(([n,fo,lo,ef])=>`<div class="card tame" data-f${fi_('p',n)}>${TIM[n]?`<img class="tim" src="img/${TIM[n]}.webp" alt="" loading="lazy">`:''}<h3>${nb('p',n)}</h3><dl class="kv"><dt>Comida</dt><dd>${fo}</dd><dt>Onde</dt><dd>${lo}</dd></dl>${tmx(n,f,ef)}</div>`).join('')}</div>`).join('')+'<p class="mut" style="margin-top:14px"><b>Mínimo</b> é com o Taming que o andar pede para domar: 0 no Andar 1, 10 no Andar 2 e 20 no Andar 3. <b>Máximo</b> é com Taming 100, que só o traço Beast Tamer alcança. Sem o traço, Taming para em 75.</p><p class="mut">A cada 10 pontos em Taming, a habilidade fica 10% mais forte. Com Taming 25, ela recarrega 25% mais rápido. Com Taming 100, o Beast Master faz o familiar atacar também o seu alvo a cada 3 s.</p>';
+/* montarias são as que você monta; o resto é pet. A Truffle Mole aparece no tamanho certo: 1/5 da Giant */
+const MONTA=new Set(['Giant Truffle Mole','Leo Tiger']);
+const tcard=(f,[n,fo,lo,ef])=>{const m=MONTA.has(n);return`<div class="card tame${m?' mon':''}" data-f${fi_('p',n)}><span class="tse${m?' mon':''}">${m?'Montaria':'Pet'}</span>${n==='Truffle Mole'?'<div class="tesc"><img class="tgr" src="img/t_giant.webp" alt="" loading="lazy"><img class="tpe" src="img/t_truffle.webp" alt="" loading="lazy"><em>A Giant é 5 vezes maior</em></div>':TIM[n]?`<img class="tim" src="img/${TIM[n]}.webp" alt="" loading="lazy">`:''}<h3>${nb('p',n)}</h3><dl class="kv">${m?`<dt>Andar</dt><dd>${f}</dd><dt>Como domar</dt>`:'<dt>Comida</dt>'}<dd>${fo}</dd><dt>Onde</dt><dd>${lo}</dd></dl>${tmx(n,f,ef)}</div>`};
+const tgrid=l=>`<div class="grid">${l.map(([f,x])=>tcard(f,x)).join('')}</div>`,tmon=TAMES.flatMap(([f,ms])=>ms.filter(x=>MONTA.has(x[0])).map(x=>[f,x]));
+$('tames').innerHTML='<h3 class="tga"><span aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><circle cx="5.500" cy="10" r="2.200"/><circle cx="18.500" cy="10" r="2.200"/><circle cx="9.500" cy="5.500" r="2.200"/><circle cx="14.500" cy="5.500" r="2.200"/><path d="M12 11.500c-3 0-5 3-5 5.500 0 2 2 3 5 3s5-1 5-3c0-2.500-2-5.500-5-5.500z"/></svg></span>Pets</h3><p class="mut">Andam com você e ajudam com bônus, cura ou ataque. Não dá para montar neles.</p>'+[...TAMES.map(([f,ms])=>`<h3 class="h3s">Andar ${f}</h3>`+tgrid(ms.filter(x=>!MONTA.has(x[0])).map(x=>[f,x]))),'<h3 class="tga mon"><span aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9c4 2.500 8 2.500 12 0l4-3v5c0 4-3 6-8 6s-8-3-8-8zM9 16.500V20M15 16.500V20M7 20h4M13 20h4"/></svg></span>Montarias</h3><p class="mut">Você sobe nelas e anda mais rápido. Precisam de Taming 75, que libera o Long Heart.</p>',tgrid(tmon)].join('')+'<p class="mut" style="margin-top:14px"><b>Mínimo</b> é com o Taming que o andar pede para domar: 0 no Andar 1, 10 no Andar 2 e 20 no Andar 3. <b>Máximo</b> é com Taming 100, que só o traço Beast Tamer alcança. Sem o traço, Taming para em 75.</p><p class="mut">A cada 10 pontos em Taming, a habilidade fica 10% mais forte. Com Taming 25, ela recarrega 25% mais rápido. Com Taming 100, o Beast Master faz o familiar atacar também o seu alvo a cada 3 s.</p>';
 const KIND={Material:'Material',Consumable:'Consumível',Throwable:'Arremessável'};
 const EXTRA=[{cat:'acc',n:'Birch Charm',lv:7,tier:null,st:['+6% SP Regen','+3% Drop Luck'],rc:[],ob:null,fl:1,fx:null,note:null,kind:null,ok:null,limited:false}];
 EXTRA.forEach(x=>{if(!TR.Armory.some(y=>y.n===x.n))TR.Armory.push(x)});
@@ -2543,18 +2567,16 @@ renderPe();
 const fiPe=n=>{const x=PESCA.find(y=>y.n===n);return x?`<button type="button" class="fr" data-go="pesca"><span class="ii">${FISH}</span><span class="fn"><b>Pesca</b><small>${x.onde?x.onde.map(o=>`<span>${esc(o)}</span>`).join(', '):'Lugar ainda não registrado'}</small></span>${x.p?`<em><b>${pePct(x.p)}</b></em>`:''}</button>`:''};
 
 /* ===== rota rápida: [nível, título, texto, criaturas] ===== */
-/* extra por passo: segundo parágrafo e print (arquivo, largura, altura, descrição) */
+/* segundo parágrafo de alguns passos */
 const ROTAX={
- 0:['',['g_minerios',900,349,'Pedras com minério do lado de fora do muro da cidade']],
- 1:['Se cair uma Haymaker ou uma Blade of Grass, pode usar no lugar da adaga. A chance é baixa, então não conte com isso.'],
- 2:['Aproveite os javalis que outros jogadores já estão batendo: com a adaga, uns 4 golpes bastam para a morte contar para você.',['g_odo',700,590,'Odo, o guarda ao lado do portão da cidade']],
- 3:['Vale já ter a vara: uma missão do Andar 2 usa.',['g_lago',800,531,'O pescador fica do outro lado do lago, marcado em vermelho']],
- 8:['Se a adaga quebrar no meio da luta, troque pela espada quebrada: ela causa 13 de dano e continua funcionando.'],
- 9:['Antes dele, cace lobos até a EXP por lobo começar a cair. Para essa luta, juntem todo mundo no mesmo servidor.',['g_razor',900,380,'Registro do Razorback Boar no bestiário, com tempo de 8:16']],
- 10:['',['g_nivel7',1000,428,'Bolsa no nível 7, com 3.489 Col']],
- 11:['Sozinho, o guia sugere atordoar o Mossback no ponto do print.',['g_mossback',600,562,'Mossback ao lado de uma árvore grande, à noite']],
- 12:['Com bastante gente, a adaga é o jeito mais rápido de derrubar o chefe, segundo o guia. O plano vai com até 5 pessoas, e uma delas só tem a função de fugir.']};
-const pvw=p=>p?`<details class="pv"><summary>Ver print</summary><img src="img/${p[0]}.jpg" width="${p[1]}" height="${p[2]}" alt="${esc(p[3])}" loading="lazy" decoding="async"></details>`:'';
+ 0:'As pedras com minério ficam do lado de fora, perto do muro da cidade.',
+ 1:'Se cair uma Haymaker ou uma Blade of Grass, pode usar no lugar da adaga. A chance é baixa, então não conte com isso.',
+ 2:'O Odo é o guarda ao lado do portão da cidade. Aproveite os javalis que outros jogadores já estão batendo: com a adaga, uns 4 golpes bastam para a morte contar para você.',
+ 3:'O pescador fica do outro lado do lago. Vale já ter a vara: uma missão do Andar 2 usa.',
+ 8:'Se a adaga quebrar no meio da luta, troque pela espada quebrada: ela causa 13 de dano e continua funcionando.',
+ 9:'Antes dele, cace lobos até a EXP por lobo começar a cair. Para essa luta, juntem todo mundo no mesmo servidor.',
+ 11:'Sozinho, o guia sugere atordoar o Mossback ao lado da árvore grande.',
+ 12:'Com bastante gente, a adaga é o jeito mais rápido de derrubar o chefe, segundo o guia. O plano vai com até 5 pessoas, e uma delas só tem a função de fugir.'};
 const ROTA=[
  ['1','Miner Brock','Saindo da cidade, pegue a missão dele e minere as pedras em volta. Se já levaram tudo, há mais no Wolf Plains, pelo portão da direita.',[]],
  ['1','Ferreiro','Derreta o minério em lingotes e entregue a missão de nível 1. Pegue a seguinte, forje uma Iron Dagger e equipe. Estes dois passos levam menos de 2 minutos e deixam você quase no nível 3.',[]],
@@ -2569,7 +2591,7 @@ const ROTA=[
  ['7','Acampamento: Tobias e Kade','O acampamento fica perto do labirinto. O Tobias pede carneiros e o Kade pede kobolds. Aproveite para comprar um escudo e Teleport Crystals.',['Mountain Ram']],
  ['8','Tobin: ursos e Mossback','Mate os ursos uma vez em grupo. Depois pegue as duas missões juntas, a dos ursos e a do Mossback, e repita até o nível 10.',['Forest Bear','Mossback']],
  ['10','Labirinto e chefe','Pegue a missão do chefe e entre em grupo de 4. Cada vitória dá 21% de chance de vir pelo menos um drop raro do Illfang.',['Illfang the Kobold Lord']]];
-$('rolist').innerHTML=ROTA.map(([l,n,t,m],i)=>`<li data-f><span class="rn">${i+1}</span><div><div class="rh"><b>${n}</b><span class="pill lv">Nível ${l}</span></div><p>${t}</p>${ROTAX[i]&&ROTAX[i][0]?`<p class="rx">${ROTAX[i][0]}</p>`:''}${m.length?`<div class="rc"><div>${m.map(x=>chip('m',x)).join('')}</div></div>`:''}${pvw(ROTAX[i]&&ROTAX[i][1])}</div><label><input type="checkbox" data-r="${i}"><span>Feito</span></label></li>`).join('');
+$('rolist').innerHTML=ROTA.map(([l,n,t,m],i)=>`<li data-f><span class="rn">${i+1}</span><div><div class="rh"><b>${n}</b><span class="pill lv">Nível ${l}</span></div><p>${t}</p>${ROTAX[i]?`<p class="rx">${ROTAX[i]}</p>`:''}${m.length?`<div class="rc"><div>${m.map(x=>chip('m',x)).join('')}</div></div>`:''}</div><label><input type="checkbox" data-r="${i}"><span>Feito</span></label></li>`).join('');
 $('xpt').innerHTML=Array.from({length:11},(_,i)=>i+1).map(l=>`<div class="${[2,3,4,5,7,8].includes(l)?'':'calc'}"><small>Nível ${l}</small><b>${144*l*l}</b></div>`).join('');
 {let ok=[];try{const o=JSON.parse(localStorage.getItem('ls-rota')||'[]');if(Array.isArray(o))ok=o.filter(i=>ROTA[i])}catch(_){}
  const pt=()=>{document.querySelectorAll('#rolist input').forEach(c=>{c.checked=ok.includes(+c.dataset.r);c.closest('li').classList.toggle('feito',c.checked)});$('rfe').textContent=`${ok.length}/${ROTA.length}`;$('rlim').hidden=!ok.length},
@@ -3056,8 +3078,8 @@ function fiMob({m,f}){
 const fiFarm=n=>{const on=fm.l.some(t=>nk(t.n)===nk(n));return`<div class="cbtn" data-fbx><button type="button" class="btn sm o" ${on?'data-go="farm"':`data-add="${esc(n)}"`}>${on?'Ver lista de farm':'Adicionar ao farm'}</button></div>`};
 /* ===== endereços: em inglês e sem # (/floors). Página nova precisa entrar aqui e na lista do publicar.ps1 =====
    Aberto direto do arquivo, ou dentro do Claude, o endereço usa # porque lá não existe servidor. Os links antigos (#andares) continuam valendo. */
-const SLUG={inicio:'start',builds:'builds',calc:'calculator',farm:'farm',bestiario:'bestiary',rota:'fast-route',andares:'floors',missoes:'quests',mecanicas:'mechanics',personagem:'character',domar:'taming',equip:'gear',alquimia:'alchemy',comidas:'food',pesca:'fishing',comunidade:'community',vidas:'lives',codigos:'codes',dicas:'tips',conta:'account'};
-const SLID=new Map(Object.entries(SLUG).map(([i,s])=>[s,i])),LIMPO=/^https?:$/.test(location.protocol)&&!window.claude&&!/claude/.test(location.hostname);
+const SLUG={inicio:'start',builds:'builds',calc:'calculator',farm:'farm',bestiario:'bestiary',rota:'fast-route',andares:'floors',missoes:'quests',mecanicas:'mechanics',racas:'races',tracos:'traits',atributos:'stats',aparencia:'looks',domar:'taming',equip:'gear',alquimia:'alchemy',comidas:'food',pesca:'fishing',comunidade:'community',vidas:'lives',codigos:'codes',dicas:'tips',conta:'account'};
+const SLID=new Map([...Object.entries(SLUG).map(([i,s])=>[s,i]),['personagem','racas'],['character','racas']]),LIMPO=/^https?:$/.test(location.protocol)&&!window.claude&&!/claude/.test(location.hostname);
 const urlDe=id=>{const e=id&&$(id),s=e&&e.closest('section.sec'),n=s?SLUG[id]||SLUG[s.id]||s.id:'';return LIMPO?'/'+n:'#'+(n||'home')};
 const rotaDe=()=>{let s=location.hash.slice(1)||(LIMPO?location.pathname.replace(/^\/+|\/+$/g,''):'');try{s=decodeURIComponent(s)}catch(_){}return SLID.get(s.toLowerCase())||s};
 const urlOk=id=>{const x=urlDe(id);if(/[?&#](code|error)=/.test(location.search+location.hash)||!LIMPO||location.pathname+location.search+location.hash===x)return;try{history.replaceState(history.state,'',x)}catch(_){}};
@@ -3087,10 +3109,10 @@ document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.tar
 const q=$('q'),none=$('none');
 const norm=t=>t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 /* palavras que abrem a página inteira na busca, mesmo quando o título usa outra */
-const QKW={domar:'domar domador tame tamed tameable taming pet pets familiar familiares familiars mascota mascotas',comidas:'comida comidas food foods cook cooking cozinhar cocinar',rota:'rota rapida rapido upar nivel niveis leveling level levels exp xp route guide guia ruta subir preco precos price prices',pesca:'pesca pescar pescaria peixe peixes vara isca fish fishing rod bait pez peces pescado',vidas:'vida vidas life lives revive',codigos:'codigo codigos code codes'};
+const QKW={racas:'raca racas race races raza razas',tracos:'traco tracos trait traits rasgo rasgos',atributos:'atributo atributos stat stats attribute attributes',aparencia:'aparencia cabelo cabelos hair looks appearance pelo',domar:'domar domador tame tamed tameable taming pet pets familiar familiares familiars mascota mascotas',comidas:'comida comidas food foods cook cooking cozinhar cocinar',rota:'rota rapida rapido upar nivel niveis leveling level levels exp xp route guide guia ruta subir preco precos price prices',pesca:'pesca pescar pescaria peixe peixes vara isca fish fishing rod bait pez peces pescado',vidas:'vida vidas life lives revive',codigos:'codigo codigos code codes'};
 for(const s of document.querySelectorAll('section.sec'))s.querySelector('.wh')?.insertAdjacentHTML('afterend',`<p class="sall"><span>Mostrando só o que combina com a busca.</span> <a href="#${s.id}">Ver tudo desta página</a></p>`);
-q.addEventListener('input',()=>{
- const v=norm(q.value.trim());let any=false;
+function qFiltra(txt){
+ const v=norm(txt.trim());let any=false;
  if(v&&!document.body.classList.contains('searching'))scrollTo({top:0,behavior:'instant'});
  document.body.classList.toggle('searching',!!v);
  if(!!v!==q._all){q._all=!!v;renderEq(q._all);renderAl(q._all);renderFo(q._all)}
@@ -3104,7 +3126,43 @@ q.addEventListener('input',()=>{
   const show=head||hit;sec.classList.toggle('hide',!show);sec.classList.toggle('parcial',items.some(e=>e.classList.contains('hide')));if(show)any=true;
  }
  none.style.display=any?'none':'block';
-});
+}
+/* ===== pesquisa do topo: uma lista que leva direto para a página, o traço, a raça, a criatura ou o item ===== */
+const QKX={domar:'mount mounts montaria montarias montura monturas',bestiario:'bestiary mob mobs monstro monstros monster monsters criatura criaturas creature creatures boss bosses chefe chefes jefe jefes',andares:'floor floors andar andares piso pisos map maps mapa mapas labirinto labirintos labyrinth maze laberinto',missoes:'quest quests missao missoes mision misiones',equip:'gear arma armas weapon weapons armadura armaduras armor armour escudo shield',alquimia:'alchemy pocao pocoes potion potions pocion cristal cristais crystal crystals resina',builds:'build builds meta',calc:'calculator calculadora build',farm:'farm farmar drop drops',conta:'account conta login cuenta entrar'};
+let QL=null,qL=[],qAt=-1;const qop=$('qop'),QMOB='mob mobs monstro monstros monster monsters criatura criaturas creature creatures monstruo';
+const qPisca=(e,fica)=>{if(!e)return;if(!fica)e.scrollIntoView({block:'center',behavior:'instant'});e.classList.remove('acha');void e.offsetWidth;e.classList.add('acha');setTimeout(()=>e.classList.remove('acha'),2700)};
+const qVai=(id,e)=>{go(id);qPisca(e)};
+const qMob=o=>{st.floor=o.f;st.id=o.m.id;st.tab='drops';st.filt='all';[...$('filt').children].forEach(x=>x.classList.toggle('on',x.dataset.v==='all'));draw();go('bestiario');const dt=$('det');scrollTo({top:scrollY+dt.getBoundingClientRect().top-106,behavior:'instant'});qPisca(dt,1);const r=$('list').querySelector('.on');if(r&&innerWidth>=760){const c=$('list');if(c.scrollHeight>c.clientHeight)c.scrollTop+=r.getBoundingClientRect().top-c.getBoundingClientRect().top-c.clientHeight/2}};
+function qMonta(){const X=[],add=(n,tp,o)=>X.push({n,tp,k:norm(n),kw:'',...o}),lt=n=>`<span class="fot let">${esc(n[0])}</span>`,ft=h=>`<span class="fot">${h}</span>`,pg=(id,n,d,g,h)=>add(n,'Página',{o:0,pg:1,al:norm(ptx(n)),kw:(QKW[id]||'')+' '+(QKX[id]||''),d:`<span>${d}</span>`,ic:()=>`<span class="fot pgi" data-g="${g}">${icoOf(h||id)}</span>`,vai:()=>go(id)});
+ for(const g of PAG)for(const[id,n,d]of g.p)pg(id,n,d,g.g);
+ pg('missoes','Missões','Missões de cada andar','mundo','andares');pg('conta','Minha conta','Suas builds salvas','guia');
+ const tc=[...$('traits').children],rc=[...$('races').children],sc=[...$('stats').children];
+ TRAITS.forEach(([n,s,k],i)=>add(n,'Traço',{o:1,kw:QKW.tracos+' '+norm(s+' '+k),d:`<span>${s?`${s} pode ir até <b>100</b>`:'Sem atributo acima de 75'}</span>`,ic:()=>ft(tc[i].querySelector('.tri').innerHTML),vai:()=>qVai('tracos',tc[i])}));
+ RACES.forEach(([n,p],i)=>add(n,'Raça',{o:1,kw:QKW.racas,d:`<span data-noi18n>${p?p+'%':'Dev'}</span>`,ic:()=>RIM[n]?ft(`<img class="rim2" src="img/${RIM[n]}.webp" alt="" loading="lazy">`):lt(n),vai:()=>qVai('racas',rc[i])}));
+ STATS.forEach(([n,d,h],i)=>{add(n,'Atributo',{o:1,kw:QKW.atributos,d:`<span>${d}</span>`,ic:()=>lt(n),vai:()=>qVai('atributos',sc[i])});h.forEach(([x],j)=>add(x,'Habilidade',{o:4,tx:1,d:`<span data-noi18n>${n} ${[25,50,75,100][j]}</span>`,ic:()=>lt(n),vai:()=>qVai('atributos',sc[i])}))});
+ for(const o of FMOB)add(o.m.n,RK[o.m.r],{o:2,kw:QMOB+(o.m.r==='m'?'':' boss bosses chefe chefes jefe jefes'),d:`<span>Andar ${o.f}</span>${o.m.lv?`<span data-noi18n>Lv ${esc(o.m.lv)}</span>`:''}`,ic:()=>ft(mpic(o.m)),vai:()=>qMob(o)});
+ const vis=new Set(),it=(n,i)=>{const k=nk(n);if(vis.has(k))return;vis.add(k);const x=i&&i.x,tm=i&&i.tame,c=x&&x.cat,w=WNM[c],a=c&&SLOTN[c],f=!tm&&fiF(n),ty=tm?(MONTA.has(tm)?'Montaria':'Pet'):w||a||(c==='tool'&&'Ferramenta')||(x&&x.kind&&(KIND[x.kind]||x.kind))||(f&&FG[f.g])||'Item',s=fpick(FS.get(k)),y=fires((tm?'p:':'i:')+n);if(!y)return;
+  add(n,ty,{o:tm?2.5:3,kw:norm(ptx(ty))+' '+(tm?QKW.domar+(MONTA.has(tm)?' '+QKX.domar:''):w?'arma armas weapon weapons':a?'armadura armaduras armor armour':f?QKW.comidas:x&&x.kind?QKX.alquimia:'item itens items material'),d:(tm?`<span>Andar ${FTMF[tm]}</span>`:'')+(x&&x.lv?`<span>Nível ${x.lv}</span>`:'')+(s&&!tm?`<span data-noi18n>${esc(s.n)}</span>`:''),ic:()=>ft(ficon(n)),vai:()=>fiOpen((tm?'p:':'i:')+n)})};
+ for(const i of FIT.values())it(i.n,i);for(const f of FOODS)it(f.n);for(const f of PESCA)it(f.n);
+ for(const b of document.querySelectorAll('#andares td:first-child>b')){const r=b.closest('tr'),n=b.textContent.trim();if(n)add(n,'Missão',{o:5,tx:1,kw:QKX.missoes,d:'',ic:()=>`<span class="fot pgi" data-g="mundo">${icoOf('andares')}</span>`,vai:()=>qVai('missoes',r)})}
+ const lg=new Set();for(const s of document.querySelectorAll('#andares .card .tags span')){const c=s.closest('.card'),n=s.textContent.trim(),i=c.querySelector('[src*=andar],[src*=mapa]'),a=(/(?:andar|mapa)(\d)/.exec(i&&i.getAttribute('src')||'')||[])[1]||'',k=norm(n)+a;if(!n||lg.has(k))continue;lg.add(k);add(n,'Lugar',{o:6,kw:'lugar lugares place places',d:a?`<span>Andar ${a}</span>`:'',ic:()=>`<span class="fot pgi" data-g="mundo">${icoOf('andares')}</span>`,vai:()=>qVai('andares',c)})}
+ return X}
+const qNota=(x,v,ps)=>{const k=x.k,b=x.pg?-.5:0,pal=s=>s.startsWith(v)||s.includes(' '+v);if(k===v)return b;if(k.startsWith(v))return 1+b;if(x.al&&pal(x.al))return 1+b;if(k.split(/[^a-z0-9]+/).some(p=>p.startsWith(v)))return 2+b;if(v.length>2&&pal(x.kw))return(x.pg?1:4)+b;if(v.length>1&&k.includes(v))return 5+b;if(ps.length>1&&ps.every(p=>k.includes(p)||(p.length>2&&(' '+x.kw+' '+(x.al||'')).includes(' '+p))))return 6+b;return 99};
+const qMarca=(k,rola)=>{const a=qop.querySelector('.at');if(a){a.classList.remove('at');a.setAttribute('aria-selected','false')}qAt=k;const e=qop.querySelector('#qo'+k);if(!e){q.removeAttribute('aria-activedescendant');return}e.classList.add('at');e.setAttribute('aria-selected','true');q.setAttribute('aria-activedescendant',e.id);if(rola)e.scrollIntoView({block:'nearest'})};
+const qFecha=()=>{qop.hidden=true;qop.textContent='';qL=[];qAt=-1;q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant')};
+function qAbre(){const v=norm(q.value.trim());if(!v){qFecha();return}if(!QL)QL=qMonta();const ps=v.split(/\s+/);
+ qL=QL.map((x,i)=>[qNota(x,v,ps),x.o,i,x]).filter(a=>a[0]<99).sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2]).slice(0,70).map(a=>a[3]);
+ const nome=x=>{if(x.pg||x.tx)return`<b>${esc(x.n)}</b>`;const p=x.k.length===x.n.length?x.k.indexOf(v):-1;return`<b data-noi18n>${p<0?esc(x.n):esc(x.n.slice(0,p))+'<mark>'+esc(x.n.slice(p,p+v.length))+'</mark>'+esc(x.n.slice(p+v.length))}</b>`};
+ qop.innerHTML=(qL.map((x,k)=>`<div class="fo qo" role="option" id="qo${k}" data-k="${k}" aria-selected="false">${x.ic()}<span>${nome(x)}<small>${x.d}</small></span><em>${x.tp}</em></div>`).join('')||'<p class="empty">Nada encontrado com essa busca.</p>')+`<div class="fo qo qtd" role="option" id="qo${qL.length}" data-k="${qL.length}" aria-selected="false"><span class="fot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></span><span><b>Ver tudo que fala disso</b><small><span>Procura nos textos de todas as páginas</span></small></span><span></span></div>`;
+ qop.hidden=false;qop.scrollTop=0;q.setAttribute('aria-expanded','true');qMarca(0)}
+const qPega=k=>{const x=qL[k],v=q.value;if(x){q.value='';qFecha();if(document.body.classList.contains('searching'))qFiltra('');q.blur();x.vai()}else{qFecha();q.blur();qFiltra(v)}};
+q.addEventListener('input',e=>{const s=document.body.classList.contains('searching');if(e.isTrusted){if(s)qFiltra('');qAbre()}else if(s)qFiltra(q.value);if(!q.value)qFecha()});
+q.addEventListener('focus',qAbre);q.addEventListener('click',()=>{if(qop.hidden)qAbre()});q.addEventListener('blur',qFecha);
+q.addEventListener('keydown',e=>{const n={ArrowDown:1,ArrowUp:-1}[e.key];if(n&&q.value.trim()){e.preventDefault();if(qop.hidden)qAbre();else qMarca((qAt+n+qL.length+1)%(qL.length+1),true)}else if(e.key==='Enter'&&q.value.trim()){e.preventDefault();if(qop.hidden)qAbre();else qPega(qAt)}else if(e.key==='Escape'&&!qop.hidden){e.preventDefault();e.stopPropagation();qFecha()}});
+qop.addEventListener('mousedown',e=>e.preventDefault());
+qop.addEventListener('pointermove',e=>{const o=e.pointerType==='mouse'&&e.target.closest('.fo');if(o&&+o.dataset.k!==qAt)qMarca(+o.dataset.k)});
+qop.addEventListener('click',e=>{const o=e.target.closest('.fo');if(o)qPega(+o.dataset.k)});
+new MutationObserver(()=>{QL=null}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 
 /* mensagem do sistema */
 const toast=$('toast');let tt;
@@ -3125,14 +3183,18 @@ const PAG=[
   ['alquimia','Alquimia','Poções, cristais e resinas',['i_healing_potion_lv_2','i_teleport_crystal']],
   ['comidas','Comidas','Pratos, bônus e ingredientes',['i_hunters_stew','i_tremble_shortcake']],
   ['pesca','Pesca','Peixes, sorte e Cardinal Heart',['i_grilled_blue_carp','i_cardinal_heart']]]},
+ {g:'heroi',n:'Personagem',p:[
+  ['racas','Raças','Bônus e chance de sortear cada uma',['r_human','r_kindred']],
+  ['tracos','Traços','O que cada um dá e qual atributo leva a 100',['i_guild_flag','i_gatebreaker']],
+  ['atributos','Atributos','Bônus e habilidades de cada um',['i_heartrend','i_strength_potion']],
+  ['aparencia','Aparência','Rosto, cores e cabelos',['r_saelith','r_varenni']]]},
  {g:'ferramentas',n:'Ferramentas',p:[
   ['builds','Meta Builds','O melhor conjunto para cada objetivo',['i_stormcrown','i_gilded_generals_harness','trooper'],1],
   ['calc','Calculadora','Monte sua build e veja os números',['i_double_exp_potion','i_strength_potion']],
   ['farm','Farm','O que caçar para o item que você quer',['i_boar_tusk','frenzy']]]},
  {g:'guia',n:'Guia',p:[
-  ['inicio','Começar','Primeiros passos, controles e tela do jogo',['squir','rabbit','stag']],
+  ['inicio','Começar','Primeiros passos, controles e tela do jogo',['squir','rabbit','stag'],1],
   ['rota','Rota rápida','Do nível 1 ao 10, missão por missão',['razor','wolf']],
-  ['personagem','Personagem','Raças, traços e atributos',['r_human','r_kindred']],
   ['mecanicas','Mecânicas','SP, toxicidade, parry e combate',['hound','sentinel']],
   ['vidas','Vidas','Como recuperar vidas perdidas',['i_cardinal_heart']],
   ['dicas','Dicas','Sobreviver, evoluir e trocar com segurança',['mole','bear']],
@@ -3460,7 +3522,7 @@ renderMb();renderCt();hsMostra();
 })();
 }
 </script>
-<script src="idiomas.js?v=fbe082c6"></script>
+<script src="idiomas.js?v=5b9a7f05"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
