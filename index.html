@@ -16,7 +16,7 @@
 <meta property="og:title" content="LINK START! Fan Wiki">
 <meta property="og:description" content="Bestiary, drops, builds, calculator and farm planner for the Roblox RPG.">
 <!-- o endereço da imagem precisa ser completo: troque se o site mudar de endereço -->
-<meta property="og:image" content="https://abad0nz.github.io/linkstart-wiki/img/capa.png">
+<meta property="og:image" content="https://linkstart-wiki.github.io/img/capa.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -2324,7 +2324,10 @@ function itemCard(x,ic){
 /* itens enviados pela comunidade e aprovados pelo dono; o texto é de outras pessoas, então sai sempre escapado */
 const COCAT={comida:'Comida',peixe:'Peixe',arma:'Arma',armadura:'Armadura',acessorio:'Acessório',pocao:'Poção ou consumível',material:'Material',criatura:'Criatura',missao:'Missão',outro:'Outro'};
 let COMM=[];
-const commCard=(o,act)=>`<article class="item comm" data-f><div class="ih">${o.foto?`<img class="cofo" src="${esc(o.foto)}" alt="" loading="lazy">`:`<span class="ii">${imgOf(o.nome)||icon(o.cat==='arma'?'sword':o.cat==='armadura'?'chest':o.cat==='acessorio'?'acc':'potion')}</span>`}<div class="in"><b>${esc(o.nome)}</b><small><span>${COCAT[o.cat]}</span>${o.andar?`<span> · </span><span>Andar ${o.andar}</span>`:''}</small></div></div>${o.info?`<p class="ob pre">${esc(o.info)}</p>`:''}${o.onde?`<div class="rc"><span class="lbl">Onde consegue</span><p class="ob pre">${esc(o.onde)}</p></div>`:''}<p class="cby"><span>Enviado pela comunidade</span>${o.nick?`<b>${esc(o.nick)}</b>`:''}</p>${act||''}</article>`;
+/* no site próprio a lista vem sem as fotos: cada foto só é baixada quando o cartão aparece na tela */
+let ftGet=null,ftWait=false;const ftOb=new IntersectionObserver(es=>es.forEach(async e=>{if(!e.isIntersecting)return;const b=e.target;ftOb.unobserve(b);const o=COMM.find(x=>x.id===b.dataset.ft);if(!o||!ftGet)return;try{await ftGet(o)}catch(_){return}if(o.foto)document.querySelectorAll('[data-ft]').forEach(x=>{if(x.dataset.ft!==o.id)return;const i=new Image();i.className='cofo';i.alt='';i.src=o.foto;x.replaceWith(i)})}),{rootMargin:'200px'});
+const ftSoon=()=>{if(!ftWait){ftWait=true;setTimeout(()=>{ftWait=false;document.querySelectorAll('[data-ft]').forEach(x=>ftOb.observe(x))},60)}return''};
+const commCard=(o,act)=>`<article class="item comm" data-f><div class="ih">${o.foto?`<img class="cofo" src="${esc(o.foto)}" alt="" loading="lazy">`:`<span class="ii"${o.tf?` data-ft="${esc(o.id)}"${ftSoon()}`:''}>${imgOf(o.nome)||icon(o.cat==='arma'?'sword':o.cat==='armadura'?'chest':o.cat==='acessorio'?'acc':'potion')}</span>`}<div class="in"><b>${esc(o.nome)}</b><small><span>${COCAT[o.cat]}</span>${o.andar?`<span> · </span><span>Andar ${o.andar}</span>`:''}</small></div></div>${o.info?`<p class="ob pre">${esc(o.info)}</p>`:''}${o.onde?`<div class="rc"><span class="lbl">Onde consegue</span><p class="ob pre">${esc(o.onde)}</p></div>`:''}<p class="cby"><span>Enviado pela comunidade</span>${o.nick?`<b>${esc(o.nick)}</b>`:''}</p>${act||''}</article>`;
 const commIn=cats=>COMM.filter(o=>cats.includes(o.cat)).map(o=>commCard(o)).join('');
 const eq={k:'w',c:'sword',f:0},al={f:'all'};
 function renderEq(all){
@@ -3168,7 +3171,7 @@ $('copb').addEventListener('click',()=>{const l=fromText($('copt').value);if(!l.
 $('cocfg').addEventListener('submit',async e=>{e.preventDefault();if(!cdb||!cown)return;const t=cut(e.target.para.value,160);try{await cdb.doc('config/envio').set({para:t});say('Contato salvo.')}catch(x){say(cErr(x))}});
 $('colist').addEventListener('click',async e=>{
  const b=e.target.closest('button[data-own]');if(!b||!cown||cbusy)return;const o=COMM.find(x=>x.id===b.dataset.id);if(!o)return;
- if(b.dataset.own==='ed'){cReset();cedit=o;cFill(o);$('cocan').hidden=false;cBtn();cF.scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'});return}
+ if(b.dataset.own==='ed'){if(o.tf&&!o.foto&&ftGet)try{await ftGet(o)}catch(x){say(cErr(x));return}cReset();cedit=o;cFill(o);$('cocan').hidden=false;cBtn();cF.scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'});return}
  if(!b.classList.contains('sure')){b.classList.add('sure');b.textContent='Apagar mesmo?';setTimeout(()=>{if(b.isConnected){b.classList.remove('sure');b.textContent='Apagar'}},4000);return}
  cbusy=true;try{if(cnet){await cnet.del(o.id);await cSite()}else await cdb.collection('aprovados').doc(o.id).delete();say('Item apagado.')}catch(x){say(cErr(x))}cbusy=false});
 function renderCo(){
@@ -3252,7 +3255,7 @@ $('ctsair').addEventListener('click',async()=>{const t=CT.ss&&CT.ss.a;if(CT.read
 $('ctdel').addEventListener('click',async e=>{const b=e.currentTarget;if(!b.classList.contains('sure')){b.classList.add('sure');b.textContent='Apagar tudo? Não tem volta';setTimeout(()=>{b.classList.remove('sure');b.textContent='Apagar minha conta'},5000);return}
  b.disabled=true;try{await sbA('/rest/v1/rpc/apagar_conta',{m:'POST',body:{}});ctW('ls-dirty',null);ctOut();say('Sua conta e seus dados foram apagados.')}catch(_){say('Não deu para apagar agora. Tente de novo.')}b.disabled=false});
 /* ---- comunidade no site próprio ---- */
-const CCOL='id,cat,nome,andar,info,onde,nick,foto,criado',cRow=o=>({cat:o.cat,nome:o.nome,andar:o.andar,info:o.info,onde:o.onde,nick:o.nick,foto:o.foto}),cIn=o=>({...clean(o),id:String(o.id),at:Date.parse(o.criado)||0});
+const CCOL='id,cat,nome,andar,info,onde,nick,criado',cRow=o=>({cat:o.cat,nome:o.nome,andar:o.andar,info:o.info,onde:o.onde,nick:o.nick,foto:o.foto}),cIn=o=>({...clean(o),id:String(o.id),at:Date.parse(o.criado)||0,tf:!!o.tem_foto});
 async function cMine(){if(!CT.u||CT.k!=='sb')return;try{const l=await sbA('/rest/v1/rpc/meus_itens',{m:'POST',body:{}});$('ctmy').hidden=!l.length;$('ctmyl').innerHTML=l.map(o=>`<li><div><b data-noi18n>${esc(o.nome)}</b></div><span class="pill${o.estado==='ok'?' o':''}">${o.estado==='ok'?'Aprovado':o.estado==='nao'?'Recusado':'Esperando'}</span></li>`).join('')}catch(_){}}
 async function cSite(){if(CT.k==='claude')return;
  const C=typeof COMUNIDADE==='object'?COMUNIDADE:{},fix=(Array.isArray(C.itens)?C.itens:[]).map((o,i)=>({...clean(o),id:'s'+i,at:0,fixo:1})).filter(o=>o.nome);
@@ -3260,9 +3263,10 @@ async function cSite(){if(CT.k==='claude')return;
  cState(cown?'Você é o administrador: o que você enviar aqui entra direto na wiki.':CT.u?'Você está logado. Seu item passa pela aprovação do administrador antes de aparecer.':sbOn?'Entre na sua conta para enviar direto pelo site. Sem conta, você prepara um texto e manda para o administrador.':'Preencha e prepare o pedido. Depois, copie o texto e mande para o administrador: o item entra na wiki quando for aprovado.');
  if(!sbOn){COMM=fix;renderCo();return}
  const g=CT.u?sbA:sbF;
+ ftGet=async o=>{if(!o.tf||o.foto)return;const r=await g('/rest/v1/itens?select=foto&id=eq.'+encodeURIComponent(o.id));o.foto=clean({foto:r&&r[0]&&r[0].foto}).foto};
  cnet={add:(o,e)=>sbA('/rest/v1/itens',{m:'POST',body:{...cRow(o),estado:e},pref:'return=minimal'}),set:(id,o)=>sbA('/rest/v1/itens?id=eq.'+encodeURIComponent(id),{m:'PATCH',body:o,pref:'return=minimal'}),del:id=>sbA('/rest/v1/itens?id=eq.'+encodeURIComponent(id),{m:'DELETE',pref:'return=minimal'})};cBtn();
- try{COMM=[...(await g(`/rest/v1/itens?select=${CCOL}&estado=eq.ok&order=criado.desc&limit=150`)).map(cIn).filter(o=>o.nome),...fix];renderCo()}catch(_){COMM=fix;renderCo();if(!fix.length)$('colist').innerHTML='<p class="empty">Não deu para carregar os itens da comunidade.</p>'}
- if(cown)try{SUG=[{uid:'',items:(await sbA(`/rest/v1/itens?select=${CCOL}&estado=eq.novo&order=criado.asc&limit=60`)).map(o=>({...o,id:String(o.id),st:'novo'}))}];renderPend()}catch(_){}
+ try{COMM=[...(await g(`/rest/v1/itens?select=${CCOL},tem_foto&estado=eq.ok&order=criado.desc&limit=150`)).map(cIn).filter(o=>o.nome),...fix];renderCo()}catch(_){COMM=fix;renderCo();if(!fix.length)$('colist').innerHTML='<p class="empty">Não deu para carregar os itens da comunidade.</p>'}
+ if(cown)try{SUG=[{uid:'',items:(await sbA(`/rest/v1/itens?select=${CCOL},foto&estado=eq.novo&order=criado.asc&limit=60`)).map(o=>({...o,id:String(o.id),st:'novo'}))}];renderPend()}catch(_){}
  cMine()}
 async function ctOn(){renderCt();ctPull();if(CT.k!=='sb')return;try{CT.adm=await sbA('/rest/v1/rpc/sou_admin',{m:'POST',body:{}})===true}catch(_){}renderCt();cSite()}
 async function ctClaude(db,id){if(!db||!id)return;CT.k='claude';const ref=db.doc('data/users/'+id+'/conta');CT.u={id,n:'Claude account',f:''};
