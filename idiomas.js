@@ -1,6 +1,9 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Cura 5,3% do HP máx. em 2 s. Levar um golpe cancela a cura. Recarga de 60 s.`,`Heal 5.3% of your max HP over 2 seconds. Getting hit cancels it. 60 second cooldown.`,`Cura un 5,3% de tu HP máx. en 2 s. Recibir un golpe la cancela. Recarga de 60 s.`],
+[`A Flowering Nepent pode dropar as memórias Sonic Leap: Rallying Leap e Bandages.`,`The Flowering Nepent can drop the Sonic Leap: Rallying Leap and Bandages memories.`,`La Flowering Nepent puede soltar las memorias Sonic Leap: Rallying Leap y Bandages.`],
+[`Cura de graça, sem Toxicidade. Use quando se afastar do chefe, longe dos golpes. Cai da Flowering Nepent.`,`Free healing with no Toxicity. Use it when you back away from the boss, out of reach of its attacks. Drops from the Flowering Nepent.`,`Curación gratis, sin Toxicidad. Úsala cuando te alejes del jefe, fuera del alcance de sus golpes. La suelta la Flowering Nepent.`],
 [`Cai da Little Nepent. Chegue ao Andar 2 para subir o rank.`,`Drops from the Little Nepent. Reach Floor 2 to rank it up.`,`Lo suelta la Little Nepent. Llega al Piso 2 para subirle el rango.`],
 [`Também pode dropar as memórias Avalanche: Crushing Fall, Read the Fight, Locked Blades e Honed Edge. A chance ainda não é conhecida.`,`It can also drop the Avalanche: Crushing Fall, Read the Fight, Locked Blades and Honed Edge memories. The chance isn't known yet.`,`También puede soltar las memorias Avalanche: Crushing Fall, Read the Fight, Locked Blades y Honed Edge. La probabilidad aún no se conoce.`],
 [`Mata mais rápido, e mais abates por hora dão mais drops. Cai da Little Nepent.`,`You kill faster, and more kills per hour mean more drops. Drops from the Little Nepent.`,`Matas más rápido, y más muertes por hora dan más botín. Lo suelta la Little Nepent.`],
