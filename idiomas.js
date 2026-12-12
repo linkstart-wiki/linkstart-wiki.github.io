@@ -1,6 +1,9 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`+8,75% de dano no seu próximo golpe num monstro depois de vencer um Clash`,`+8.75% damage on your next hit on a monster after you win a sword clash`,`+8,75% de daño en tu siguiente golpe a un monstruo después de ganar un Clash`],
+[`Também pode dropar as memórias Avalanche: Crushing Fall, Read the Fight e Locked Blades. A chance ainda não é conhecida.`,`It can also drop the Avalanche: Crushing Fall, Read the Fight and Locked Blades memories. The chance isn't known yet.`,`También puede soltar las memorias Avalanche: Crushing Fall, Read the Fight y Locked Blades. La probabilidad aún no se conoce.`],
+[`Vencer o Clash já abre o monstro, e o golpe seguinte bate bem mais forte. Cai da Little Nepent.`,`Winning the clash already opens the monster up, and your next hit lands much harder. Drops from the Little Nepent.`,`Ganar el Clash ya abre al monstruo, y el siguiente golpe pega mucho más fuerte. Lo suelta la Little Nepent.`],
 [`+4,2% de dano em monstros que estão preparando um ataque`,`+4.2% damage to a monster winding up an attack`,`+4,2% de daño a monstruos que están preparando un ataque`],
 [`Também pode dropar as memórias Avalanche: Crushing Fall e Read the Fight. A chance ainda não é conhecida.`,`It can also drop the Avalanche: Crushing Fall and Read the Fight memories. The chance isn't known yet.`,`También puede soltar las memorias Avalanche: Crushing Fall y Read the Fight. La probabilidad aún no se conoce.`],
 [`Bata enquanto o monstro prepara o golpe: é aí que o dano extra conta. Cai da Little Nepent.`,`Hit while the monster winds up its attack: that's when the extra damage counts. Drops from the Little Nepent.`,`Golpea mientras el monstruo prepara su ataque: ahí cuenta el daño extra. Lo suelta la Little Nepent.`],
