@@ -1,6 +1,9 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`+4,2% de dano em monstros que estão preparando um ataque`,`+4.2% damage to a monster winding up an attack`,`+4,2% de daño a monstruos que están preparando un ataque`],
+[`Também pode dropar as memórias Avalanche: Crushing Fall e Read the Fight. A chance ainda não é conhecida.`,`It can also drop the Avalanche: Crushing Fall and Read the Fight memories. The chance isn't known yet.`,`También puede soltar las memorias Avalanche: Crushing Fall y Read the Fight. La probabilidad aún no se conoce.`],
+[`Bata enquanto o monstro prepara o golpe: é aí que o dano extra conta. Cai da Little Nepent.`,`Hit while the monster winds up its attack: that's when the extra damage counts. Drops from the Little Nepent.`,`Golpea mientras el monstruo prepara su ataque: ahí cuenta el daño extra. Lo suelta la Little Nepent.`],
 [`Quando a Sonic Leap acerta, o grupo a até 30 studs recupera 1,7% da SP máx.`,`When Sonic Leap lands, your party within 30 studs restores 1.7% of their max SP.`,`Cuando Sonic Leap acierta, el grupo a hasta 30 studs recupera un 1,7% de su SP máx.`],
 [`Cai da Flowering Nepent.`,`Drops from the Flowering Nepent.`,`Lo suelta la Flowering Nepent.`],
 [`A Flowering Nepent pode dropar a memória Sonic Leap: Rallying Leap.`,`The Flowering Nepent can drop the Sonic Leap: Rallying Leap memory.`,`La Flowering Nepent puede soltar la memoria Sonic Leap: Rallying Leap.`],
