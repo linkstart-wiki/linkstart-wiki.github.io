@@ -1,30 +1,30 @@
-{"id":"ec6064c2fb3e","em":"2026-12-16T12:16:38Z",
+{"id":"1a396790ccb1","em":"2026-12-16T13:25:27Z",
   "en": {
-    "titulo": "Help complete the wiki: there's a new What's missing page!",
+    "titulo": "New build on the wiki: Meta Heavy!",
     "itens": [
-      "🔎 **What's missing:** everything the wiki doesn't know yet, in one list",
-      "🧠 **Most wanted:** which monster drops 141 memories, and the strain of 26",
-      "🎄 **Christmas event:** level, moves and drops of Nicholas the Renegade, as soon as he shows up",
-      "📸 Got an answer? Send abad0nz a screenshot on Discord and your name goes on the wiki"
+      "🔨 **Meta Heavy:** greathammer or greatsword to farm bosses, elites and tanky monsters. Raw damage and +40% drop luck",
+      "🧠 **Intelligence for drops?** Not yet: the bonus needs 100 points, and level 40 only gives 80",
+      "🐾 **Taming Luck explained:** creatures take an interest in you more often and trust you faster",
+      "🔥 **Blast: Firestorm:** seen dropping from the Dire Wolf"
     ]
   },
   "es": {
-    "titulo": "Ayuda a completar la wiki: ¡hay una página nueva, Lo que falta!",
+    "titulo": "¡Build nueva en la wiki: Meta Pesada!",
     "itens": [
-      "🔎 **Lo que falta:** todo lo que la wiki todavía no sabe, en una sola lista",
-      "🧠 **Lo más buscado:** de qué monstruo caen 141 memorias, y el strain de 26",
-      "🎄 **Evento de Navidad:** nivel, golpes y drops de Nicholas the Renegade, en cuanto aparezca",
-      "📸 ¿Tienes una respuesta? Manda la captura a abad0nz en Discord y tu nombre entra en la wiki"
+      "🔨 **Meta Pesada:** martillón o mandoble para farmear jefes, élites y monstruos con mucha vida. Daño bruto y +40% de suerte de drop",
+      "🧠 **¿Intelligence para drops?** Todavía no: el bonus pide 100 puntos, y el nivel 40 solo da 80",
+      "🐾 **Taming Luck explicada:** las criaturas se interesan por ti más veces y confían en ti más rápido",
+      "🔥 **Blast: Firestorm:** ya la soltó el Dire Wolf"
     ]
   },
   "pt": {
-    "titulo": "Ajude a completar a wiki: tem página nova, O que falta!",
+    "titulo": "Build nova na wiki: Meta Pesada!",
     "itens": [
-      "🔎 **O que falta:** tudo o que a wiki ainda não sabe, em uma lista só",
-      "🧠 **Mais procurado:** de qual monstro caem 141 memórias, e o strain de 26",
-      "🎄 **Evento de Natal:** nível, golpes e drops do Nicholas the Renegade, assim que ele aparecer",
-      "📸 Tem uma resposta? Mande o print para o abad0nz no Discord e seu nome entra na wiki"
+      "🔨 **Meta Pesada:** martelão ou espadão para farmar chefes, elites e monstros com muita vida. Dano bruto e +40% de sorte de drop",
+      "🧠 **Intelligence para drop?** Ainda não: o bônus pede 100 pontos, e o nível 40 só dá 80",
+      "🐾 **Taming Luck explicada:** as criaturas se interessam por você mais vezes e confiam em você mais rápido",
+      "🔥 **Blast: Firestorm:** já caiu do Dire Wolf"
     ]
   },
-  "botoes": [["🔎", "What's missing", "missing"], ["🧠", "Memories", "memories"]]
+  "botoes": [["🔨", "Meta Builds", "builds"], ["🐾", "Taming", "taming"], ["🧠", "Memories", "memories"]]
 }
