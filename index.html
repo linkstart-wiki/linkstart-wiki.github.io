@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="abad0nz">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="8682add3c314">
+<meta name="versao" content="15fa3e6dd646">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -360,7 +360,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 .race.dev{background:var(--s2)}
 /* meta builds */
 #bdk{margin-bottom:14px}
-#bdk .bkg{flex:1 0 100%;padding:6px 10px 2px;font-size:13px;font-weight:700;opacity:.8}#bdk .bkg~.bkg{margin-top:6px}#bdk button small{display:block;font-size:12px;font-weight:500;opacity:.8}
+#bdk .bkg{flex:1 0 100%;display:flex;align-items:center;gap:14px;padding:10px 10px 8px}#bdk .bkg::before,#bdk .bkg::after{content:"";flex:1;height:1px;background:currentColor;opacity:.25}#bdk .bkg b{padding:7px 20px;border:2px solid #7fb0ff;border-radius:999px;font-size:18px;font-weight:700;line-height:1.25;text-align:center;color:#fff;background:rgba(47,111,237,.22)}#bdk .bkg~.bkg{margin-top:10px}@media(max-width:560px){#bdk .bkg{gap:8px;padding:10px 4px 8px}#bdk .bkg b{font-size:16px;padding:7px 14px}}#bdk button small{display:block;font-size:12px;font-weight:500;opacity:.8}
 #bdk button svg{width:18px;height:18px;margin-right:6px;vertical-align:-3px}
 #bdk{flex-wrap:wrap;border-radius:20px}#bdk button{flex:1 1 auto}
 .bdh{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:14px}
@@ -3371,7 +3371,7 @@ const totH=b=>{const t=kfT(b).filter(o=>o.n!=='Attack'),sc=kfS(b),dc=t.map(o=>({
 const bd={k:'sorte'};
 function renderBd(){
  const bk=l=>l.map(b=>`<button type="button" role="tab" data-k="${b.k}" class="${b.k===bd.k?'on':''}" aria-selected="${b.k===bd.k}">${BIC[b.k]}${b.n}${b.at?`<small data-noi18n>${b.at}</small>`:''}</button>`).join('');
- $('bdk').innerHTML=`<span class="bkg" role="presentation">Por objetivo</span>${bk(BUILDS.filter(b=>!b.at))}<span class="bkg" role="presentation">Por traço: um atributo até 100</span>${bk(BUILDS.filter(b=>b.at))}`;
+ $('bdk').innerHTML=`<span class="bkg" role="presentation"><b>Por objetivo</b></span>${bk(BUILDS.filter(b=>!b.at))}<span class="bkg" role="presentation"><b>Por traço: um atributo até 100</b></span>${bk(BUILDS.filter(b=>b.at))}`;
  const b=BUILDS.find(x=>x.k===bd.k),items=b.pcs.map(n=>TR.Armory.find(x=>x.n===n)).filter(Boolean)
  const li=s=>`<li data-src="${esc(s)}">${esc(tr(s))}</li>`;
  const perks=(n,v)=>{const S=STATS.find(x=>x[0]===n);return S?S[2].slice(0,Math.floor(v/25)).map(x=>x[0].replace(' (ativa)','')).join(' · '):''};
