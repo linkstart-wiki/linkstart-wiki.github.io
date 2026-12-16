@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="abad0nz">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="a1d2338972cc">
+<meta name="versao" content="32e1837248b7">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -149,8 +149,6 @@ button{font-family:inherit}
 .bat{display:flex;gap:5px}.bat span{width:27px;height:13px;padding:2px;border:1.500px solid #7ed344;border-radius:4px;animation:batg 2.700s calc(var(--i)*.3s) ease-in-out infinite}.bat span::after{content:"";display:block;height:100%;border-radius:1.500px;background:linear-gradient(90deg,#5fd13b,#c0f872)}
 @keyframes batg{0%,60%,100%{box-shadow:0 0 5px rgba(127,220,70,.35)}25%{box-shadow:0 0 14px rgba(150,245,90,.95)}}
 .player.up{animation:plup 1.200s ease-out}@keyframes plup{25%{transform:scale(1.07);box-shadow:0 0 54px rgba(255,215,106,.95)}}
-.cdw{width:fit-content;max-width:100%;margin-top:18px;padding:12px 16px 13px;border-radius:14px;background:rgba(13,22,41,.88);border:1px solid rgba(125,185,255,.4);color:#fff}.cdw[hidden],.cdw [hidden]{display:none}
-.cdw small{display:block;font-size:14px;color:#d5def0}.cdw strong{display:block;font-size:20px}
 .cdn{display:flex;gap:8px;margin:7px 0 9px}.cdn div{min-width:84px;padding:5px 10px 7px;border-radius:10px;background:rgba(125,185,255,.14);text-align:center}
 .cdn b{display:block;font-size:34px;line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums}.cdn span{font-size:13px;color:#d5def0}.cdl{font-size:14px;color:#d5def0}.cdl b{color:#fff}
 @media(max-width:380px){.cdn div{min-width:0;flex:1}.cdn b{font-size:28px}}
@@ -691,7 +689,7 @@ main [hidden]{display:none!important}
 .nat{display:grid;align-content:center;gap:6px;min-height:236px;margin-bottom:20px;padding:26px 46% 22px 24px;border:1px solid #35548c;border-radius:16px;background:#0c1a3c;color:#f2f6ff;isolation:isolate}
 .nat[hidden]{display:none}.nat .cena{position:absolute;inset:0;z-index:-1;border-radius:15px;overflow:hidden}.nat .cena svg{position:absolute;right:0;bottom:0;height:100%;min-height:236px;width:auto;aspect-ratio:640/250;-webkit-mask-image:linear-gradient(90deg,transparent,#000 46%);mask-image:linear-gradient(90deg,transparent,#000 46%)}
 .nat h2{font-size:clamp(24px,3.200vw,34px);font-weight:700}.nat p{margin:0;max-width:52ch}.nat .nk{justify-self:start;padding:2px 12px;border-radius:99px;background:#c8283c;font-weight:600;font-size:14px}.nat .nfr{color:#c3d1ee;font-size:15px}
-.nat .nd{display:flex;align-items:baseline;gap:8px;margin-top:4px;font-size:17px}.nat .nd b{font-size:34px;line-height:1.1;font-weight:700;color:#ffd37a;font-variant-numeric:tabular-nums}.nat .nd b:empty{display:none}
+.nat .ncd{margin-top:6px}.nat .ncd strong{font-size:18px;color:#ffd37a}.nat .cdn{max-width:400px;margin:6px 0 4px}.nat .cdn div{flex:1;min-width:0;padding:5px 6px 7px}.nat .btn{justify-self:start;margin-top:6px}
 .natb{border:0;background:none;padding:6px 0;color:var(--acck);font:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.natb:hover{color:#fff}.natb:focus-visible{outline:2px solid var(--acck);outline-offset:3px;border-radius:4px}
 .lz>*{animation:pisca 2.600s ease-in-out infinite}.lz>:nth-child(3n){animation-delay:-.900s}.lz>:nth-child(3n+1){animation-delay:-1.700s}
 @media(max-width:760px){.nat{padding:196px 18px 20px;min-height:0}.nat .cena svg{bottom:auto;top:0;height:216px;min-height:0;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}}
@@ -763,12 +761,6 @@ main [hidden]{display:none!important}
    <span class="tag">Fan wiki · não oficial</span> <a class="hcr" href="https://discord.com/users/315638619119419394" target="_blank" rel="noopener"><span>Wiki criada por</span> <b data-noi18n>abad0nz</b></a>
    <div class="h1w"><span class="glow" aria-hidden="true">LINK START!</span><h1>LINK START!</h1></div>
    <p>Guia feito por fãs do RPG de mundo aberto do Roblox: suba os andares, domine as Sword Skills e não perca suas três vidas.</p>
-   <div class="cdw" id="cdw" role="timer" hidden>
-    <div id="cdon"><small>Lançamento completo em</small>
-     <div class="cdn"><div><b id="cdh" data-noi18n>00</b><span>horas</span></div><div><b id="cdm" data-noi18n>00</b><span>minutos</span></div><div><b id="cds" data-noi18n>00</b><span>segundos</span></div></div></div>
-    <div id="cdoff" hidden><strong>Chegou a hora do lançamento!</strong><small>Se o jogo ainda não abriu, espere alguns minutos e tente de novo.</small></div>
-    <div class="cdl" id="cdl"><span>No seu horário:</span> <b id="cdt" data-noi18n></b></div>
-   </div>
    <div class="cta"><a class="btn jg" href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 6 3.5z"/></svg><span>Jogar no Roblox</span></a><a class="btn o" href="#bestiario">Abrir o Bestiário</a><a class="btn" href="#inicio">Guia para começar</a></div>
    <div class="facts"><div style="--i:0"><b>Lançado</b><span>em 11/12/2026</span></div><div style="--i:1"><b>3 andares</b><span>abertos no jogo</span></div><div style="--i:2"><b>3 vidas</b><span>por personagem</span></div><div style="--i:3"><b>24</b><span>jogadores/servidor</span></div></div>
   </div>
@@ -780,9 +772,12 @@ main [hidden]{display:none!important}
 <div id="none"><p>Nada encontrado com essa busca.</p><button type="button" class="btn o" data-add="">Adicione você mesmo</button></div>
 
 <div id="home">
- <div class="nat" id="nat" hidden><div class="cena" aria-hidden="true"></div><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade</h2><p>O chefe de Natal chega ao <b>Andar 49</b>, de 24 a 26 de dezembro.</p><p class="nfr">No anime, ele aparece na véspera de Natal, embaixo de um pinheiro gigante. O nível, os drops e o horário no jogo ainda não foram divulgados.</p><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div></div>
+ <div class="nat" id="nat" hidden><div class="cena" aria-hidden="true"></div><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade</h2><p>O <b>Andar 35</b> abre na véspera de Natal. Dizem que o Nicholas vai aparecer na floresta de inverno de lá, a <b>Forest of Wandering</b>.</p><p class="nfr">O nível e os drops dele ainda não foram divulgados.</p>
+  <div class="ncd" role="timer"><strong id="natt"></strong><div class="cdn"><div><b id="natd" data-noi18n>00</b><span>dias</span></div><div><b id="nath" data-noi18n>00</b><span>horas</span></div><div><b id="natm" data-noi18n>00</b><span>minutos</span></div><div><b id="nats" data-noi18n>00</b><span>segundos</span></div></div></div>
+  <div class="cdl"><span>No seu horário:</span> <b id="natq" data-noi18n></b></div>
+  <a class="btn" href="https://www.roblox.com/events/3708110008926470813" target="_blank" rel="noopener">Ver o evento no Roblox</a></div>
  <div class="hnow">
-  <div class="alert"><span class="pill o">Aviso oficial</span><div><b>O jogo foi lançado em 11 de dezembro, e todo personagem voltou ao nível 1.</b> Ficam os slots comprados, os rerolls de raça, as configurações e a guilda, e cada slot mantém a raça da beta. Chegaram as <a href="#memorias">Memórias</a>, o nível máximo 40 e o código <b>RELEASE</b>. O próximo plano é o evento de Natal do anime, <b>Nicholas the Renegade</b>, no Andar 49, de 24 a 26 de dezembro. <b>Patch 3.1:</b> a bolsa foi para 500 espaços e as armas tier Z ganharam regras novas. <a href="#mecanicas">Veja o que mudou</a>.</div></div>
+  <div class="alert"><span class="pill o">Aviso oficial</span><div><b>O jogo foi lançado em 11 de dezembro, e todo personagem voltou ao nível 1.</b> Ficam os slots comprados, os rerolls de raça, as configurações e a guilda, e cada slot mantém a raça da beta. Chegaram as <a href="#memorias">Memórias</a>, o nível máximo 40 e o código <b>RELEASE</b>. O próximo plano é o evento de Natal do anime, <b>Nicholas the Renegade</b>, no Andar 35, de 18 a 28 de dezembro. <b>Patch 3.1:</b> a bolsa foi para 500 espaços e as armas tier Z ganharam regras novas. <a href="#mecanicas">Veja o que mudou</a>.</div></div>
  <div id="hcod"></div></div>
  <div id="hgr"></div>
  <a class="gld" href="https://discord.gg/qeSAMghqAR" target="_blank" rel="noopener"><img src="img/guilda.jpg" width="1500" height="500" alt="Banner da guilda Abadon's Path" loading="lazy" decoding="async"><span class="glt"><b>Procurando guilda?</b><span>A Abadon's Path é a guilda do criador desta wiki. Se quiser subir os andares com a gente, entre no nosso Discord.</span></span><span class="btn">Entrar na guilda</span></a>
@@ -3944,20 +3939,16 @@ document.addEventListener('click',e=>{if(!e.target.closest('#tabs,#menub'))close
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const g=document.querySelector('#tabs .g.open .gb')||($('tabs').classList.contains('open')&&$('menub'));closeNav();if(g)g.focus()}});
 /* ao trocar de idioma, refaz o que copia texto já traduzido */
 new MutationObserver(()=>{paintToc();paintTitle()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
-/* Natal: cartão do evento, botão do tema e pisca-pisca da barra */
-{const fase=d=>{const n=Math.round((new Date(2026,11,24)-new Date(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);return n>0?[n,n===1?`dia para o evento`:`dias para o evento`]:n>-3?['',`Está acontecendo agora!`]:null},f=fase(new Date()),h=document.documentElement;
- if(f){$('natn').textContent=f[0];$('natt').textContent=f[1];$('nat').hidden=false;$('nat').querySelector('.cena').innerHTML=pinheiro()}
+/* Natal: cartão do evento com contagem (18/12 23:00 UTC a 28/12 06:00 UTC, da página oficial no Roblox), botão do tema e pisca-pisca da barra */
+{const h=document.documentElement,INI=Date.UTC(2026,11,18,23),FIM=Date.UTC(2026,11,28,6),p2=n=>String(n).padStart(2,'0');
+ const quando=()=>{const l=h.lang,nv=navigator.language||'',o={day:'numeric',month:'short',hour:'numeric',minute:'2-digit'},f=t=>new Date(t).toLocaleString(nv.slice(0,2)===l.slice(0,2)?nv:l==='en'?'en-US':l,o);$('natq').textContent=f(INI)+' → '+f(FIM)};
+ const passo=()=>{const a=Date.now(),on=a>=INI,r=(on?FIM:INI)-a;if(r<=0){$('nat').hidden=true;return}
+  const s=Math.ceil(r/1000),q=on?`Está acontecendo agora! Termina em`:`O evento começa em`;if(passo.q!==q)$('natt').textContent=passo.q=q;
+  $('natd').textContent=Math.floor(s/86400);$('nath').textContent=p2(Math.floor(s/3600)%24);$('natm').textContent=p2(Math.floor(s/60)%60);$('nats').textContent=p2(s%60);
+  setTimeout(passo,(r%1000)+15)};
+ if(Date.now()<FIM){$('nat').querySelector('.cena').innerHTML=pinheiro();$('nat').hidden=false;quando();passo();new MutationObserver(quando).observe(h,{attributes:true,attributeFilter:['lang']})}
  if(window.NATEPOCA){const b=$('natb');b.textContent=window.NATAL?`Desligar o tema de Natal`:`Ligar o tema de Natal`;b.hidden=false;b.addEventListener('click',()=>{try{localStorage.setItem('ls-natal',window.NATAL?'0':'1')}catch(_){}location.reload()})}
  if(window.NATAL){const r=()=>h.classList.toggle('rolou',scrollY>40);addEventListener('scroll',r,{passive:true});r()}}
-/* contador do lançamento: 11/12/2026 às 17h de Brasília (20:00 UTC); some sozinho 1 dia depois */
-{const FIM=Date.UTC(2026,11,11,20),p2=n=>String(n).padStart(2,'0');
- const quando=()=>{const l=document.documentElement.lang,nv=navigator.language||'',o={weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit',timeZoneName:'short'};
-  $('cdt').textContent=new Date(FIM).toLocaleString(nv.slice(0,2)===l.slice(0,2)?nv:l==='en'?'en-US':l,o)};
- const passo=()=>{const r=FIM-Date.now();if(r<-864e5){$('cdw').hidden=true;return}
-  const s=Math.max(0,Math.ceil(r/1000));$('cdon').hidden=s<1;$('cdoff').hidden=s>0;$('cdl').hidden=s<1;
-  $('cdh').textContent=p2(Math.floor(s/3600));$('cdm').textContent=p2(Math.floor(s/60)%60);$('cds').textContent=p2(s%60);$('cdw').hidden=false;
-  setTimeout(passo,s?(r%1000)+15:6e4)};
- quando();passo();new MutationObserver(quando).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
 {const r=rotaDe();go(r,{push:false});urlOk(r)}
 /* atualização sozinha: quando uma versão nova é publicada, a página recarrega e volta para o mesmo lugar.
    O publicar.ps1 grava a marca da versão na meta "versao" e no versao.json. Não recarrega com janela aberta nem com texto por enviar. */
@@ -4249,7 +4240,7 @@ renderMb();renderCt();hsMostra();
 })();
 }
 </script>
-<script src="idiomas.js?v=880955f6"></script>
+<script src="idiomas.js?v=6b9494ad"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
