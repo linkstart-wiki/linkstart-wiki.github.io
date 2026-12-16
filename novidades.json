@@ -1,30 +1,33 @@
-{"id":"1a396790ccb1","em":"2026-12-16T13:25:27Z",
+{"id":"1786c5a168e7","em":"2026-12-16T15:49:07Z",
   "en": {
-    "titulo": "New build on the wiki: Meta Heavy!",
+    "titulo": "8 new Meta Builds: one for each trait!",
     "itens": [
-      "🔨 **Meta Heavy:** greathammer or greatsword to farm bosses, elites and tanky monsters. Raw damage and +40% drop luck",
-      "🧠 **Intelligence for drops?** Not yet: the bonus needs 100 points, and level 40 only gives 80",
-      "🐾 **Taming Luck explained:** creatures take an interest in you more often and trust you faster",
-      "🔥 **Blast: Firestorm:** seen dropping from the Dire Wolf"
+      "🌟 **One attribute up to 100:** Warrior, Rogue, Leader, Survivalist, Strategist, Blacksmith, Alchemist and Beast Tamer",
+      "📈 **Fits level 40:** each build uses the 80 points you have today and shows what 100 unlocks",
+      "⚔️ **All Meta Builds are now marked PvE:** they are made for monsters and bosses",
+      "🎯 **Ukifune: Upstream:** the sure crit only works on monsters, not in PvP",
+      "📸 **Agility, Command or another attribute high?** Send a screenshot of your innate memories: we still need them"
     ]
   },
   "es": {
-    "titulo": "¡Build nueva en la wiki: Meta Pesada!",
+    "titulo": "¡8 Meta Builds nuevas: una por cada rasgo!",
     "itens": [
-      "🔨 **Meta Pesada:** martillón o mandoble para farmear jefes, élites y monstruos con mucha vida. Daño bruto y +40% de suerte de drop",
-      "🧠 **¿Intelligence para drops?** Todavía no: el bonus pide 100 puntos, y el nivel 40 solo da 80",
-      "🐾 **Taming Luck explicada:** las criaturas se interesan por ti más veces y confían en ti más rápido",
-      "🔥 **Blast: Firestorm:** ya la soltó el Dire Wolf"
+      "🌟 **Un atributo hasta 100:** Warrior, Rogue, Leader, Survivalist, Strategist, Blacksmith, Alchemist y Beast Tamer",
+      "📈 **Caben en el nivel 40:** cada build usa los 80 puntos de hoy y muestra lo que desbloquea el 100",
+      "⚔️ **Todas las Meta Builds ahora dicen PvE:** están hechas para monstruos y jefes",
+      "🎯 **Ukifune: Upstream:** el crítico seguro solo funciona en monstruos, no en PvP",
+      "📸 **¿Tienes alto Agility, Command u otro atributo?** Manda la captura de tus memorias innatas: todavía faltan"
     ]
   },
   "pt": {
-    "titulo": "Build nova na wiki: Meta Pesada!",
+    "titulo": "8 Meta Builds novas: uma para cada traço!",
     "itens": [
-      "🔨 **Meta Pesada:** martelão ou espadão para farmar chefes, elites e monstros com muita vida. Dano bruto e +40% de sorte de drop",
-      "🧠 **Intelligence para drop?** Ainda não: o bônus pede 100 pontos, e o nível 40 só dá 80",
-      "🐾 **Taming Luck explicada:** as criaturas se interessam por você mais vezes e confiam em você mais rápido",
-      "🔥 **Blast: Firestorm:** já caiu do Dire Wolf"
+      "🌟 **Um atributo até 100:** Warrior, Rogue, Leader, Survivalist, Strategist, Blacksmith, Alchemist e Beast Tamer",
+      "📈 **Cabem no nível 40:** cada build usa os 80 pontos de hoje e mostra o que o 100 libera",
+      "⚔️ **Todas as Meta Builds agora dizem PvE:** são feitas para monstros e chefes",
+      "🎯 **Ukifune: Upstream:** o crítico garantido só funciona em monstros, não em PvP",
+      "📸 **Tem Agility, Command ou outro atributo alto?** Mande o print das suas memórias inatas: ainda faltam"
     ]
   },
-  "botoes": [["🔨", "Meta Builds", "builds"], ["🐾", "Taming", "taming"], ["🧠", "Memories", "memories"]]
+  "botoes": [["🌟", "Meta Builds", "builds"], ["🧮", "Calculator", "calculator"], ["🔎", "What's missing", "missing"]]
 }
