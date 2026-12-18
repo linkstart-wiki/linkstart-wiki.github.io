@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="abad0nz">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="04bc9aa68a66">
+<meta name="versao" content="961a107e42aa">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -119,6 +119,8 @@ button{font-family:inherit}
 .ctcd{margin-top:14px;font-size:14px}.ctcd summary{cursor:pointer;color:var(--mut)}.ctcd p{margin:8px 0}.ctcd div{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.ctcd code{overflow-wrap:anywhere;font-size:13px}
 .ctst{margin:0 0 12px;padding:9px 13px;border-radius:10px;background:#1a3b31;color:#a4e6b6;font-size:14px}.ctst.bad{background:var(--pink);color:var(--pinkk)}.ctst.off{background:var(--s2);color:var(--mut)}
 .mbl{list-style:none!important;margin:0 0 12px!important;padding:0!important;display:grid;gap:8px}.mbl li{display:flex;align-items:center;gap:10px;margin:0!important;padding:10px 12px!important;border-radius:10px;background:var(--s2)}.mbl li::before{display:none!important}
+#ctmb li:not(.empty),#cmb li:not(.empty){flex-wrap:wrap}#ctmb div,#cmb div{flex:1 1 150px;min-width:150px}
+#cshr{margin-bottom:14px;border:2px solid var(--acc)}#cshr p{margin:4px 0 10px;overflow-wrap:anywhere}
 .hrs{grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr))}.mbl.hrs li{flex-wrap:wrap}.mbl.hrs div{flex:1 1 170px;min-width:170px}.hrs small{color:var(--mut)}.hrs a{font-size:14px}
 .rkl{list-style:none!important;margin:0 0 12px!important;padding:0!important;display:grid;gap:6px}
 .rkl li{display:flex;align-items:center;gap:10px;margin:0!important;padding:8px 12px!important;border-radius:10px;background:var(--s2)}
@@ -834,6 +836,7 @@ main [hidden]{display:none!important}
 
 <section class="sec win" id="calc">
  <div class="wh"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></span><h2>Calculadora</h2><span class="sub">Monte a sua build e veja os bônus somados.</span></div>
+ <div class="card" id="cshr" hidden></div>
  <div class="ctop">
   <div><span class="lbl">Começar por</span><div class="fl" id="cpre"></div></div>
   <div><span class="lbl">Escolher o melhor para</span><div class="fl" id="cgoal"></div></div>
@@ -851,7 +854,7 @@ main [hidden]{display:none!important}
    <div class="card"><h3>Atributos</h3><p class="cleft" id="cleft"></p><p class="mut cfree">O nível máximo agora é 40. A conta usa 2 pontos por nível, e bate com o Trello: o Jack of All Trades tem 250 pontos no nível 100, em vez de 200. Cada atributo vai até 75. Para chegar a 100, o personagem precisa do traço dele.</p><div id="cpts"></div></div>
    <div class="card"><h3>Soma da build</h3><ul class="ctot" id="ctot"></ul><p class="mut" id="cmem" hidden></p>
     <p class="mut">Os bônus são somados, com os números do Trello. O familiar fica 10% mais forte a partir de Taming 20, pela Pack Bond. Os pontos dos outros atributos não somam nada sozinhos: os bônus vêm das memórias inatas que você equipa. O HP que cada nível dá (+8) não entra na conta, nem os efeitos que dependem da luta.</p>
-    <div class="cbtn"><button class="btn sm o" type="button" id="cfarm">Planejar o farm</button><button class="btn sm o" type="button" id="csave">Salvar build</button><button class="btn sm" type="button" id="ccopy">Copiar build</button></div><form class="csv" id="csv" hidden autocomplete="off"><input name="nome" type="text" maxlength="40" placeholder="Nome da build" aria-label="Nome da build"><button class="btn sm o" type="submit">Salvar</button></form><textarea id="ctxt" rows="8" aria-label="Copiar build" hidden></textarea></div>
+    <div class="cbtn"><button class="btn sm o" type="button" id="cfarm">Planejar o farm</button><button class="btn sm o" type="button" id="csave">Salvar build</button><button class="btn sm" type="button" id="ccopy">Copiar build</button><button class="btn sm" type="button" id="cshare">Compartilhar build</button></div><form class="csv" id="csv" hidden autocomplete="off"><input name="nome" type="text" maxlength="40" placeholder="Nome da build" aria-label="Nome da build"><button class="btn sm o" type="submit">Salvar</button></form><textarea id="ctxt" rows="8" aria-label="Copiar build" hidden></textarea></div>
    <div class="card" id="cmbw" hidden><h3>Minhas builds</h3><ul class="mbl" id="cmb"></ul><p class="mut" id="ctlk"><a href="#conta">Entre na sua conta</a> para abrir suas builds em outro aparelho.</p></div>
   </div>
  </div>
@@ -3850,6 +3853,8 @@ const fiFarm=n=>{const on=fm.l.some(t=>nk(t.n)===nk(n));return`<div class="cbtn"
    Aberto direto do arquivo, ou dentro do Claude, o endereço usa # porque lá não existe servidor. Os links antigos (#andares) continuam valendo. */
 const SLUG={inicio:'start',builds:'builds',calc:'calculator',farm:'farm',bestiario:'bestiary',rota:'fast-route',andares:'floors',missoes:'quests',mecanicas:'mechanics',racas:'races',tracos:'traits',atributos:'stats',aparencia:'looks',memorias:'memories',domar:'taming',equip:'gear',alquimia:'alchemy',comidas:'food',pesca:'fishing',comunidade:'community',faltas:'missing',vidas:'lives',codigos:'codes',dicas:'tips',conta:'account'};
 const SLID=new Map([...Object.entries(SLUG).map(([i,s])=>[s,i]),['personagem','racas'],['character','racas']]),LIMPO=/^https?:$/.test(location.protocol)&&!window.claude&&!/claude/.test(location.hostname);
+/* link de build: /calculator#b=... (a build inteira vai no link, nada passa pelo banco) */
+const SHR=/^#b=([01])([\w-]{4,6000})$/,SH0=SHR.exec(location.hash);
 const urlDe=id=>{const e=id&&$(id),s=e&&e.closest('section.sec'),n=s?SLUG[id]||SLUG[s.id]||s.id:'';return LIMPO?'/'+n:'#'+(n||'home')};
 const rotaDe=()=>{let s=location.hash.slice(1)||(LIMPO?location.pathname.replace(/^\/+|\/+$/g,''):'');try{s=decodeURIComponent(s)}catch(_){}return SLID.get(s.toLowerCase())||s};
 const urlOk=id=>{const x=urlDe(id);if(/[?&#](code|error)=/.test(location.search+location.hash)||!LIMPO||location.pathname+location.search+location.hash===x)return;try{history.replaceState(history.state,'',x)}catch(_){}};
@@ -4039,7 +4044,7 @@ const ancSai=a=>{if(a._h!=null){a.setAttribute('href','#'+a._h);a._h=null}},ancL
 for(const n of['pointerover','focusin'])document.addEventListener(n,e=>{const a=ancLk(e),id=a&&a._h==null?ancDe(a):null;if(id!=null){a._h=id;a.setAttribute('href',urlDe(id))}});
 for(const n of['pointerout','focusout'])document.addEventListener(n,e=>{const a=ancLk(e);if(a&&!a.contains(e.relatedTarget))ancSai(a)});
 try{history.scrollRestoration='manual'}catch(_){}
-addEventListener('popstate',e=>{if(fipop(e))return;const r=rotaDe();go(r,{push:false,y:e.state&&e.state.y});urlOk(r)});
+addEventListener('popstate',e=>{const sm=SHR.exec(location.hash);if(sm){shLoad(sm);return}if(fipop(e))return;const r=rotaDe();go(r,{push:false,y:e.state&&e.state.y});urlOk(r)});
 $('toc').addEventListener('click',e=>{const b=e.target.closest('button');if(b)$(PG).querySelectorAll('.h3s')[+b.dataset.i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})});
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('.gb');if(!b)return;const g=b.parentNode,o=!g.classList.contains('open');closeNav();if(o){g.classList.add('open');b.setAttribute('aria-expanded','true')}});
 $('menub').addEventListener('click',()=>{const o=$('tabs').classList.toggle('open');$('menub').setAttribute('aria-expanded',o)});
@@ -4057,7 +4062,7 @@ new MutationObserver(()=>{paintToc();paintTitle()}).observe(document.documentEle
  if(Date.now()<FIM){$('nat').querySelector('.cena').innerHTML=pinheiro();$('nat').hidden=false;quando();passo();new MutationObserver(quando).observe(h,{attributes:true,attributeFilter:['lang']})}
  if(window.NATEPOCA){const b=$('natb');b.textContent=window.NATAL?`Desligar o tema de Natal`:`Ligar o tema de Natal`;b.hidden=false;b.addEventListener('click',()=>{try{localStorage.setItem('ls-natal',window.NATAL?'0':'1')}catch(_){}location.reload()})}
  if(window.NATAL){const r=()=>h.classList.toggle('rolou',scrollY>40);addEventListener('scroll',r,{passive:true});r()}}
-{const r=rotaDe();go(r,{push:false});urlOk(r)}
+{const r=SH0?'calc':rotaDe();go(r,{push:false});urlOk(r)}
 /* atualização sozinha: quando uma versão nova é publicada, a página recarrega e volta para o mesmo lugar.
    O publicar.ps1 grava a marca da versão na meta "versao" e no versao.json. Não recarrega com janela aberta nem com texto por enviar. */
 {const VER=document.querySelector('meta[name=versao]').content,SS=(k,v)=>{try{if(v===undefined)return JSON.parse(sessionStorage.getItem(k)||'null');if(v===null)sessionStorage.removeItem(k);else sessionStorage.setItem(k,JSON.stringify(v))}catch(_){return null}};
@@ -4235,7 +4240,7 @@ function hsQuem(){const u=CT.u,f=$('plf');$('pln').textContent=u?u.n:'Player';f.
 let ctBase=ctPack(),ctTm=0,ctBusy=false,ctAgain=false;
 /* ---- Minhas builds ---- */
 const mbline=b=>[b.wpn,b.chest,b.under,b.race].filter(Boolean).slice(0,3).join(' · ')||'Nível '+b.lv;
-function renderMb(){const h=MB.length?MB.map(x=>`<li><div><b data-noi18n>${esc(x.n)}</b><small>${esc(mbline(x.b))}</small></div><button type="button" class="btn sm o" data-mbo="${x.id}">Abrir</button><button type="button" class="btn sm no" data-mbd="${x.id}">Apagar</button></li>`).join(''):'<li class="empty">Nenhuma build salva ainda. Monte uma na calculadora e toque em Salvar build.</li>';
+function renderMb(){const h=MB.length?MB.map(x=>`<li><div><b data-noi18n>${esc(x.n)}</b><small>${esc(mbline(x.b))}</small></div><button type="button" class="btn sm o" data-mbo="${x.id}">Abrir</button><button type="button" class="btn sm" data-mbs="${x.id}">Compartilhar</button><button type="button" class="btn sm no" data-mbd="${x.id}">Apagar</button></li>`).join(''):'<li class="empty">Nenhuma build salva ainda. Monte uma na calculadora e toque em Salvar build.</li>';
  for(const i of['ctmb','cmb'])$(i).innerHTML=h;$('cmbw').hidden=!MB.length}
 const mbkeep=()=>{ctW('ls-builds',MB);renderMb();ctTouch()};
 document.addEventListener('click',e=>{const o=e.target.closest('[data-mbo]'),d=e.target.closest('[data-mbd]');
@@ -4246,6 +4251,29 @@ $('csave').addEventListener('click',()=>{const f=$('csv');f.hidden=!f.hidden;if(
 $('csv').addEventListener('submit',e=>{e.preventDefault();const f=e.target,n=cut(f.nome.value,40);if(!n){f.nome.focus();return}
  const old=MB.find(x=>norm(x.n)===norm(n));if(!old&&MB.length>=30){say('Você já tem 30 builds. Apague uma para salvar outra.');return}
  MB=[{id:old?old.id:newId(),n,b:JSON.parse(JSON.stringify(cb)),at:Date.now()},...MB.filter(x=>x!==old)];f.reset();f.hidden=true;mbkeep();say('Build salva.')});
+/* ---- compartilhar build ---- */
+async function shEnc(n,b){const o={n,l:b.lv,p:Object.fromEntries(Object.entries(b.pts).filter(x=>x[1])),m:b.mem};for(const k of CK)if(b[k])o[k]=b[k];const u=new TextEncoder().encode(JSON.stringify(o));
+ try{return'1'+b64u(new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer()))}catch(_){return'0'+b64u(u)}}
+async function shDec(k,s){const u=Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),t=k==='1'?await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text():new TextDecoder().decode(u);return shVal(JSON.parse(t),o=>({...o,lv:o.l,pts:o.p,mem:o.m}))}
+/* só passa o que existe na wiki */
+function shVal(o,f){if(!o||typeof o!=='object')return null;const b=cval(f?f(o):o.b);if(!b)return null;b.lv=Math.min(40,b.lv);b.mem=b.mem.filter(n=>Object.prototype.hasOwnProperty.call(MDB,n));return{n:cut(o.n,40),b}}
+let SH=shVal(ctR('ls-shr'));
+function shShow(){const w=$('cshr');w.hidden=!SH;if(!SH)return;
+ w.innerHTML=`<h3>Build compartilhada</h3><p>${SH.n?`<b data-noi18n>${esc(SH.n)}</b> · `:''}<span>Alguém mandou esta build para você. Ela já está montada aqui embaixo.</span></p>${SH.b.mem.length?`<p class="mut"><b>Memórias:</b> <span data-noi18n>${SH.b.mem.map(esc).join(', ')}</span></p>`:''}<div class="cbtn"><button type="button" class="btn sm o" data-sh="s">Salvar nas minhas builds</button><button type="button" class="btn sm" data-sh="v">Voltar à minha build</button></div>`}
+const shFim=()=>{SH=null;ctW('ls-shr',null);ctW('ls-build-antes',null);shShow()};
+async function shLoad(m){let x=null;try{x=await shDec(m[1],m[2])}catch(_){}go('calc',{push:false});urlOk('calc');
+ if(!x){say('Esse link de build não funciona. Peça outro para quem mandou.');return}
+ if(!SH)ctW('ls-build-antes',cb);SH=x;ctW('ls-shr',x);cb=cval(x.b);crend();shShow()}
+async function shGo(n,b){const l=(LIMPO?location.origin:'https://linkstart-wiki.github.io')+'/calculator#b='+await shEnc(n,b);
+ if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title:(n||'Build')+' · LINK START! Fan Wiki',url:l});return}catch(e){if(e&&e.name==='AbortError')return}}
+ const w=$('ctxt');try{await navigator.clipboard.writeText(l);w.hidden=true;say('Link copiado. Quem abrir vê a sua build.')}catch(_){go('calc');w.hidden=false;w.value=l;w.focus();w.select();say('Copie o texto da caixa.')}}
+$('cshare').addEventListener('click',()=>{const b=cval(cb),j=JSON.stringify(b),x=MB.find(y=>JSON.stringify(cval(y.b))===j);shGo(x?x.n:SH&&JSON.stringify(cval(SH.b))===j?SH.n:'',b)});
+document.addEventListener('click',e=>{const s=e.target.closest('[data-mbs]'),h=e.target.closest('[data-sh]');
+ if(s){const x=MB.find(y=>y.id===s.dataset.mbs);if(x)shGo(x.n,x.b);return}if(!h||!SH)return;
+ if(h.dataset.sh==='v'){const a=cval(ctR('ls-build-antes'));if(a){cb=a;crend()}shFim();return}
+ if(MB.length>=30){say('Você já tem 30 builds. Apague uma para salvar outra.');return}
+ const t=n=>MB.some(y=>norm(y.n)===norm(n)),n0=SH.n||'Build';let n=n0;for(let i=2;t(n);i++)n=cut(n0,36)+' '+i;
+ MB=[{id:newId(),n,b:JSON.parse(JSON.stringify(cb)),at:Date.now()},...MB];mbkeep();shFim();say('Build salva.')});
 /* ---- sincronizar ---- */
 function ctSt(t,k){const s=$('ctst');s.textContent=t;s.className='ctst '+(k||'');$('ctry').hidden=k!=='bad'}
 ctTouch=()=>{const p=ctPack();if(p===ctBase)return;ctBase=p;ctW('ls-dirty',1);if(CT.u&&CT.ready){clearTimeout(ctTm);ctTm=setTimeout(ctPush,1200)}};
@@ -4338,7 +4366,7 @@ async function ctSite(){
   const novo=await sbBack(),s=ctR('ls-conta');if(s&&s.u&&s.u.id&&s.r){CT.ss=s;CT.u=s.u;ctOn();if(novo)say('Você entrou na sua conta.');return}}
  renderCt();cSite()}
 addEventListener('storage',e=>{if(e.key==='ls-conta'&&CT.k==='sb'){const s=ctR('ls-conta');if(!s&&CT.u)location.reload();else if(s&&!CT.u)location.reload()}});
-renderMb();renderCt();hsMostra();
+renderMb();renderCt();hsMostra();shShow();if(SH0)shLoad(SH0);
 (async()=>{
  if(!(window.claude&&window.claude.use)){ctSite();return}
  CT.k='claude';renderCt();cState('Conectando...');
@@ -4358,7 +4386,7 @@ renderMb();renderCt();hsMostra();
 })();
 }
 </script>
-<script src="idiomas.js?v=89d310f5"></script>
+<script src="idiomas.js?v=be8dc67f"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {

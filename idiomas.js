@@ -1,6 +1,15 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Compartilhar build`,`Share build`,`Compartir build`],
+[`Compartilhar`,`Share`,`Compartir`],
+[`Build compartilhada`,`Shared build`,`Build compartida`],
+[`Alguém mandou esta build para você. Ela já está montada aqui embaixo.`,`Someone sent you this build. It is already set up below.`,`Alguien te mandó esta build. Ya está armada aquí abajo.`],
+[`Memórias:`,`Memories:`,`Memorias:`],
+[`Salvar nas minhas builds`,`Save to my builds`,`Guardar en mis builds`],
+[`Voltar à minha build`,`Back to my build`,`Volver a mi build`],
+[`Link copiado. Quem abrir vê a sua build.`,`Link copied. Anyone who opens it sees your build.`,`Enlace copiado. Quien lo abra ve tu build.`],
+[`Esse link de build não funciona. Peça outro para quem mandou.`,`This build link doesn't work. Ask the sender for a new one.`,`Este enlace de build no funciona. Pídele otro a quien te lo mandó.`],
 [`Salto · Paralisa`,`Leap · Paralyse`,`Salto · Paraliza`],
 [`O Sting paralisa e não pode ser bloqueado: desvie ou apare.`,`Sting paralyses and can't be blocked: dodge or parry.`,`El Sting paraliza y no se puede bloquear: esquiva o haz parry.`],
 [`O Jab é rápido: sai em 0,4 s. Os outros dois demoram mais de 1 segundo, então dá tempo de aparar.`,`Jab is fast: it lands in 0.4 s. The other two take more than 1 second, so you have time to parry.`,`El Jab es rápido: sale en 0,4 s. Los otros dos tardan más de 1 segundo, así que da tiempo de hacer parry.`],

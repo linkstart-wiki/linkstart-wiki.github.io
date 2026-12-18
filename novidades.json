@@ -1,30 +1,27 @@
-{"id":"5336583a70cf","em":"2026-12-18T12:55:37Z",
+{"id":"9e6c5820206a","em":"2026-12-18T14:11:52Z",
   "en": {
-    "titulo": "Memories are back in every Meta Build!",
+    "titulo": "Share your build with a link!",
     "itens": [
-      "🧩 **Recommended memories again:** all 17 Meta Builds come with 10 character memories and 6 weapon ones. Missing a card? Tap it to swap in one you have",
-      "🐝 **Windwasp and Storm Hornet:** levels and moves are now in the Bestiary, with how long each one takes and which ones can't be blocked",
-      "🦞 **Crayfish Boil:** recipe and effects, 4 Crayfish + 2 Marigold",
-      "💇 **14 hair IDs ready to copy** in Looks, to paste at character creation"
+      "🔗 **Share button:** in the Calculator and in My builds. Send the link to your friends and your guild",
+      "👀 **Whoever opens it** sees the build already set up, with gear, points, memories and totals. No account needed",
+      "💾 **Liked it?** Save it to your builds with one tap, or go back to the one you were making"
     ]
   },
   "es": {
-    "titulo": "¡Las memorias volvieron a todas las Meta Builds!",
+    "titulo": "¡Comparte tu build con un enlace!",
     "itens": [
-      "🧩 **Memorias recomendadas otra vez:** las 17 Meta Builds traen 10 memorias del personaje y 6 del arma. ¿Te falta una carta? Tócala para cambiarla por una que tengas",
-      "🐝 **Windwasp y Storm Hornet:** los niveles y los ataques ya están en el Bestiario, con cuánto tarda cada uno y cuáles no se pueden bloquear",
-      "🦞 **Crayfish Boil:** receta y efectos, 4 Crayfish + 2 Marigold",
-      "💇 **14 IDs de cabello listos para copiar** en Apariencia, para pegar al crear el personaje"
+      "🔗 **Botón Compartir:** en la Calculadora y en Mis builds. Manda el enlace a tus amigos y a tu gremio",
+      "👀 **Quien lo abra** ve la build ya armada, con equipo, puntos, memorias y totales. No hace falta cuenta",
+      "💾 **¿Te gustó?** Guárdala en tus builds con un toque, o vuelve a la que estabas armando"
     ]
   },
   "pt": {
-    "titulo": "As memórias voltaram para todas as Meta Builds!",
+    "titulo": "Compartilhe a sua build com um link!",
     "itens": [
-      "🧩 **Memórias recomendadas de novo:** as 17 Meta Builds vêm com 10 memórias do personagem e 6 da arma. Falta uma carta? Toque nela e troque por uma que você tem",
-      "🐝 **Windwasp e Storm Hornet:** os níveis e os golpes já estão no Bestiário, com quanto tempo cada um demora e quais não dá para bloquear",
-      "🦞 **Crayfish Boil:** receita e efeitos, 4 Crayfish + 2 Marigold",
-      "💇 **14 IDs de cabelo prontos para copiar** em Aparência, para colar na criação do personagem"
+      "🔗 **Botão Compartilhar:** na Calculadora e em Minhas builds. Mande o link para os amigos e para a guilda",
+      "👀 **Quem abrir** vê a build já montada, com equipamento, pontos, memórias e totais. Não precisa de conta",
+      "💾 **Gostou?** Salve nas suas builds com um toque, ou volte à que você estava montando"
     ]
   },
-  "botoes": [["🌟", "Meta Builds", "builds"], ["📖", "Bestiary", "bestiary"], ["💇", "Looks", "looks"]]
+  "botoes": [["🧮", "Calculator", "calculator"], ["👤", "My builds", "account"]]
 }
