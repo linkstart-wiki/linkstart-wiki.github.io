@@ -1,33 +1,36 @@
-{"id":"56375a77e873","em":"2026-12-17T08:49:15Z",
+{"id":"83bfa80e9e80","em":"2026-12-18T00:00:26Z",
   "en": {
-    "titulo": "Meta Builds: now you pick the memories!",
+    "titulo": "Every attribute's innate memories + Christmas Eve!",
     "itens": [
-      "🧩 **Your memories, your way:** the memory slots in every Meta Build start empty, and you fill them with the cards you have",
-      "📊 **The numbers follow your choice:** damage, luck and the other totals add only what you equip",
-      "💾 **Saved in your browser:** your choice stays there next time, and goes with the build to the Calculator",
-      "⚔️ **Sword skills are still recommended** for each weapon, with a button to go back to them",
-      "🔄 **Weapon, armor, race, trait, attributes, pet and consumables** stay the same"
+      "📊 **All 8 attributes:** the innate memory bonuses from 5 to 70 are now in Attributes, thanks to Sylv's spreadsheet",
+      "🧠 **New memory cards:** Drawing Cut, Driving Thrust, Crushing Weight and Through the Seams (Prowess), plus Long Stride, Spring Step, Slip Away and Quick Step (Agility)",
+      "👁️ **Mind's Eye (Intelligence 75):** see monsters and players through walls within 40 studs",
+      "🎄 **Christmas Eve, Dec 24:** double drops for 24 h, an empowered Nicholas at midnight UTC in Myujen and a title you can only get once, all shown in your own time zone",
+      "🐯 **Leo Tiger:** cuts a Spirit Tree solo in 1 min, the fastest way to silver. Tip from LooPer",
+      "🧮 **Calculator:** beta bonuses per 10 points are gone; only the innate memories you equip count"
     ]
   },
   "es": {
-    "titulo": "Meta Builds: ¡ahora tú eliges las memorias!",
+    "titulo": "¡Las memorias innatas de todos los atributos + Nochebuena!",
     "itens": [
-      "🧩 **Tus memorias, a tu manera:** los espacios de memoria de cada Meta Build empiezan vacíos, y los llenas con las cartas que tienes",
-      "📊 **Los números siguen tu elección:** el daño, la suerte y los demás totales suman solo lo que equipes",
-      "💾 **Guardado en tu navegador:** tu elección sigue ahí la próxima vez y va con la build a la Calculadora",
-      "⚔️ **Las sword skills siguen recomendadas** para cada arma, con un botón para volver a ellas",
-      "🔄 **Arma, armadura, raza, rasgo, atributos, mascota y consumibles** siguen igual"
+      "📊 **Los 8 atributos:** los bonos de las memorias innatas del 5 al 70 ya están en Atributos, gracias a la hoja de cálculo de Sylv",
+      "🧠 **Cartas de memoria nuevas:** Drawing Cut, Driving Thrust, Crushing Weight y Through the Seams (Prowess), y Long Stride, Spring Step, Slip Away y Quick Step (Agility)",
+      "👁️ **Mind's Eye (Intelligence 75):** ve monstruos y jugadores a través de las paredes hasta 40 studs",
+      "🎄 **Nochebuena, 24 de diciembre:** drops dobles por 24 h, Nicholas fortalecido a medianoche UTC en Myujen y un título que solo se gana una vez, todo en tu horario",
+      "🐯 **Leo Tiger:** corta un Spirit Tree solo en 1 min, el camino más rápido a la plata. Consejo de LooPer",
+      "🧮 **Calculadora:** se fueron los bonos de la beta cada 10 puntos; solo cuentan las memorias innatas que equipes"
     ]
   },
   "pt": {
-    "titulo": "Meta Builds: agora você escolhe as memórias!",
+    "titulo": "As memórias inatas de todos os atributos + Véspera de Natal!",
     "itens": [
-      "🧩 **Suas memórias, do seu jeito:** os espaços de memória de todas as Meta Builds começam vazios, e você preenche com as cartas que tem",
-      "📊 **Os números seguem a sua escolha:** dano, sorte e os outros totais somam só o que você equipar",
-      "💾 **Fica salvo no seu navegador:** a escolha continua lá na próxima vez e vai junto com a build para a Calculadora",
-      "⚔️ **As sword skills continuam recomendadas** para cada arma, com um botão para voltar a elas",
-      "🔄 **Arma, armadura, raça, traço, atributos, pet e consumíveis** continuam iguais"
+      "📊 **Os 8 atributos:** os bônus das memórias inatas do 5 ao 70 já estão em Atributos, graças à planilha do Sylv",
+      "🧠 **Cartões de memória novos:** Drawing Cut, Driving Thrust, Crushing Weight e Through the Seams (Prowess), e Long Stride, Spring Step, Slip Away e Quick Step (Agility)",
+      "👁️ **Mind's Eye (Intelligence 75):** veja monstros e jogadores através das paredes a até 40 studs",
+      "🎄 **Véspera de Natal, 24 de dezembro:** drops em dobro por 24 h, Nicholas fortalecido à meia-noite UTC em Myujen e um título que só sai uma vez, tudo no seu horário",
+      "🐯 **Leo Tiger:** corta uma Spirit Tree sozinho em 1 min, o jeito mais rápido de chegar à prata. Dica de LooPer",
+      "🧮 **Calculadora:** saíram os bônus da beta a cada 10 pontos; só contam as memórias inatas que você equipar"
     ]
   },
-  "botoes": [["🌟", "Meta Builds", "builds"], ["🧠", "Memories", "memories"], ["🧮", "Calculator", "calculator"]]
+  "botoes": [["📊", "Attributes", "stats"], ["🧠", "Memories", "memories"], ["🎄", "Christmas Eve", ""]]
 }
