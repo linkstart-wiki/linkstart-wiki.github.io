@@ -1,27 +1,36 @@
-{"id":"9e6c5820206a","em":"2026-12-18T14:11:52Z",
+{"id":"0fc195c359e9","em":"2026-12-18T22:38:16Z",
   "en": {
-    "titulo": "Share your build with a link!",
+    "titulo": "Update 3.3: the Christmas event is on the wiki!",
     "itens": [
-      "🔗 **Share button:** in the Calculator and in My builds. Send the link to your friends and your guild",
-      "👀 **Whoever opens it** sees the build already set up, with gear, points, memories and totals. No account needed",
-      "💾 **Liked it?** Save it to your builds with one tap, or go back to the one you were making"
+      "🎄 **New page:** how to reach Myujen on Floor 35, where candy canes come from, the shop, the bosses and Christmas Eve",
+      "🎁 **Code CHRISTMAS:** 2 Race Rerolls and 15 candy canes",
+      "❄️ **New races:** Snowfolk (2%, only during the event) and Renegade (1,000 candy canes), also in the Calculator",
+      "🐇 **New pet:** Snow Rabbit, with an extra jump in the air",
+      "🔧 **Everything else in 3.3** is in Mechanics: awakening Z-tier weapons, parry EXP, orange cursor and more",
+      "📸 **Got a Christmas weapon or memory?** Send a screenshot and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "¡Comparte tu build con un enlace!",
+    "titulo": "Update 3.3: ¡el evento de Navidad ya está en la wiki!",
     "itens": [
-      "🔗 **Botón Compartir:** en la Calculadora y en Mis builds. Manda el enlace a tus amigos y a tu gremio",
-      "👀 **Quien lo abra** ve la build ya armada, con equipo, puntos, memorias y totales. No hace falta cuenta",
-      "💾 **¿Te gustó?** Guárdala en tus builds con un toque, o vuelve a la que estabas armando"
+      "🎄 **Página nueva:** cómo llegar a Myujen en el Piso 35, de dónde salen los candy canes, la tienda, los jefes y la Nochebuena",
+      "🎁 **Código CHRISTMAS:** 2 Race Rerolls y 15 candy canes",
+      "❄️ **Razas nuevas:** Snowfolk (2%, solo durante el evento) y Renegade (1.000 candy canes), también en la Calculadora",
+      "🐇 **Mascota nueva:** Snow Rabbit, con un salto extra en el aire",
+      "🔧 **El resto del 3.3** está en Mecánicas: despertar armas tier Z, EXP de parry, cursor naranja y más",
+      "📸 **¿Tienes un arma o memoria navideña?** Manda la captura y tu nombre va a la wiki"
     ]
   },
   "pt": {
-    "titulo": "Compartilhe a sua build com um link!",
+    "titulo": "Update 3.3: o evento de Natal está na wiki!",
     "itens": [
-      "🔗 **Botão Compartilhar:** na Calculadora e em Minhas builds. Mande o link para os amigos e para a guilda",
-      "👀 **Quem abrir** vê a build já montada, com equipamento, pontos, memórias e totais. Não precisa de conta",
-      "💾 **Gostou?** Salve nas suas builds com um toque, ou volte à que você estava montando"
+      "🎄 **Página nova:** como chegar em Myujen, no Andar 35, de onde vêm os candy canes, a loja, os chefes e a Véspera de Natal",
+      "🎁 **Código CHRISTMAS:** 2 Race Rerolls e 15 candy canes",
+      "❄️ **Raças novas:** Snowfolk (2%, só durante o evento) e Renegade (1.000 candy canes), também na Calculadora",
+      "🐇 **Pet novo:** Snow Rabbit, com um pulo a mais no ar",
+      "🔧 **O resto do 3.3** está em Mecânicas: despertar armas tier Z, EXP de parry, cursor laranja e mais",
+      "📸 **Tem uma arma ou memória de Natal?** Mande o print, e seu nome entra na wiki"
     ]
   },
-  "botoes": [["🧮", "Calculator", "calculator"], ["👤", "My builds", "account"]]
+  "botoes": [["🎄", "Christmas event", "christmas"], ["🎁", "Codes", "codes"], ["❄️", "Races", "races"], ["🔧", "Mechanics", "mechanics"]]
 }
