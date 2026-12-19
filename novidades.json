@@ -1,41 +1,38 @@
-{"id":"56c506e90eb2","em":"2026-12-19T20:23:15Z",
+{"id":"c25614007e5d","em":"2026-12-19T21:51:35Z",
   "en": {
-    "titulo": "Memories are now in the calculator",
+    "titulo": "All 22 Floor 35 quests are on the wiki",
     "itens": [
-      "🃏 **Pick your memories:** party, utility, 8 general and 6 weapon slots, with your strain total",
-      "➕ **They count:** the ones that always apply go into the total. The ones that depend on the moment show in yellow, with “up to”",
-      "🌱 **Innates from every stat:** even the ones with no name yet, like Intelligence 40 (+1.15% crit chance)",
-      "🔒 **Privacy page:** what the wiki stores and how to delete it"
+      "📜 **Myujen quests:** the 22 Christmas event quests, grouped by the NPC who gives them",
+      "🌨️ **Hidden one:** Hanne gives A Voice in the Storm, but only appears after you hear a scream during a storm",
+      "📸 **We need your help:** what to do in each quest and the reward. Send a screenshot and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "Las memorias ya están en la calculadora",
+    "titulo": "Las 22 misiones del Piso 35 están en la wiki",
     "itens": [
-      "🃏 **Elige tus memorias:** espacio de grupo, utilitaria, 8 generales y 6 del arma, con el strain total",
-      "➕ **Cuentan en la suma:** las que valen siempre entran en el total. Las que dependen del momento salen en amarillo, con “hasta”",
-      "🌱 **Innatas de todos los atributos:** incluso las que aún no tienen nombre, como Intelligence 40 (+1,15% de probabilidad de crítico)",
-      "🔒 **Página de privacidad:** qué guarda la wiki y cómo borrarlo"
+      "📜 **Misiones de Myujen:** las 22 misiones del evento de Navidad, agrupadas por el NPC que las da",
+      "🌨️ **La escondida:** Hanne da A Voice in the Storm, pero solo aparece después de oír un grito durante una tormenta",
+      "📸 **Necesitamos tu ayuda:** qué hacer en cada misión y la recompensa. Manda la captura y tu nombre va a la wiki"
     ]
   },
   "pt": {
-    "titulo": "As memórias agora estão na calculadora",
+    "titulo": "As 22 missões do Andar 35 estão na wiki",
     "itens": [
-      "🃏 **Escolha suas memórias:** espaço de grupo, utilitária, 8 gerais e 6 da arma, com o strain somado",
-      "➕ **Elas contam:** as que valem sempre entram na soma. As que dependem do momento aparecem em amarelo, com “até”",
-      "🌱 **Inatas de todos os atributos:** até as que ainda não têm nome, como a Intelligence 40 (+1,15% de chance de crítico)",
-      "🔒 **Página de privacidade:** o que a wiki guarda e como apagar"
+      "📜 **Missões de Myujen:** as 22 missões do evento de Natal, separadas pelo NPC que dá cada uma",
+      "🌨️ **A escondida:** a Hanne dá A Voice in the Storm, mas só aparece depois que você ouve um grito durante uma tempestade",
+      "📸 **Precisamos da sua ajuda:** o que fazer em cada missão e a recompensa. Mande o print, e seu nome entra na wiki"
     ]
   },
   "botoes": [
     [
-      "🧮",
-      "Build calculator",
-      "calculator"
+      "🎄",
+      "Christmas event",
+      "christmas"
     ],
     [
-      "🔒",
-      "Privacy",
-      "privacy"
+      "🔎",
+      "What's missing",
+      "missing"
     ]
   ]
 }
