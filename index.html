@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="abad0nz">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="d7a991bf85f1">
+<meta name="versao" content="260b631c6e33">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -1534,6 +1534,7 @@ main [hidden]{display:none!important}
   <div class="card" data-f><h3>Loja de candy canes</h3><ul><li>Gorros e capas: Papai Noel, azevinho, gelo, geada e floco de neve</li><li>Suéteres de Natal e roupas de elfo</li><li>Raça <b>Renegade</b>: 1.000 candy canes, por tempo limitado</li></ul><p class="mut">Ainda faltam os preços do resto. Viu a loja? Mande o print.</p></div>
   <div class="card" data-f><h3>Raças novas</h3><p><b data-noi18n>Renegade</b> · <span>só na loja de candy canes</span></p><ul><li>HP máx. +10</li><li>Frost Breath: sopra uma nevasca que acumula gelo em quem ela acerta. A cada 30 s.</li></ul><p><b data-noi18n>Snowfolk</b> · <span>2% no sorteio, só durante o evento</span></p><ul><li>Imune ao gelo (frost)</li><li>Cura mais rápido na neve</li><li>20% de chance de um candy cane a mais</li><li>Carrot Snack: uma cura própria da raça</li></ul></div>
   <div class="card" data-f><h3>Chefes</h3><ul><li><b>Nicholas the Renegade</b>: o chefe do evento</li><li><b>Rednose</b>: minichefe</li></ul><p class="mut">Faltam o nível, o HP, os golpes e os drops dos dois.</p></div>
+  <div class="card" data-f><h3>As 5 páginas escondidas</h3><ol class="steps"><li>No palco de madeira, perto do NPC que vende presentes (Gift Seller).</li><li>Pendurada num boneco de neve, à direita do Teleport Gate.</li><li>Bem na saída do portão oeste (West Gate). Pegue o bloco de gelo e derreta perto de uma fogueira.</li><li>Na saída do portão leste (East Gate) há pegadas no chão. Siga até achar a página pendurada numa árvore.</li><li>Com um corvo que voa em volta do Brother Matthias. Pegue a página dele.</li></ol><p class="mut">Ainda não sabemos o que você ganha com as cinco. Juntou todas? Mande o print.</p><p class="mut">Guia do abad0nz, criador da wiki.</p></div>
   <div class="card" data-f><h3>Véspera de Natal</h3><ul><li>Em 24 de dezembro, os candy canes dos monstros dobram por 24 horas.</li><li>À meia-noite UTC, o Nicholas aparece na clareira do pinheiro gigante, em Myujen, mais forte do que em qualquer outro momento.</li><li>Quem estiver no jogo nessa hora ganha um título que não volta mais.</li></ul></div>
   <div class="card" data-f><h3>Armas e memórias</h3><ul><li><b>20 armas de Natal</b>, mais fortes que a melhor antiga do mesmo tipo em cada nível</li><li>As armas <b>tier Z do evento</b> não têm a chance de 5% de cair quando você morre</li><li>Memórias de Natal novas</li></ul><p class="mut">As Meta Builds ainda não contam com as armas nem com as memórias de Natal. Tem alguma? Mande o print.</p></div>
   <div class="card" data-f><h3>Pet e pulo no ar</h3><ul><li>Pet novo: <b>Snow Rabbit</b>, com +1 pulo no ar</li><li>Status novo nos equipamentos: <b>Jumps</b>, que dá pulos a mais no ar</li></ul><p class="mut">Ainda não sabemos como conseguir o Snow Rabbit.</p></div>
@@ -3927,7 +3928,7 @@ document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.tar
 const q=$('q'),none=$('none');
 const norm=t=>t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 /* palavras que abrem a página inteira na busca, mesmo quando o título usa outra */
-const QKW={natal:'natal christmas navidad myujen nicholas rednose candy cane canes renegade snowfolk snow rabbit update 3.3 andar 35 floor 35',faltas:'falta faltas faltando missing unknown ajuda ajudar help ayuda ayudar',racas:'raca racas race races raza razas',tracos:'traco tracos trait traits rasgo rasgos',atributos:'atributo atributos stat stats attribute attributes',aparencia:'aparencia cabelo cabelos hair looks appearance pelo',domar:'domar domador tame tamed tameable taming pet pets familiar familiares familiars mascota mascotas',comidas:'comida comidas food foods cook cooking cozinhar cocinar',rota:'rota rapida rapido upar nivel niveis leveling level levels exp xp route guide guia ruta subir preco precos price prices',pesca:'bestiario de peixes mapa de pesca lugar lugares fish bestiary spots map pesca pescar pescaria peixe peixes vara isca fish fishing rod bait pez peces pescado',vidas:'vida vidas life lives revive',codigos:'codigo codigos code codes',mecanicas:'patch parche update atualizacao actualizacion mecanica mecanicas mechanics',memorias:'memoria memorias memory memories recuerdo recuerdos strain loadout'};
+const QKW={natal:'natal christmas paginas pages page matthias crow corvo snowman gift seller navidad myujen nicholas rednose candy cane canes renegade snowfolk snow rabbit update 3.3 andar 35 floor 35',faltas:'falta faltas faltando missing unknown ajuda ajudar help ayuda ayudar',racas:'raca racas race races raza razas',tracos:'traco tracos trait traits rasgo rasgos',atributos:'atributo atributos stat stats attribute attributes',aparencia:'aparencia cabelo cabelos hair looks appearance pelo',domar:'domar domador tame tamed tameable taming pet pets familiar familiares familiars mascota mascotas',comidas:'comida comidas food foods cook cooking cozinhar cocinar',rota:'rota rapida rapido upar nivel niveis leveling level levels exp xp route guide guia ruta subir preco precos price prices',pesca:'bestiario de peixes mapa de pesca lugar lugares fish bestiary spots map pesca pescar pescaria peixe peixes vara isca fish fishing rod bait pez peces pescado',vidas:'vida vidas life lives revive',codigos:'codigo codigos code codes',mecanicas:'patch parche update atualizacao actualizacion mecanica mecanicas mechanics',memorias:'memoria memorias memory memories recuerdo recuerdos strain loadout'};
 for(const s of document.querySelectorAll('section.sec'))s.querySelector('.wh')?.insertAdjacentHTML('afterend',`<p class="sall"><span>Mostrando só o que combina com a busca.</span> <a href="#${s.id}">Ver tudo desta página</a></p>`);
 function qFiltra(txt){
  const v=norm(txt.trim());let any=false;
@@ -4417,7 +4418,7 @@ renderMb();renderCt();hsMostra();shShow();if(SH0)shLoad(SH0);
 })();
 }
 </script>
-<script src="idiomas.js?v=237a58b2"></script>
+<script src="idiomas.js?v=354c4677"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {

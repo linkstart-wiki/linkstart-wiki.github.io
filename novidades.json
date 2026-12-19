@@ -1,36 +1,36 @@
-{"id":"d7a10783ec1b","em":"2026-12-19T01:45:08Z",
+{"id":"b9b268822e76","em":"2026-12-19T02:36:45Z",
   "en": {
-    "titulo": "Update 3.3: the full patch notes are on the wiki",
+    "titulo": "Christmas event: where to find the 5 hidden pages",
     "itens": [
-      "🩸 **Bloodletting got nerfed:** the notes don't say by how much, so the card shows 17.5% as the old value",
-      "🩹 **Bandages:** you can no longer move while using it",
-      "💎 **Divine Stone:** bosses drop it less. The 1% is now marked as the old chance",
-      "💨 **Air Dash:** less range, a longer cooldown in combat, and it shares its cooldown with the normal dash",
-      "🎯 **Lock on:** you can no longer lock onto players. Controls and Appraisal were updated",
-      "📸 **Have Bloodletting?** Send a screenshot of the card in-game and your name goes on the wiki"
+      "📜 **Page 1:** on the wooden stage, near the Gift Seller NPC",
+      "⛄ **Page 2:** hanging on a snowman, to the right of the Teleport Gate",
+      "🧊 **Page 3:** at the West Gate exit. Pick up the chunk of ice and melt it near a campfire",
+      "👣 **Page 4:** at the East Gate exit. Follow the footsteps to a tree",
+      "🐦 **Page 5:** with the crow flying around Brother Matthias",
+      "📸 **Got all five?** Send a screenshot of what you get. Guide by abad0nz"
     ]
   },
   "es": {
-    "titulo": "Update 3.3: las notas completas ya están en la wiki",
+    "titulo": "Evento de Navidad: dónde están las 5 páginas escondidas",
     "itens": [
-      "🩸 **Bloodletting se debilitó:** las notas no dicen cuánto, así que la carta muestra el 17,5% como valor anterior",
-      "🩹 **Bandages:** ya no puedes moverte mientras la usas",
-      "💎 **Divine Stone:** los jefes la sueltan menos. El 1% ahora aparece como la probabilidad anterior",
-      "💨 **Air Dash:** llega menos lejos, tarda más en recargar en combate y comparte la recarga con la esquiva normal",
-      "🎯 **Fijar objetivo:** ya no puedes fijar a jugadores. Actualizamos los controles y Appraisal",
-      "📸 **¿Tienes Bloodletting?** Manda una captura de la carta en el juego y tu nombre va a la wiki"
+      "📜 **Página 1:** en el escenario de madera, cerca del NPC que vende regalos (Gift Seller)",
+      "⛄ **Página 2:** colgada en un muñeco de nieve, a la derecha del Teleport Gate",
+      "🧊 **Página 3:** en la salida de la puerta oeste. Recoge el trozo de hielo y derrítelo cerca de una fogata",
+      "👣 **Página 4:** en la salida de la puerta este. Sigue las huellas hasta un árbol",
+      "🐦 **Página 5:** la tiene el cuervo que vuela alrededor de Brother Matthias",
+      "📸 **¿Juntaste las cinco?** Manda una captura de lo que te dan. Guía de abad0nz"
     ]
   },
   "pt": {
-    "titulo": "Update 3.3: as notas completas estão na wiki",
+    "titulo": "Evento de Natal: onde estão as 5 páginas escondidas",
     "itens": [
-      "🩸 **Bloodletting ficou mais fraca:** as notas não dizem quanto, então a carta mostra os 17,5% como valor antigo",
-      "🩹 **Bandages:** você não anda mais enquanto usa",
-      "💎 **Divine Stone:** os chefes dropam menos. O 1% agora aparece como a chance antiga",
-      "💨 **Air Dash:** vai menos longe, demora mais para recarregar em combate e divide a recarga com a esquiva comum",
-      "🎯 **Mira:** não dá mais para travar em jogadores. Os controles e a Appraisal foram atualizados",
-      "📸 **Tem a Bloodletting?** Mande o print da carta no jogo, e seu nome entra na wiki"
+      "📜 **Página 1:** no palco de madeira, perto do NPC que vende presentes (Gift Seller)",
+      "⛄ **Página 2:** pendurada num boneco de neve, à direita do Teleport Gate",
+      "🧊 **Página 3:** na saída do portão oeste. Pegue o bloco de gelo e derreta perto de uma fogueira",
+      "👣 **Página 4:** na saída do portão leste. Siga as pegadas até uma árvore",
+      "🐦 **Página 5:** com o corvo que voa em volta do Brother Matthias",
+      "📸 **Juntou as cinco?** Mande o print do que você ganhou. Guia do abad0nz"
     ]
   },
-  "botoes": [["🔧", "Mechanics", "mechanics"], ["🩸", "Memories", "memories"], ["🎄", "Christmas event", "christmas"], ["🔎", "What's missing", "missing"]]
+  "botoes": [["🎄", "Christmas event", "christmas"], ["🔎", "What's missing", "missing"]]
 }
