@@ -1,36 +1,47 @@
-{"id":"899f8eea3a1f","em":"2026-12-19T03:42:13Z",
+{"id":"900afeca8a81","em":"2026-12-19T15:40:25Z",
   "en": {
-    "titulo": "Myujen patch: safer town and easier Nicholas credit",
+    "titulo": "Correction on the bells, plus a Floor 35 map and charm recipes",
     "itens": [
-      "💚 **Nobody loses lives or EXP in Myujen**, even without the golden battery. It goes back to normal once you leave",
-      "🎅 **Nicholas:** deal 3% of his HP to get kill credit. It used to be 5%",
-      "🧢 **Cane shop:** hats and capes sell at your server's level (10, 20, 30 or 40), each level once per account",
-      "🌲 **Giant fir:** now a no-PvP zone",
-      "🚪 **Server full?** Pressing Play now sends you to another one",
-      "📸 **Floor 35 has a map now.** Send a screenshot of it and your name goes on the wiki"
+      "🔔 **Bells: don't copy the order we posted.** It's different for each player. Finish all five pages, then solve it with the clues on your own Torn Carol",
+      "🗺️ **Floor 35 map:** 14 places, with Myujen in the middle",
+      "📿 **Ancient Charm recipe:** 3 Ancient Bark, 2 Elder Bark and 1 Mistbough Pelt. The other five wooden charms are there too",
+      "🐇 **Snow Rabbit:** tame it on Floor 35 with Marigold",
+      "🧣 **Santa Cape (level 40):** 150 candy canes, +15 max HP",
+      "📸 **Rang the bells, or found a title?** Send a screenshot and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "Parche de Myujen: ciudad más segura y Nicholas más fácil de contar",
+    "titulo": "Corrección de las campanas, mapa del Piso 35 y recetas de charms",
     "itens": [
-      "💚 **Nadie pierde vidas ni EXP en Myujen**, aunque no tengas la batería dorada. Al salir, vuelve a lo normal",
-      "🎅 **Nicholas:** haz el 3% de su HP para que cuente la baja. Antes era el 5%",
-      "🧢 **Tienda de candy canes:** gorros y capas al nivel de tu servidor (10, 20, 30 o 40), cada nivel una vez por cuenta",
-      "🌲 **Abeto gigante:** ahora es una zona sin PvP",
-      "🚪 **¿Servidor lleno?** Al pulsar Play, el juego te manda a otro",
-      "📸 **El Piso 35 ya tiene mapa.** Manda una captura y tu nombre va a la wiki"
+      "🔔 **Campanas: no copies el orden que publicamos.** Es distinto para cada jugador. Completa las cinco páginas y resuélvelo con las pistas de tu Torn Carol",
+      "🗺️ **Mapa del Piso 35:** 14 lugares, con Myujen en el centro",
+      "📿 **Receta del Ancient Charm:** 3 Ancient Bark, 2 Elder Bark y 1 Mistbough Pelt. También están los otros cinco charms de madera",
+      "🐇 **Snow Rabbit:** dómalo en el Piso 35 con Marigold",
+      "🧣 **Santa Cape (nivel 40):** 150 candy canes, HP máx. +15",
+      "📸 **¿Tocaste las campanas o conseguiste un título?** Manda la captura y tu nombre va a la wiki"
     ]
   },
   "pt": {
-    "titulo": "Patch de Myujen: cidade mais segura e Nicholas mais fácil de contar",
+    "titulo": "Correção dos sinos, mapa do Andar 35 e receitas dos charms",
     "itens": [
-      "💚 **Ninguém perde vida nem EXP em Myujen**, mesmo sem a bateria dourada. Saiu de lá, volta ao normal",
-      "🎅 **Nicholas:** cause 3% do HP dele para contar o abate. Antes eram 5%",
-      "🧢 **Loja de candy canes:** gorros e capas no nível do servidor (10, 20, 30 ou 40), cada nível uma vez por conta",
-      "🌲 **Pinheiro gigante:** agora é zona sem PvP",
-      "🚪 **Servidor cheio?** Ao apertar Play, o jogo manda você para outro",
-      "📸 **O Andar 35 já tem mapa.** Mande o print dele, e seu nome entra na wiki"
+      "🔔 **Sinos: não copie a ordem que postamos.** Ela é diferente para cada pessoa. Complete as cinco páginas e resolva com as dicas da sua Torn Carol",
+      "🗺️ **Mapa do Andar 35:** 14 lugares, com Myujen no meio",
+      "📿 **Receita do Ancient Charm:** 3 Ancient Bark, 2 Elder Bark e 1 Mistbough Pelt. Os outros cinco charms de madeira também estão lá",
+      "🐇 **Snow Rabbit:** dome no Andar 35 com Marigold",
+      "🧣 **Santa Cape (nível 40):** 150 candy canes, HP máx. +15",
+      "📸 **Tocou os sinos ou ganhou um título?** Mande o print, e seu nome entra na wiki"
     ]
   },
-  "botoes": [["🎄", "Christmas event", "christmas"], ["🔎", "What's missing", "missing"]]
+  "botoes": [
+    [
+      "🎄",
+      "Christmas event",
+      "christmas"
+    ],
+    [
+      "🔎",
+      "What's missing",
+      "missing"
+    ]
+  ]
 }
