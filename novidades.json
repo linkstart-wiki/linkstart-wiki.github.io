@@ -1,30 +1,36 @@
-{"id":"b6bd6658fa1f","em":"2026-12-19T03:08:20Z",
+{"id":"899f8eea3a1f","em":"2026-12-19T03:42:13Z",
   "en": {
-    "titulo": "Christmas event: the order of the 5 bells",
+    "titulo": "Myujen patch: safer town and easier Nicholas credit",
     "itens": [
-      "🔔 **Got the 5 pages?** They make up the Torn Carol, with clues to the bell order",
-      "⭐ **Order:** Star → Robin → Candle → Holly → Stag. Ring each bell only once",
-      "🧩 It is the only order that fits the five clues we saw. If yours are different, follow yours",
-      "📸 **Rang them all?** Tell us if it worked and send a screenshot of what you got"
+      "💚 **Nobody loses lives or EXP in Myujen**, even without the golden battery. It goes back to normal once you leave",
+      "🎅 **Nicholas:** deal 3% of his HP to get kill credit. It used to be 5%",
+      "🧢 **Cane shop:** hats and capes sell at your server's level (10, 20, 30 or 40), each level once per account",
+      "🌲 **Giant fir:** now a no-PvP zone",
+      "🚪 **Server full?** Pressing Play now sends you to another one",
+      "📸 **Floor 35 has a map now.** Send a screenshot of it and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "Evento de Navidad: el orden de las 5 campanas",
+    "titulo": "Parche de Myujen: ciudad más segura y Nicholas más fácil de contar",
     "itens": [
-      "🔔 **¿Tienes las 5 páginas?** Forman la Torn Carol, con las pistas del orden de las campanas",
-      "⭐ **Orden:** Estrella → Petirrojo → Vela → Acebo → Ciervo. Toca cada una solo una vez",
-      "🧩 Es el único orden que encaja con las cinco pistas que vimos. Si las tuyas son distintas, sigue las tuyas",
-      "📸 **¿Las tocaste todas?** Cuéntanos si funcionó y manda una captura de lo que te dieron"
+      "💚 **Nadie pierde vidas ni EXP en Myujen**, aunque no tengas la batería dorada. Al salir, vuelve a lo normal",
+      "🎅 **Nicholas:** haz el 3% de su HP para que cuente la baja. Antes era el 5%",
+      "🧢 **Tienda de candy canes:** gorros y capas al nivel de tu servidor (10, 20, 30 o 40), cada nivel una vez por cuenta",
+      "🌲 **Abeto gigante:** ahora es una zona sin PvP",
+      "🚪 **¿Servidor lleno?** Al pulsar Play, el juego te manda a otro",
+      "📸 **El Piso 35 ya tiene mapa.** Manda una captura y tu nombre va a la wiki"
     ]
   },
   "pt": {
-    "titulo": "Evento de Natal: a ordem dos 5 sinos",
+    "titulo": "Patch de Myujen: cidade mais segura e Nicholas mais fácil de contar",
     "itens": [
-      "🔔 **Juntou as 5 páginas?** Elas formam a Torn Carol, com as dicas da ordem dos sinos",
-      "⭐ **Ordem:** Estrela → Passarinho → Vela → Azevinho → Rena. Toque cada sino só uma vez",
-      "🧩 É a única ordem que cabe nas cinco dicas que vimos. Se as suas forem diferentes, siga as suas",
-      "📸 **Tocou todos?** Conte se funcionou e mande o print do que você ganhou"
+      "💚 **Ninguém perde vida nem EXP em Myujen**, mesmo sem a bateria dourada. Saiu de lá, volta ao normal",
+      "🎅 **Nicholas:** cause 3% do HP dele para contar o abate. Antes eram 5%",
+      "🧢 **Loja de candy canes:** gorros e capas no nível do servidor (10, 20, 30 ou 40), cada nível uma vez por conta",
+      "🌲 **Pinheiro gigante:** agora é zona sem PvP",
+      "🚪 **Servidor cheio?** Ao apertar Play, o jogo manda você para outro",
+      "📸 **O Andar 35 já tem mapa.** Mande o print dele, e seu nome entra na wiki"
     ]
   },
-  "botoes": [["🔔", "Christmas event", "christmas"], ["🔎", "What's missing", "missing"]]
+  "botoes": [["🎄", "Christmas event", "christmas"], ["🔎", "What's missing", "missing"]]
 }

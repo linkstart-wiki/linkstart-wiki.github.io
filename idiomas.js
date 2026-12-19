@@ -1,6 +1,15 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`O servidor encheu? Ao apertar Play, o jogo manda você para outro.`,`Server full? Pressing Play now sends you to another one.`,`¿Servidor lleno? Al pulsar Play, el juego te manda a otro.`],
+[`O Andar 35 já tem mapa dentro do jogo.`,`Floor 35 now has an in-game map.`,`El Piso 35 ya tiene mapa dentro del juego.`],
+[`Segurança em Myujen`,`Safety in Myujen`,`Seguridad en Myujen`],
+[`<b>Ninguém perde vida nem EXP</b> em Myujen, mesmo quem já perdeu a bateria dourada. Saiu de lá, volta ao normal.`,`<b>Nobody loses lives or EXP</b> in Myujen, even if you already lost your golden battery. It goes back to normal once you leave.`,`<b>Nadie pierde vidas ni EXP</b> en Myujen, aunque ya hayas perdido la batería dorada. Al salir, vuelve a lo normal.`],
+[`O <b>pinheiro gigante</b> é uma zona sem PvP.`,`The <b>giant fir</b> is a no-PvP zone.`,`El <b>abeto gigante</b> es una zona sin PvP.`],
+[`O patch só fala de vida e EXP. Ainda não sabemos se os itens da bolsa caem.`,`The patch only mentions lives and EXP. We don't know yet if bag items still drop.`,`El parche solo habla de vidas y EXP. Aún no sabemos si los objetos de la bolsa se caen.`],
+[`Os gorros e as capas saem no nível do servidor: 10, 20, 30 ou 40. Dá para comprar <b>cada nível uma vez por conta</b>.`,`Hats and capes sell at your server's level: 10, 20, 30 or 40. You can buy <b>each level once per account</b>.`,`Los gorros y las capas se venden al nivel de tu servidor: 10, 20, 30 o 40. Puedes comprar <b>cada nivel una vez por cuenta</b>.`],
+[`Para contar o abate do Nicholas, cause pelo menos <b>3% do HP</b> dele. Antes eram 5%.`,`To get kill credit on Nicholas, deal at least <b>3% of his HP</b>. It used to be 5%.`,`Para que cuente la baja de Nicholas, haz al menos el <b>3% de su HP</b>. Antes era el 5%.`],
+[`<b>Myujen</b>: no evento de Natal, ninguém perde vida nem EXP lá.`,`<b>Myujen</b>: during the Christmas event, nobody loses lives or EXP there.`,`<b>Myujen</b>: durante el evento de Navidad, nadie pierde vidas ni EXP allí.`],
 [`Os 5 sinos (Torn Carol)`,`The 5 bells (Torn Carol)`,`Las 5 campanas (Torn Carol)`],
 [`As cinco páginas formam a Torn Carol, com as dicas da ordem dos sinos. Toque cada um só uma vez:`,`The five pages make up the Torn Carol, with clues to the bell order. Ring each bell only once:`,`Las cinco páginas forman la Torn Carol, con las pistas del orden de las campanas. Toca cada una solo una vez:`],
 [`<b>Estrela</b> (star)`,`<b>Star</b>`,`<b>Estrella</b> (star)`],
