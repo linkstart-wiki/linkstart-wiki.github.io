@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="abad0nz">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="f5f549bb2f10">
+<meta name="versao" content="add54d962a79">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -432,6 +432,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 @media(min-width:861px){.cbg{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}}.cgl{display:grid;gap:14px;min-width:0}.cslots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 20px}.cslots .slot:first-of-type{border-top:1px solid var(--line)}.slot label{display:block;color:var(--mut);font-size:13px;font-weight:600;margin-bottom:4px}
 .slot .ii{overflow:hidden}.slot .ii:has(.cno){background:var(--s2);border-style:dashed;border-color:var(--line)}.cface{object-fit:cover;object-position:50% 22%;filter:none}.cl0{font-size:20px;color:#16294d}
 .cn{margin:6px 0 0!important;font-size:13.5px}.cleft{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 18px;margin:0 0 4px!important;color:var(--mut)}.cleft b{color:var(--acck);font-size:20px}.cleft .over,.cleft .over b{color:var(--pinkk)}.cfree{margin:0 0 6px!important}.ck button{font:500 12.5px "Saira",sans-serif;background:none;color:var(--acck);border:1px solid currentColor;border-radius:99px;padding:3px 11px;cursor:pointer}
+.cws{border-top:1px solid var(--line);padding-top:12px}.cws .mut{margin:2px 0 10px;font-size:13.5px}.cws>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px 12px}.cws label{display:block;color:var(--mut);font-size:13px;font-weight:600}.cws label>div{display:flex;align-items:center;gap:6px;margin-top:4px;color:var(--ink)}.cws input{width:100%;min-width:0;height:42px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--s2);color:var(--ink);font:600 16px "Saira",sans-serif}
 .cpr{grid-template-columns:112px minmax(0,1fr) 36px;margin-top:8px}.cpr label{font-weight:600;font-size:14px}.cpr input{width:100%;height:28px;margin:0;appearance:none;-webkit-appearance:none;background:none;cursor:pointer;border-radius:99px}.cpr input::-webkit-slider-runnable-track{height:8px;border-radius:99px;background:linear-gradient(90deg,var(--acc) var(--f,0%),var(--s3) var(--f,0%))}.cpr input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-6px;border-radius:50%;background:#dbe8ff;border:4px solid var(--acc)}.cpr input::-moz-range-track{height:8px;border-radius:99px;background:var(--s3)}.cpr input::-moz-range-progress{height:8px;border-radius:99px;background:var(--acc)}.cpr input::-moz-range-thumb{width:13px;height:13px;border-radius:50%;background:#dbe8ff;border:4px solid var(--acc)}.cpr em{font-variant-numeric:tabular-nums}.ck{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 6px}.ck>span{font-size:12.5px;background:var(--dark);color:#fff;border-radius:99px;padding:1px 9px}.ck:empty{display:none}
 .card .ctot li{padding:7px 0;margin:0;border-top:1px solid var(--line)}.card .ctot li::before{display:none}.ctot li:first-child{border-top:0}.ctot b{display:block;font-size:16px}.ctot small{color:var(--mut);font-size:12.5px;overflow-wrap:anywhere}
 /* busca de itens da calculadora */
@@ -853,7 +854,7 @@ main [hidden]{display:none!important}
  <div class="bdg cbg">
   <div class="cgl">
    <button type="button" class="cfind" id="cfind"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Buscar item por nome ou status</span></button>
-   <div class="card"><h3>Arma e armadura</h3><div class="cslots" id="cgear"></div></div>
+   <div class="card"><h3>Arma e armadura</h3><div class="cslots" id="cgear"></div><div class="cws" id="cws" hidden><b>Status da sua arma</b><p class="mut">Cada arma vem com status aleatórios. Copie os da sua, e eles entram na soma.</p><div id="cwsi"></div></div></div>
    <div class="card"><h3>Consumíveis</h3><div class="cslots" id="ccons"></div></div>
    <div class="card"><h3>Personagem</h3><div class="cslots" id="cwho"></div></div>
   </div>
@@ -3668,7 +3669,9 @@ const CL={wpn:TR.Weaponry.filter(x=>x.cat!=='shield'&&x.cat!=='tool'),shield:TR.
  race:RACES.filter(r=>r[1]||r[3]).map(r=>({n:r[0],st:CRACE[r[0]]})),trait:TRAITS.map(t=>({n:t[0]})),fam:ctam.map(x=>({...x,st:CFAM[x.n]}))};
 for(const k of['head','under','chest','legs','acc'])CL[k]=TR.Armory.filter(x=>x.cat===k&&cok(x));
 CL.acc1=CL.acc2=CL.acc;for(const k of['wpn','shield','head','under','chest','legs','acc'])CL[k].sort((a,b)=>(a.lv||0)-(b.lv||0)||a.n.localeCompare(b.n));
-const CK=[...CSL,...CCO,...CWH].map(x=>x[0]),cempty=()=>({lv:40,pts:{},mem:[],...Object.fromEntries(CK.map(k=>[k,'']))});
+const CK=[...CSL,...CCO,...CWH].map(x=>x[0]),/* status aleatórios da arma da pessoa: [status, rótulo, sinal]. Ficam em wst e entram na soma */
+ CWS=[['Crit Chance','Chance de crítico',1],['Crit Damage','Dano crítico',1],['Damage','Dano',1],['Drop Luck','Sorte de drop',1],['Penetration','Penetração',1],['Skill Cooldown','Recarga de skill',-1]],wsval=w=>{const o={};if(w&&typeof w==='object')for(const[n]of CWS){const v=Math.round(Math.abs(+w[n])*100)/100;if(v>0)o[n]=Math.min(100,v)}return o},
+ cempty=()=>({lv:40,pts:{},mem:[],wst:{},...Object.fromEntries(CK.map(k=>[k,'']))});
 let cb=cempty(),fready=false;
 const cit=(k,b=cb)=>CL[k].find(x=>x.n===b[k]);
 const cmeta=k=>{const b=BUILDS.find(x=>x.k===k),o=cempty(),acc=[];
@@ -3683,12 +3686,14 @@ function csum(b=cb){const t=new Map(),add=(s,src,k=1)=>{const r=cst(s);if(!r)ret
  for(const[n,v]of Object.entries(b.pts))if(v>=10&&CPT[n])CPT[n].forEach(s=>add(s,n,Math.floor(v/10)));
  if((b.pts.Taming||0)>=20)add('+10% Familiar Ability','Pack Bond');
  for(const s of b.arma||[])add(s,'Blacksmith');
+ if(b.wpn)for(const[n,,g]of CWS)if((b.wst||{})[n])add(`${g<0?'-':'+'}${b.wst[n]}% ${n}`,b.wpn);
  if((b.pts.Agility||0)>=25)add('-20% Dodge Cooldown','Light Feet');
  for(const[n,s]of mfix(b.mem))add(s,n);
  const i=n=>{const j=CORD.indexOf(n);return j<0?99:j};return[...t.values()].sort((a,b)=>i(a.n)-i(b.n))}
 const cli=s=>`<li data-src="${esc(s)}">${esc(tr(s))}</li>`,cshow=x=>A(x.st).filter(s=>!/^(Durability|Lasts|Restores)/.test(s)).map(s=>{const r=cst(s);return r?cfm(...r):s});
 const LUPA='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>';
 const cbox=([k,l])=>`<div class="slot"><span class="ii" id="ci_${k}"></span><div><label for="cs_${k}" id="cl_${k}">${l}</label><div class="cpk"><button type="button" class="cb" id="cs_${k}" data-o="${k}" aria-haspopup="dialog" aria-labelledby="cl_${k} cn_${k}"><span id="cn_${k}"></span>${LUPA}</button><button type="button" class="fx" id="cc_${k}" data-c="${k}" aria-label="Tirar item" hidden>×</button></div><div id="cx_${k}"></div></div></div>`;$('cgear').innerHTML=CSL.map(cbox).join('');$('ccons').innerHTML=CCO.map(cbox).join('');$('cwho').innerHTML=CWH.map(cbox).join('');
+$('cwsi').innerHTML=CWS.map(([n,l,g])=>`<label for="cws_${n.replace(' ','')}"><span>${l}</span><div><span data-noi18n>${g<0?'−':'+'}</span><input type="number" id="cws_${n.replace(' ','')}" data-w="${n}" min="0" max="100" step="any" inputmode="decimal" placeholder="0"><span data-noi18n>%</span></div></label>`).join('');
 $('cpre').innerHTML=BUILDS.map(b=>`<button type="button" data-p="${b.k}">${b.n}</button>`).join('')+'<button type="button" data-p="">Limpar</button>';
 $('cgoal').innerHTML=CG.map(([k,l])=>`<button type="button" data-g="${k}">${l}</button>`).join('');
 $('cpts').innerHTML=STATS.map(([n,b])=>`<div class="pr cpr"><label for="cp_${n}">${n}</label><input type="range" id="cp_${n}" data-n="${n}" min="0" max="100" value="0"><em id="cv_${n}">0</em><small>${b}</small><div class="ck" id="ck_${n}"></div></div>`).join('');
@@ -3698,7 +3703,8 @@ const cset=(e,h)=>{if(e._h!==h){e._h=h;e.innerHTML=h}};
 function cinfo(k,x){if(!x)return'';
  if(k==='race'||k==='trait'||k==='fam'){const t=k==='race'?RACES.find(r=>r[0]===x.n)[2]:k==='fam'?[x.t]:[TRAITS.find(r=>r[0]===x.n)[3]];return`<ul class="cn">${t.map(y=>`<li>${y}</li>`).join('')}</ul>`}
  const sh=cshow(x);return`${sh.length?`<ul class="sl">${sh.map(cli).join('')}</ul>`:''}${x.lv>cb.lv?`<p class="ob pend"><span>Nível ${x.lv}</span> <span>acima do seu nível</span></p>`:''}${x.ob&&!x.g?`<p class="ob" data-src="${esc(x.ob)}">${esc(ob(x.ob))}</p>`:''}${k==='shield'?`<p class="ob pend">${cit('wpn')&&!SHW.includes(cit('wpn').cat)?'A arma que você escolheu não aceita escudo. Use espada de uma mão, rapieira ou adaga.':'Escudo só vai com espada de uma mão, rapieira ou adaga.'}</p>`:''}`}
-function crend(){if(!(cb.lv<=40))cb.lv=40;
+function crend(){if(!(cb.lv<=40))cb.lv=40;if(!cb.wpn||!cb.wst)cb.wst={};
+ $('cws').hidden=!cb.wpn;for(const[n]of CWS){const e=$('cws_'+n.replace(' ','')),v=cb.wst[n]||'';if(document.activeElement!==e)e.value=v}
  for(const n of Object.keys(cb.pts))cb.pts[n]=Math.min(cb.pts[n],ccap(n));
  for(const k of CK){const x=cit(k);cset($('cn_'+k),x?`<span data-noi18n>${esc(x.n)}</span>`:'<span class="no">Escolher</span>');$('cc_'+k).hidden=!x;cset($('ci_'+k),cicon(k,x));if(x&&k!=='race'&&k!=='trait'){$('ci_'+k).dataset.fi=(k==='fam'?'p:':'i:')+x.n}else delete $('ci_'+k).dataset.fi;cset($('cx_'+k),cinfo(k,x))}
  if(document.activeElement!==$('clv'))$('clv').value=cb.lv;
@@ -3763,13 +3769,15 @@ $('pk').addEventListener('click',e=>{if(e.target===$('pk'))$('pk').close()});
 addEventListener('hashchange',()=>{if($('pk').open)$('pk').close()});
 /* aberta por um espaço, a escolha fecha a janela; aberta pela busca geral, ela fica aberta para montar o resto */
 $('pkr').addEventListener('click',e=>{const b=e.target.closest('.pki');if(!b)return;const{k,n}=b.dataset,own=pk.slot&&pk.slot.replace(/\d$/,'')===k;
- const to=own?pk.slot:k!=='acc'?k:!cb.acc1?'acc1':!cb.acc2?'acc2':(pk.alt^=1)?'acc1':'acc2';cb[to]=n;crend();
+ const to=own?pk.slot:k!=='acc'?k:!cb.acc1?'acc1':!cb.acc2?'acc2':(pk.alt^=1)?'acc1':'acc2';if(to==='wpn'&&cb.wpn!==n)cb.wst={};cb[to]=n;crend();
  if(own){$('pk').close();return}
  pkrend();const f=[...$('pkr').children].find(x=>x.dataset.k===k&&x.dataset.n===n);if(f)f.focus({preventScroll:true})});
 $('cpre').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const lv=cb.lv;cb=b.dataset.p?cmeta(b.dataset.p):cempty();if(!b.dataset.p)cb.lv=lv;crend()});
 $('cmem').addEventListener('click',e=>{if(e.target.closest('[data-nomem]')){cb.mem=[];crend()}});
 $('cgoal').addEventListener('click',e=>{const b=e.target.closest('button');if(b)cbest(b.dataset.g)});
 $('calc').addEventListener('change',e=>{if(e.target.id==='clv')e.target.value=cb.lv});
+$('cwsi').addEventListener('input',e=>{const n=e.target.dataset.w;if(!n)return;const w={...cb.wst,[n]:e.target.value};cb.wst=wsval(w);crend()});
+$('cwsi').addEventListener('change',e=>{const n=e.target.dataset.w;if(n)e.target.value=cb.wst[n]||''});
 $('clv').addEventListener('input',e=>{const v=Math.round(+e.target.value);if(v>=1){cb.lv=Math.min(40,v);crend()}});
 $('cpts').addEventListener('input',e=>{const n=e.target.dataset.n;if(!n)return;cb.pts[n]=Math.min(+e.target.value,ccap(n));crend()});
 $('cpts').addEventListener('click',e=>{const b=e.target.closest('[data-tr]');if(!b)return;const n=STATS.find(([s])=>ctof(s)===b.dataset.tr)[0];cb.trait=b.dataset.tr;cb.pts[n]=100;crend();$('cp_'+n).focus()});
@@ -3780,7 +3788,7 @@ $('ccopy').addEventListener('click',async()=>{
  try{await navigator.clipboard.writeText(x);w.hidden=true;say('Build copiada.')}catch(_){w.hidden=false;w.value=x;w.focus();w.select();say('Copie o texto da caixa.')}});
 cb=cmeta('sorte');
 /* confere uma build guardada: só passa o que existe na wiki */
-function cval(s){if(!s||typeof s!=='object')return null;const o=cempty();o.lv=Math.min(999,Math.max(1,Math.round(+s.lv)||100));for(const k of CK)if(CL[k].some(x=>x.n===s[k]))o[k]=s[k];for(const[n]of STATS){const v=Math.round(+(s.pts||{})[n]);if(v>0)o.pts[n]=Math.min(100,v)}o.mem=(Array.isArray(s.mem)?s.mem:[]).filter(n=>typeof n==='string'&&MDB[n]).slice(0,16);return o}
+function cval(s){if(!s||typeof s!=='object')return null;const o=cempty();o.lv=Math.min(999,Math.max(1,Math.round(+s.lv)||100));for(const k of CK)if(CL[k].some(x=>x.n===s[k]))o[k]=s[k];for(const[n]of STATS){const v=Math.round(+(s.pts||{})[n]);if(v>0)o.pts[n]=Math.min(100,v)}if(o.wpn)o.wst=wsval(s.wst);o.mem=(Array.isArray(s.mem)?s.mem:[]).filter(n=>typeof n==='string'&&MDB[n]).slice(0,16);return o}
 try{const o=cval(JSON.parse(localStorage.getItem('ls-build')||'null'));if(o)cb=o}catch(_){}
 crend();renderBd();
 /* ===== planejador de farm ===== */
@@ -4310,9 +4318,9 @@ $('csv').addEventListener('submit',e=>{e.preventDefault();const f=e.target,n=cut
  const old=MB.find(x=>norm(x.n)===norm(n));if(!old&&MB.length>=30){say('Você já tem 30 builds. Apague uma para salvar outra.');return}
  MB=[{id:old?old.id:newId(),n,b:JSON.parse(JSON.stringify(cb)),at:Date.now()},...MB.filter(x=>x!==old)];f.reset();f.hidden=true;mbkeep();say('Build salva.')});
 /* ---- compartilhar build ---- */
-async function shEnc(n,b){const o={n,l:b.lv,p:Object.fromEntries(Object.entries(b.pts).filter(x=>x[1])),m:b.mem};for(const k of CK)if(b[k])o[k]=b[k];const u=new TextEncoder().encode(JSON.stringify(o));
+async function shEnc(n,b){const o={n,l:b.lv,p:Object.fromEntries(Object.entries(b.pts).filter(x=>x[1])),m:b.mem};if(Object.keys(b.wst||{}).length)o.w=b.wst;for(const k of CK)if(b[k])o[k]=b[k];const u=new TextEncoder().encode(JSON.stringify(o));
  try{return'1'+b64u(new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer()))}catch(_){return'0'+b64u(u)}}
-async function shDec(k,s){const u=Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),t=k==='1'?await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text():new TextDecoder().decode(u);return shVal(JSON.parse(t),o=>({...o,lv:o.l,pts:o.p,mem:o.m}))}
+async function shDec(k,s){const u=Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),t=k==='1'?await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text():new TextDecoder().decode(u);return shVal(JSON.parse(t),o=>({...o,lv:o.l,pts:o.p,mem:o.m,wst:o.w}))}
 /* só passa o que existe na wiki */
 function shVal(o,f){if(!o||typeof o!=='object')return null;const b=cval(f?f(o):o.b);if(!b)return null;b.lv=Math.min(40,b.lv);b.mem=b.mem.filter(n=>Object.prototype.hasOwnProperty.call(MDB,n));return{n:cut(o.n,40),b}}
 let SH=shVal(ctR('ls-shr'));
@@ -4447,7 +4455,7 @@ renderMb();renderCt();hsMostra();shShow();if(SH0)shLoad(SH0);
 })();
 }
 </script>
-<script src="idiomas.js?v=29cc42a9"></script>
+<script src="idiomas.js?v=76ac8eb6"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {

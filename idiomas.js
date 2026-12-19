@@ -1,6 +1,9 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Status da sua arma`,`Your weapon stats`,`Estadísticas de tu arma`],
+[`Cada arma vem com status aleatórios. Copie os da sua, e eles entram na soma.`,`Every weapon rolls random stats. Enter yours and they are added to the total.`,`Cada arma sale con estadísticas aleatorias. Pon las de la tuya y entran en la suma.`],
+[`Penetração`,`Penetration`,`Penetración`],
 [`Memórias inatas por atributo`,`Innate memories by stat`,`Memorias innatas por atributo`],
 [`Ache os seus pontos na linha e o atributo na coluna. As linhas destacadas, 25, 50 e 75, são habilidades, explicadas nos cartões embaixo da tabela.`,`Find your points in the row and the stat in the column. The highlighted rows, 25, 50 and 75, are abilities, explained in the cards below the table.`,`Busca tus puntos en la fila y el atributo en la columna. Las filas destacadas, 25, 50 y 75, son habilidades, explicadas en las tarjetas debajo de la tabla.`],
 [`<b>*</b> Na planilha, o Sylv marcou este número como atualizado.`,`<b>*</b> Sylv marked this number as upgraded in the spreadsheet.`,`<b>*</b> En la hoja de cálculo, Sylv marcó este número como actualizado.`],
