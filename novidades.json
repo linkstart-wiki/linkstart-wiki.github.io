@@ -1,23 +1,29 @@
-{"id":"b5474ce25232","em":"2026-12-19T20:09:58Z",
+{"id":"56c506e90eb2","em":"2026-12-19T20:23:15Z",
   "en": {
-    "titulo": "The calculator now counts your weapon stats",
+    "titulo": "Memories are now in the calculator",
     "itens": [
-      "⚔️ **Your weapon stats:** enter the crit chance, crit damage, damage, drop luck, penetration and skill cooldown of your own weapon, and they are added to the total",
-      "💾 **Saved with the build:** the stats stay in My builds and go along in the share link"
+      "🃏 **Pick your memories:** party, utility, 8 general and 6 weapon slots, with your strain total",
+      "➕ **They count:** the ones that always apply go into the total. The ones that depend on the moment show in yellow, with “up to”",
+      "🌱 **Innates from every stat:** even the ones with no name yet, like Intelligence 40 (+1.15% crit chance)",
+      "🔒 **Privacy page:** what the wiki stores and how to delete it"
     ]
   },
   "es": {
-    "titulo": "La calculadora ahora cuenta las estadísticas de tu arma",
+    "titulo": "Las memorias ya están en la calculadora",
     "itens": [
-      "⚔️ **Estadísticas de tu arma:** pon la probabilidad de crítico, el daño crítico, el daño, la suerte de drop, la penetración y la recarga de skill de tu arma, y entran en la suma",
-      "💾 **Se guardan con la build:** quedan en Mis builds y van en el enlace para compartir"
+      "🃏 **Elige tus memorias:** espacio de grupo, utilitaria, 8 generales y 6 del arma, con el strain total",
+      "➕ **Cuentan en la suma:** las que valen siempre entran en el total. Las que dependen del momento salen en amarillo, con “hasta”",
+      "🌱 **Innatas de todos los atributos:** incluso las que aún no tienen nombre, como Intelligence 40 (+1,15% de probabilidad de crítico)",
+      "🔒 **Página de privacidad:** qué guarda la wiki y cómo borrarlo"
     ]
   },
   "pt": {
-    "titulo": "A calculadora agora conta os status da sua arma",
+    "titulo": "As memórias agora estão na calculadora",
     "itens": [
-      "⚔️ **Status da sua arma:** coloque a chance de crítico, o dano crítico, o dano, a sorte de drop, a penetração e a recarga de skill da sua arma, e eles entram na soma",
-      "💾 **Ficam salvos na build:** os status vão junto em Minhas builds e no link de compartilhar"
+      "🃏 **Escolha suas memórias:** espaço de grupo, utilitária, 8 gerais e 6 da arma, com o strain somado",
+      "➕ **Elas contam:** as que valem sempre entram na soma. As que dependem do momento aparecem em amarelo, com “até”",
+      "🌱 **Inatas de todos os atributos:** até as que ainda não têm nome, como a Intelligence 40 (+1,15% de chance de crítico)",
+      "🔒 **Página de privacidade:** o que a wiki guarda e como apagar"
     ]
   },
   "botoes": [
@@ -25,6 +31,11 @@
       "🧮",
       "Build calculator",
       "calculator"
+    ],
+    [
+      "🔒",
+      "Privacy",
+      "privacy"
     ]
   ]
 }
