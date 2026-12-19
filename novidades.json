@@ -1,36 +1,30 @@
-{"id":"b9b268822e76","em":"2026-12-19T02:36:45Z",
+{"id":"b6bd6658fa1f","em":"2026-12-19T03:08:20Z",
   "en": {
-    "titulo": "Christmas event: where to find the 5 hidden pages",
+    "titulo": "Christmas event: the order of the 5 bells",
     "itens": [
-      "📜 **Page 1:** on the wooden stage, near the Gift Seller NPC",
-      "⛄ **Page 2:** hanging on a snowman, to the right of the Teleport Gate",
-      "🧊 **Page 3:** at the West Gate exit. Pick up the chunk of ice and melt it near a campfire",
-      "👣 **Page 4:** at the East Gate exit. Follow the footsteps to a tree",
-      "🐦 **Page 5:** with the crow flying around Brother Matthias",
-      "📸 **Got all five?** Send a screenshot of what you get. Guide by abad0nz"
+      "🔔 **Got the 5 pages?** They make up the Torn Carol, with clues to the bell order",
+      "⭐ **Order:** Star → Robin → Candle → Holly → Stag. Ring each bell only once",
+      "🧩 It is the only order that fits the five clues we saw. If yours are different, follow yours",
+      "📸 **Rang them all?** Tell us if it worked and send a screenshot of what you got"
     ]
   },
   "es": {
-    "titulo": "Evento de Navidad: dónde están las 5 páginas escondidas",
+    "titulo": "Evento de Navidad: el orden de las 5 campanas",
     "itens": [
-      "📜 **Página 1:** en el escenario de madera, cerca del NPC que vende regalos (Gift Seller)",
-      "⛄ **Página 2:** colgada en un muñeco de nieve, a la derecha del Teleport Gate",
-      "🧊 **Página 3:** en la salida de la puerta oeste. Recoge el trozo de hielo y derrítelo cerca de una fogata",
-      "👣 **Página 4:** en la salida de la puerta este. Sigue las huellas hasta un árbol",
-      "🐦 **Página 5:** la tiene el cuervo que vuela alrededor de Brother Matthias",
-      "📸 **¿Juntaste las cinco?** Manda una captura de lo que te dan. Guía de abad0nz"
+      "🔔 **¿Tienes las 5 páginas?** Forman la Torn Carol, con las pistas del orden de las campanas",
+      "⭐ **Orden:** Estrella → Petirrojo → Vela → Acebo → Ciervo. Toca cada una solo una vez",
+      "🧩 Es el único orden que encaja con las cinco pistas que vimos. Si las tuyas son distintas, sigue las tuyas",
+      "📸 **¿Las tocaste todas?** Cuéntanos si funcionó y manda una captura de lo que te dieron"
     ]
   },
   "pt": {
-    "titulo": "Evento de Natal: onde estão as 5 páginas escondidas",
+    "titulo": "Evento de Natal: a ordem dos 5 sinos",
     "itens": [
-      "📜 **Página 1:** no palco de madeira, perto do NPC que vende presentes (Gift Seller)",
-      "⛄ **Página 2:** pendurada num boneco de neve, à direita do Teleport Gate",
-      "🧊 **Página 3:** na saída do portão oeste. Pegue o bloco de gelo e derreta perto de uma fogueira",
-      "👣 **Página 4:** na saída do portão leste. Siga as pegadas até uma árvore",
-      "🐦 **Página 5:** com o corvo que voa em volta do Brother Matthias",
-      "📸 **Juntou as cinco?** Mande o print do que você ganhou. Guia do abad0nz"
+      "🔔 **Juntou as 5 páginas?** Elas formam a Torn Carol, com as dicas da ordem dos sinos",
+      "⭐ **Ordem:** Estrela → Passarinho → Vela → Azevinho → Rena. Toque cada sino só uma vez",
+      "🧩 É a única ordem que cabe nas cinco dicas que vimos. Se as suas forem diferentes, siga as suas",
+      "📸 **Tocou todos?** Conte se funcionou e mande o print do que você ganhou"
     ]
   },
-  "botoes": [["🎄", "Christmas event", "christmas"], ["🔎", "What's missing", "missing"]]
+  "botoes": [["🔔", "Christmas event", "christmas"], ["🔎", "What's missing", "missing"]]
 }

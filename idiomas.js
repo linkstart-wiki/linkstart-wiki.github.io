@@ -1,6 +1,15 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Os 5 sinos (Torn Carol)`,`The 5 bells (Torn Carol)`,`Las 5 campanas (Torn Carol)`],
+[`As cinco páginas formam a Torn Carol, com as dicas da ordem dos sinos. Toque cada um só uma vez:`,`The five pages make up the Torn Carol, with clues to the bell order. Ring each bell only once:`,`Las cinco páginas forman la Torn Carol, con las pistas del orden de las campanas. Toca cada una solo una vez:`],
+[`<b>Estrela</b> (star)`,`<b>Star</b>`,`<b>Estrella</b> (star)`],
+[`<b>Passarinho</b> (robin)`,`<b>Robin</b>`,`<b>Petirrojo</b> (robin)`],
+[`<b>Vela</b> (candle)`,`<b>Candle</b>`,`<b>Vela</b> (candle)`],
+[`<b>Azevinho</b> (holly), as frutinhas vermelhas`,`<b>Holly</b>, the red berries`,`<b>Acebo</b> (holly), las bayas rojas`],
+[`<b>Rena</b> (stag)`,`<b>Stag</b>`,`<b>Ciervo</b> (stag)`],
+[`É a única ordem que cabe nas cinco dicas que vimos. As suas são diferentes? Siga as suas e mande o print.`,`It is the only order that fits the five clues we saw. Are yours different? Follow yours and send a screenshot.`,`Es el único orden que encaja con las cinco pistas que vimos. ¿Las tuyas son distintas? Sigue las tuyas y manda la captura.`],
+[`Ainda não sabemos o que você ganha ao tocar os sinos. Já tocou? Mande o print.`,`We don't know yet what you get for ringing the bells. Did you do it? Send a screenshot.`,`Aún no sabemos qué te dan por tocar las campanas. ¿Ya lo hiciste? Manda la captura.`],
 [`Guia do abad0nz, criador da wiki.`,`Guide by abad0nz, the wiki creator.`,`Guía de abad0nz, creador de la wiki.`],
 [`As 5 páginas escondidas`,`The 5 hidden pages`,`Las 5 páginas escondidas`],
 [`No palco de madeira, perto do NPC que vende presentes (Gift Seller).`,`On the wooden stage, near the Gift Seller NPC.`,`En el escenario de madera, cerca del NPC que vende regalos (Gift Seller).`],
@@ -8,7 +17,6 @@ const TXT=[
 [`Bem na saída do portão oeste (West Gate). Pegue o bloco de gelo e derreta perto de uma fogueira.`,`Right at the West Gate exit. Pick up the chunk of ice and melt it near a campfire.`,`Justo en la salida de la puerta oeste (West Gate). Recoge el trozo de hielo y derrítelo cerca de una fogata.`],
 [`Na saída do portão leste (East Gate) há pegadas no chão. Siga até achar a página pendurada numa árvore.`,`At the East Gate exit there are footsteps on the ground. Follow them to find the page hanging on a tree.`,`En la salida de la puerta este (East Gate) hay huellas en el suelo. Síguelas hasta encontrar la página colgada en un árbol.`],
 [`Com um corvo que voa em volta do Brother Matthias. Pegue a página dele.`,`With a crow flying around Brother Matthias. Take the page from it.`,`La tiene un cuervo que vuela alrededor de Brother Matthias. Quítasela.`],
-[`Ainda não sabemos o que você ganha com as cinco. Juntou todas? Mande o print.`,`We don't know yet what you get for all five. Got them all? Send a screenshot.`,`Aún no sabemos qué te dan por las cinco. ¿Las juntaste todas? Manda la captura.`],
 [`Divine Stone of Returning Soul: a chance de 1% é de antes do Update 3.3. Agora ela cai menos, e ainda não sabemos quanto.`,`Divine Stone of Returning Soul: the 1% chance is from before Update 3.3. It drops less now, and we don't know by how much.`,`Divine Stone of Returning Soul: el 1% es de antes del Update 3.3. Ahora cae menos, y aún no sabemos cuánto.`],
 [`Golpes críticos fazem o alvo sangrar por 3 s. Eram 17,5% do dano do golpe; o Update 3.3 diminuiu, e ainda não sabemos para quanto.`,`Crits make the target bleed for 3 seconds. It was 17.5% of the hit's damage; Update 3.3 lowered it, and we don't know the new value yet.`,`Los golpes críticos hacen sangrar al objetivo 3 s. Era el 17,5% del daño del golpe; el Update 3.3 lo bajó y aún no sabemos a cuánto.`],
 [`Pelas costas, a chance de crítico sobe 3,5%. Cada crítico faz sangrar, envenena (7%) e devolve 1,4 de SP. Monte com equipamento de crítico.`,`From behind, crit chance goes up 3.5%. Each crit bleeds, poisons (7%) and gives back 1.4 SP. Pair it with crit gear.`,`Por la espalda, la probabilidad de crítico sube 3,5%. Cada crítico hace sangrar, envenena (7%) y devuelve 1,4 de SP. Combínalo con equipo de crítico.`],
