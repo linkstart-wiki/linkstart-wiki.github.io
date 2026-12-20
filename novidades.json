@@ -1,61 +1,55 @@
-{"id":"5b4a0d5646b7","em":"2026-12-20T17:35:29Z",
+{"id":"68dd75104d7b","em":"2026-12-20T18:12:17Z",
   "en": {
-    "titulo": "Meta Builds and Christmas event updated",
+    "titulo": "Huge update: every quest, NPC and shop",
     "itens": [
-      "🛠️ **All 17 Meta Builds reviewed:** better memories in almost every one, using the free innates of each stat. Bloodletting is out after the nerf",
-      "🍀 **Meta Luck:** now with Taming 50, so your pet can bring you back when you die (Long Heart)",
-      "🛍️ **Cane shop:** the price of every item, with hat and cape stats",
-      "⚔️ **Christmas weapons:** 16 of the 20, with type, tier and attack",
-      "🎅 **Nicholas and Rednose:** how to summon them, HP and what they drop",
-      "🧠 **5 new memories:** Candlelight, Falling Icicle, Snowball, Silent Night and Unwrapped",
-      "📖 **Bestiary:** Floor 35 is in, with 8 monsters, their moves and drops",
-      "🧥 **Capes:** now in Gear and in the calculator",
-      "📸 **Still missing:** 4 weapons and the drop chances. Send a screenshot and your name goes on the wiki"
+      "📜 **Quests:** all 248, by floor, with who gives them, what to do and the reward. The story is in order, so it works as a leveling guide",
+      "🏪 **NPCs and shops:** 143 NPCs, where they are and the price of everything they sell",
+      "🧠 **Memories:** 28 more, missing strain filled in, where they drop and the damage of every sword skill",
+      "⚔️ **Gear:** Jadeward recipes, Hallowed Crown, new tars and fishing rods",
+      "📖 **Bestiary:** HP, EXP, Col and posture for every monster, and 6 new ones",
+      "🛠️ **Meta Builds:** Poison Heart now works with any weapon, as it does in game",
+      "🔎 Tap any item to see where to buy it and which quests ask for it"
     ]
   },
   "es": {
-    "titulo": "Meta Builds y evento de Navidad actualizados",
+    "titulo": "Gran actualización: todas las misiones, NPCs y tiendas",
     "itens": [
-      "🛠️ **Las 17 Meta Builds revisadas:** mejores memorias en casi todas, con las innatas gratis de cada atributo. Bloodletting salió tras el nerf",
-      "🍀 **Meta Suerte:** ahora con Taming 50, para que tu mascota te reviva al morir (Long Heart)",
-      "🛍️ **Tienda de candy canes:** el precio de cada objeto, con los stats de gorros y capas",
-      "⚔️ **Armas de Navidad:** 16 de las 20, con tipo, tier y ataque",
-      "🎅 **Nicholas y Rednose:** cómo hacer que aparezcan, su HP y qué sueltan",
-      "🧠 **5 memorias nuevas:** Candlelight, Falling Icicle, Snowball, Silent Night y Unwrapped",
-      "📖 **Bestiario:** ya está el Piso 35, con 8 monstruos, sus ataques y drops",
-      "🧥 **Capas:** ahora en Equipo y en la calculadora",
-      "📸 **Aún falta:** 4 armas y las probabilidades de los drops. Manda la captura y tu nombre va a la wiki"
+      "📜 **Misiones:** las 248, por piso, con quién las da, qué hacer y el premio. La historia está en orden y sirve de guía para subir",
+      "🏪 **NPCs y tiendas:** 143 NPCs, dónde están y el precio de todo lo que venden",
+      "🧠 **Memorias:** 28 más, el strain que faltaba, de dónde caen y el daño de cada sword skill",
+      "⚔️ **Equipo:** recetas Jadeward, Hallowed Crown, resinas y cañas nuevas",
+      "📖 **Bestiario:** HP, EXP, Col y postura de cada monstruo, y 6 nuevos",
+      "🛠️ **Meta Builds:** Poison Heart ahora vale con cualquier arma, como en el juego",
+      "🔎 Toca cualquier objeto para ver dónde comprarlo y qué misiones lo piden"
     ]
   },
   "pt": {
-    "titulo": "Meta Builds e evento de Natal atualizados",
+    "titulo": "Atualização gigante: todas as missões, NPCs e lojas",
     "itens": [
-      "🛠️ **As 17 Meta Builds revisadas:** memórias melhores em quase todas, com as inatas de graça de cada atributo. A Bloodletting saiu depois do nerf",
-      "🍀 **Meta Sorte:** agora com Taming 50, para o pet trazer você de volta quando morrer (Long Heart)",
-      "🛍️ **Loja de candy canes:** o preço de cada item, com os status dos gorros e capas",
-      "⚔️ **Armas de Natal:** 16 das 20, com tipo, tier e ataque",
-      "🎅 **Nicholas e Rednose:** como chamar, o HP e o que dropam",
-      "🧠 **5 memórias novas:** Candlelight, Falling Icicle, Snowball, Silent Night e Unwrapped",
-      "📖 **Bestiário:** entrou o Andar 35, com 8 monstros, golpes e drops",
-      "🧥 **Capas:** agora em Equipamentos e na calculadora",
-      "📸 **Ainda falta:** 4 armas e as chances dos drops. Mande o print, e seu nome entra na wiki"
+      "📜 **Missões:** as 248, por andar, com quem dá, o que fazer e o prêmio. A história está na ordem e serve de guia para subir",
+      "🏪 **NPCs e lojas:** 143 NPCs, onde ficam e o preço de tudo que vendem",
+      "🧠 **Memórias:** mais 28, o strain que faltava, de onde caem e o dano de cada sword skill",
+      "⚔️ **Equipamentos:** receitas Jadeward, Hallowed Crown, resinas e varas novas",
+      "📖 **Bestiário:** HP, EXP, Col e postura de cada monstro, e 6 novos",
+      "🛠️ **Meta Builds:** a Poison Heart agora vale com qualquer arma, como no jogo",
+      "🔎 Toque em qualquer item para ver onde comprar e quais missões pedem"
     ]
   },
   "botoes": [
     [
-      "🛠️",
-      "Meta Builds",
-      "builds"
+      "📜",
+      "Quests",
+      "quests"
     ],
     [
-      "🎄",
-      "Christmas event",
-      "christmas"
+      "🏪",
+      "NPCs and shops",
+      "npcs"
     ],
     [
-      "📖",
-      "Bestiary",
-      "bestiary"
+      "🧠",
+      "Memories",
+      "memories"
     ]
   ]
 }
