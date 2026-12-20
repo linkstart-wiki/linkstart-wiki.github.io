@@ -1,55 +1,49 @@
-{"id":"68dd75104d7b","em":"2026-12-20T18:12:17Z",
+{"id":"56ad74c0ced4","em":"2026-12-20T20:11:20Z",
   "en": {
-    "titulo": "Huge update: every quest, NPC and shop",
+    "titulo": "New event patch and the Floor 35 map",
     "itens": [
-      "📜 **Quests:** all 248, by floor, with who gives them, what to do and the reward. The story is in order, so it works as a leveling guide",
-      "🏪 **NPCs and shops:** 143 NPCs, where they are and the price of everything they sell",
-      "🧠 **Memories:** 28 more, missing strain filled in, where they drop and the damage of every sword skill",
-      "⚔️ **Gear:** Jadeward recipes, Hallowed Crown, new tars and fishing rods",
-      "📖 **Bestiary:** HP, EXP, Col and posture for every monster, and 6 new ones",
-      "🛠️ **Meta Builds:** Poison Heart now works with any weapon, as it does in game",
-      "🔎 Tap any item to see where to buy it and which quests ask for it"
+      "🎅 **Nicholas:** you now need to hang at least 5 Silver Bells to join the fight, and you have 25 min to win",
+      "⚔️ **Weapons:** event Z-tier weapons and Nerius weapons deal less damage; Maelstrom was nerfed",
+      "📜 **Myujen quests** give less EXP, and Everyone in Myujen no longer needs the repeatable quests",
+      "🛡️ **Rules:** PvP starts at level 10, no attacking while eating or using resin, and Corridor Crystals can't go inside Spirit Trees",
+      "🗺️ **Floor 35 map:** the in-game map, 100% explored, with all 14 places in the search"
     ]
   },
   "es": {
-    "titulo": "Gran actualización: todas las misiones, NPCs y tiendas",
+    "titulo": "Parche nuevo del evento y el mapa del Piso 35",
     "itens": [
-      "📜 **Misiones:** las 248, por piso, con quién las da, qué hacer y el premio. La historia está en orden y sirve de guía para subir",
-      "🏪 **NPCs y tiendas:** 143 NPCs, dónde están y el precio de todo lo que venden",
-      "🧠 **Memorias:** 28 más, el strain que faltaba, de dónde caen y el daño de cada sword skill",
-      "⚔️ **Equipo:** recetas Jadeward, Hallowed Crown, resinas y cañas nuevas",
-      "📖 **Bestiario:** HP, EXP, Col y postura de cada monstruo, y 6 nuevos",
-      "🛠️ **Meta Builds:** Poison Heart ahora vale con cualquier arma, como en el juego",
-      "🔎 Toca cualquier objeto para ver dónde comprarlo y qué misiones lo piden"
+      "🎅 **Nicholas:** ahora necesitas colgar al menos 5 Silver Bells para entrar en la pelea, y hay 25 min para ganar",
+      "⚔️ **Armas:** las tier Z del evento y las de Nerius hacen menos daño; Maelstrom se debilitó",
+      "📜 **Misiones de Myujen** dan menos EXP, y Everyone in Myujen ya no pide las repetibles",
+      "🛡️ **Reglas:** el PvP empieza en el nivel 10, no se ataca mientras comes o usas resina, y el Corridor Crystal no entra en los Spirit Trees",
+      "🗺️ **Mapa del Piso 35:** el mapa del juego, explorado al 100%, con los 14 lugares en la búsqueda"
     ]
   },
   "pt": {
-    "titulo": "Atualização gigante: todas as missões, NPCs e lojas",
+    "titulo": "Patch novo do evento e o mapa do Andar 35",
     "itens": [
-      "📜 **Missões:** as 248, por andar, com quem dá, o que fazer e o prêmio. A história está na ordem e serve de guia para subir",
-      "🏪 **NPCs e lojas:** 143 NPCs, onde ficam e o preço de tudo que vendem",
-      "🧠 **Memórias:** mais 28, o strain que faltava, de onde caem e o dano de cada sword skill",
-      "⚔️ **Equipamentos:** receitas Jadeward, Hallowed Crown, resinas e varas novas",
-      "📖 **Bestiário:** HP, EXP, Col e postura de cada monstro, e 6 novos",
-      "🛠️ **Meta Builds:** a Poison Heart agora vale com qualquer arma, como no jogo",
-      "🔎 Toque em qualquer item para ver onde comprar e quais missões pedem"
+      "🎅 **Nicholas:** agora é preciso pendurar pelo menos 5 Silver Bells para entrar na luta, e são 25 min para vencer",
+      "⚔️ **Armas:** as tier Z do evento e as do Nerius causam menos dano; a Maelstrom ficou mais fraca",
+      "📜 **Missões de Myujen** dão menos EXP, e a Everyone in Myujen não pede mais as repetíveis",
+      "🛡️ **Regras:** PvP começa no nível 10, não dá para atacar comendo ou usando resina, e o Corridor Crystal não entra mais nas Spirit Trees",
+      "🗺️ **Mapa do Andar 35:** o mapa do jogo, 100% explorado, com os 14 lugares na busca"
     ]
   },
   "botoes": [
     [
-      "📜",
-      "Quests",
-      "quests"
+      "📋",
+      "What changed",
+      "mechanics"
     ],
     [
-      "🏪",
-      "NPCs and shops",
-      "npcs"
+      "🎄",
+      "Christmas event",
+      "christmas"
     ],
     [
-      "🧠",
-      "Memories",
-      "memories"
+      "🗺️",
+      "Floors",
+      "floors"
     ]
   ]
 }
