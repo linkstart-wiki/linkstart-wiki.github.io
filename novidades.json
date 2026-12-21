@@ -1,52 +1,44 @@
-{"id":"c61440319b80","em":"2026-12-21T20:13:18Z",
+{"id":"557c9a422edb","em":"2026-12-21T21:45:06Z",
   "en": {
-    "titulo": "Combat numbers, forge odds and world events",
+    "titulo": "Christmas Eve: empowered Nicholas and 2x drops",
     "itens": [
-      "⚔️ **Combat numbers:** hits, damage, reach and speed of all 7 weapon types, plus dodge timings and parry caps",
-      "🔨 **Forge:** how many extras each tier has, how much each one can give, and the chance of Tier B, A or S",
-      "💎 **Z-tier weapons:** how many copies of each exist and the odds of awakening them",
-      "🌍 **World events:** Stampede, Merchant Wagon, Elf War and 6 more, now in the search too",
-      "💾 **Data:** how to earn it, from bosses to life skills",
-      "ℹ️ Most of these numbers come from the fan site link-start.co and haven't been checked in game yet"
+      "🎅 **Empowered Nicholas** lands <t:1798156800:F> (<t:1798156800:R>), at the giant fir in Myujen, with **2x drop rates**",
+      "🍬 **Double candy canes** from monsters in Santa hats, from <t:1798156500:f> to <t:1798243200:f>",
+      "🏅 Everyone in the game when he lands for the first time gets a **Christmas Eve title** that can't be earned again",
+      "⏰ Fixed: the wiki had the wrong start time for the double drops",
+      "❄️ **Snowfolk:** effects confirmed in game"
     ]
   },
   "es": {
-    "titulo": "Números del combate, forja y eventos del mundo",
+    "titulo": "Nochebuena: Nicholas fortalecido y drops x2",
     "itens": [
-      "⚔️ **Números del combate:** golpes, daño, alcance y velocidad de los 7 tipos de arma, tiempos de la esquiva y máximo de parry",
-      "🔨 **Forja:** cuántos extras tiene cada tier, cuánto puede dar cada uno y la probabilidad de Tier B, A o S",
-      "💎 **Armas tier Z:** cuántas copias hay de cada una y la probabilidad de despertarlas",
-      "🌍 **Eventos del mundo:** Stampede, Merchant Wagon, Elf War y 6 más, ahora también en la búsqueda",
-      "💾 **Data:** cómo ganarlo, desde los jefes hasta las life skills",
-      "ℹ️ Casi todos estos números vienen del sitio de fans link-start.co y aún no se comprobaron en el juego"
+      "🎅 **Nicholas fortalecido** baja <t:1798156800:F> (<t:1798156800:R>), en el abeto gigante de Myujen, con **el doble de probabilidad de drop**",
+      "🍬 **El doble de candy canes** de los monstruos con gorro de Papá Noel, de <t:1798156500:f> a <t:1798243200:f>",
+      "🏅 Quien esté en el juego cuando baje por primera vez gana un **título de Nochebuena** que no vuelve nunca más",
+      "⏰ Corregido: la wiki tenía mal la hora de inicio de los drops dobles",
+      "❄️ **Snowfolk:** efectos confirmados en el juego"
     ]
   },
   "pt": {
-    "titulo": "Números do combate, forja e eventos do mundo",
+    "titulo": "Véspera de Natal: Nicholas fortalecido e drops em dobro",
     "itens": [
-      "⚔️ **Números do combate:** golpes, dano, alcance e velocidade dos 7 tipos de arma, tempos da esquiva e máximo de parry",
-      "🔨 **Forja:** quantos extras cada tier tem, quanto cada um pode dar e a chance de sair Tier B, A ou S",
-      "💎 **Armas tier Z:** quantas cópias existem de cada uma e a chance de despertar",
-      "🌍 **Eventos do mundo:** Stampede, Merchant Wagon, Elf War e mais 6, agora também na busca",
-      "💾 **Data:** como ganhar, dos chefes até as life skills",
-      "ℹ️ Quase todos esses números vêm do site de fãs link-start.co e ainda não foram conferidos no jogo"
+      "🎅 **Nicholas fortalecido** desce <t:1798156800:F> (<t:1798156800:R>), no pinheiro gigante de Myujen, com **o dobro da chance de drop**",
+      "🍬 **O dobro de candy canes** dos monstros com gorro de Papai Noel, de <t:1798156500:f> até <t:1798243200:f>",
+      "🏅 Quem estiver no jogo quando ele descer pela primeira vez ganha um **título de Véspera de Natal** que não volta mais",
+      "⏰ Corrigido: a wiki estava com o horário errado do começo dos drops em dobro",
+      "❄️ **Snowfolk:** efeitos confirmados no jogo"
     ]
   },
   "botoes": [
     [
-      "⚔️",
-      "Mechanics",
-      "mechanics"
-    ],
-    [
-      "💾",
-      "Data",
-      "memories"
-    ],
-    [
       "🎄",
       "Christmas event",
       "christmas"
+    ],
+    [
+      "❄️",
+      "Races",
+      "races"
     ]
   ]
 }
