@@ -1,49 +1,49 @@
-{"id":"56ad74c0ced4","em":"2026-12-20T20:11:20Z",
+{"id":"0c95fe021e4d","em":"2026-12-21T17:45:46Z",
   "en": {
-    "titulo": "New event patch and the Floor 35 map",
+    "titulo": "Nicholas drop rates, new memories and titles",
     "itens": [
-      "🎅 **Nicholas:** you now need to hang at least 5 Silver Bells to join the fight, and you have 25 min to win",
-      "⚔️ **Weapons:** event Z-tier weapons and Nerius weapons deal less damage; Maelstrom was nerfed",
-      "📜 **Myujen quests** give less EXP, and Everyone in Myujen no longer needs the repeatable quests",
-      "🛡️ **Rules:** PvP starts at level 10, no attacking while eating or using resin, and Corridor Crystals can't go inside Spirit Trees",
-      "🗺️ **Floor 35 map:** the in-game map, 100% explored, with all 14 places in the search"
+      "🎅 **Nicholas drops:** rates for every weapon, hat and cape (most are estimates), plus 12 to 15 candy canes per kill",
+      "🧠 **4 new memories:** Falling Icicle, Winter Coat, Thin Ice and Whiteout (tier S, from Nicholas)",
+      "🏷️ **3 new titles:** Naughty List, Spire Walker and Seasoned Smith, now in the search too",
+      "❄️ **Races:** Snowfolk and Renegade got their full numbers, and Renegade has a new skill, Cane Followup",
+      "🔔 **Details:** each Silver Bell you hang gives back 1 candy cane, and new tips for Still Burning and A Present for Jonas"
     ]
   },
   "es": {
-    "titulo": "Parche nuevo del evento y el mapa del Piso 35",
+    "titulo": "Probabilidades de Nicholas, memorias y títulos nuevos",
     "itens": [
-      "🎅 **Nicholas:** ahora necesitas colgar al menos 5 Silver Bells para entrar en la pelea, y hay 25 min para ganar",
-      "⚔️ **Armas:** las tier Z del evento y las de Nerius hacen menos daño; Maelstrom se debilitó",
-      "📜 **Misiones de Myujen** dan menos EXP, y Everyone in Myujen ya no pide las repetibles",
-      "🛡️ **Reglas:** el PvP empieza en el nivel 10, no se ataca mientras comes o usas resina, y el Corridor Crystal no entra en los Spirit Trees",
-      "🗺️ **Mapa del Piso 35:** el mapa del juego, explorado al 100%, con los 14 lugares en la búsqueda"
+      "🎅 **Drops de Nicholas:** probabilidades de cada arma, gorro y capa (casi todas estimadas), y 12 a 15 candy canes por muerte",
+      "🧠 **4 memorias nuevas:** Falling Icicle, Winter Coat, Thin Ice y Whiteout (tier S, de Nicholas)",
+      "🏷️ **3 títulos nuevos:** Naughty List, Spire Walker y Seasoned Smith, ahora también en la búsqueda",
+      "❄️ **Razas:** Snowfolk y Renegade con todos sus números, y Renegade tiene una skill nueva, Cane Followup",
+      "🔔 **Detalles:** cada Silver Bell que cuelgas devuelve 1 candy cane, y consejos nuevos para Still Burning y A Present for Jonas"
     ]
   },
   "pt": {
-    "titulo": "Patch novo do evento e o mapa do Andar 35",
+    "titulo": "Chances do Nicholas, memórias e títulos novos",
     "itens": [
-      "🎅 **Nicholas:** agora é preciso pendurar pelo menos 5 Silver Bells para entrar na luta, e são 25 min para vencer",
-      "⚔️ **Armas:** as tier Z do evento e as do Nerius causam menos dano; a Maelstrom ficou mais fraca",
-      "📜 **Missões de Myujen** dão menos EXP, e a Everyone in Myujen não pede mais as repetíveis",
-      "🛡️ **Regras:** PvP começa no nível 10, não dá para atacar comendo ou usando resina, e o Corridor Crystal não entra mais nas Spirit Trees",
-      "🗺️ **Mapa do Andar 35:** o mapa do jogo, 100% explorado, com os 14 lugares na busca"
+      "🎅 **Drops do Nicholas:** a chance de cada arma, gorro e capa (quase todas estimadas), e 12 a 15 candy canes por abate",
+      "🧠 **4 memórias novas:** Falling Icicle, Winter Coat, Thin Ice e Whiteout (tier S, do Nicholas)",
+      "🏷️ **3 títulos novos:** Naughty List, Spire Walker e Seasoned Smith, agora também na busca",
+      "❄️ **Raças:** Snowfolk e Renegade com todos os números, e a Renegade ganhou uma skill nova, a Cane Followup",
+      "🔔 **Detalhes:** cada Silver Bell pendurada devolve 1 candy cane, e dicas novas em Still Burning e A Present for Jonas"
     ]
   },
   "botoes": [
-    [
-      "📋",
-      "What changed",
-      "mechanics"
-    ],
     [
       "🎄",
       "Christmas event",
       "christmas"
     ],
     [
-      "🗺️",
-      "Floors",
-      "floors"
+      "🧠",
+      "Memories",
+      "memories"
+    ],
+    [
+      "📋",
+      "Titles",
+      "mechanics"
     ]
   ]
 }
