@@ -1,49 +1,52 @@
-{"id":"0c95fe021e4d","em":"2026-12-21T17:45:46Z",
+{"id":"c61440319b80","em":"2026-12-21T20:13:18Z",
   "en": {
-    "titulo": "Nicholas drop rates, new memories and titles",
+    "titulo": "Combat numbers, forge odds and world events",
     "itens": [
-      "🎅 **Nicholas drops:** rates for every weapon, hat and cape (most are estimates), plus 12 to 15 candy canes per kill",
-      "🧠 **4 new memories:** Falling Icicle, Winter Coat, Thin Ice and Whiteout (tier S, from Nicholas)",
-      "🏷️ **3 new titles:** Naughty List, Spire Walker and Seasoned Smith, now in the search too",
-      "❄️ **Races:** Snowfolk and Renegade got their full numbers, and Renegade has a new skill, Cane Followup",
-      "🔔 **Details:** each Silver Bell you hang gives back 1 candy cane, and new tips for Still Burning and A Present for Jonas"
+      "⚔️ **Combat numbers:** hits, damage, reach and speed of all 7 weapon types, plus dodge timings and parry caps",
+      "🔨 **Forge:** how many extras each tier has, how much each one can give, and the chance of Tier B, A or S",
+      "💎 **Z-tier weapons:** how many copies of each exist and the odds of awakening them",
+      "🌍 **World events:** Stampede, Merchant Wagon, Elf War and 6 more, now in the search too",
+      "💾 **Data:** how to earn it, from bosses to life skills",
+      "ℹ️ Most of these numbers come from the fan site link-start.co and haven't been checked in game yet"
     ]
   },
   "es": {
-    "titulo": "Probabilidades de Nicholas, memorias y títulos nuevos",
+    "titulo": "Números del combate, forja y eventos del mundo",
     "itens": [
-      "🎅 **Drops de Nicholas:** probabilidades de cada arma, gorro y capa (casi todas estimadas), y 12 a 15 candy canes por muerte",
-      "🧠 **4 memorias nuevas:** Falling Icicle, Winter Coat, Thin Ice y Whiteout (tier S, de Nicholas)",
-      "🏷️ **3 títulos nuevos:** Naughty List, Spire Walker y Seasoned Smith, ahora también en la búsqueda",
-      "❄️ **Razas:** Snowfolk y Renegade con todos sus números, y Renegade tiene una skill nueva, Cane Followup",
-      "🔔 **Detalles:** cada Silver Bell que cuelgas devuelve 1 candy cane, y consejos nuevos para Still Burning y A Present for Jonas"
+      "⚔️ **Números del combate:** golpes, daño, alcance y velocidad de los 7 tipos de arma, tiempos de la esquiva y máximo de parry",
+      "🔨 **Forja:** cuántos extras tiene cada tier, cuánto puede dar cada uno y la probabilidad de Tier B, A o S",
+      "💎 **Armas tier Z:** cuántas copias hay de cada una y la probabilidad de despertarlas",
+      "🌍 **Eventos del mundo:** Stampede, Merchant Wagon, Elf War y 6 más, ahora también en la búsqueda",
+      "💾 **Data:** cómo ganarlo, desde los jefes hasta las life skills",
+      "ℹ️ Casi todos estos números vienen del sitio de fans link-start.co y aún no se comprobaron en el juego"
     ]
   },
   "pt": {
-    "titulo": "Chances do Nicholas, memórias e títulos novos",
+    "titulo": "Números do combate, forja e eventos do mundo",
     "itens": [
-      "🎅 **Drops do Nicholas:** a chance de cada arma, gorro e capa (quase todas estimadas), e 12 a 15 candy canes por abate",
-      "🧠 **4 memórias novas:** Falling Icicle, Winter Coat, Thin Ice e Whiteout (tier S, do Nicholas)",
-      "🏷️ **3 títulos novos:** Naughty List, Spire Walker e Seasoned Smith, agora também na busca",
-      "❄️ **Raças:** Snowfolk e Renegade com todos os números, e a Renegade ganhou uma skill nova, a Cane Followup",
-      "🔔 **Detalhes:** cada Silver Bell pendurada devolve 1 candy cane, e dicas novas em Still Burning e A Present for Jonas"
+      "⚔️ **Números do combate:** golpes, dano, alcance e velocidade dos 7 tipos de arma, tempos da esquiva e máximo de parry",
+      "🔨 **Forja:** quantos extras cada tier tem, quanto cada um pode dar e a chance de sair Tier B, A ou S",
+      "💎 **Armas tier Z:** quantas cópias existem de cada uma e a chance de despertar",
+      "🌍 **Eventos do mundo:** Stampede, Merchant Wagon, Elf War e mais 6, agora também na busca",
+      "💾 **Data:** como ganhar, dos chefes até as life skills",
+      "ℹ️ Quase todos esses números vêm do site de fãs link-start.co e ainda não foram conferidos no jogo"
     ]
   },
   "botoes": [
     [
-      "🎄",
-      "Christmas event",
-      "christmas"
+      "⚔️",
+      "Mechanics",
+      "mechanics"
     ],
     [
-      "🧠",
-      "Memories",
+      "💾",
+      "Data",
       "memories"
     ],
     [
-      "📋",
-      "Titles",
-      "mechanics"
+      "🎄",
+      "Christmas event",
+      "christmas"
     ]
   ]
 }
