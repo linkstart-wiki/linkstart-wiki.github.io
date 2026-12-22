@@ -1,50 +1,39 @@
-{"id":"d9c18b4229f4","em":"2026-12-22T19:30:45Z",
+{"id":"df4ee6106300","em":"2026-12-22T19:41:01Z",
   "en": {
-    "titulo": "Roadmap and PvP fixes patch added",
+    "titulo": "15 new memories and updated skill proficiency",
     "itens": [
-      "🗺️ **Roadmap:** sword skill trees and guild base on December 24 at 23:00 UTC, Black Iron Dungeon on January 2, and Floor 4 in January",
-      "⚔️ **Active memories** no longer work in the middle of an attack or sword skill, except the ones that get you out of stun",
-      "🌀 **Maelstrom** stops if it gets parried, and you move slower while spinning",
-      "❄️ **Renegade** race: +5% drop chance, and Frost Breath hits slightly weaker",
-      "📍 Middle mouse button now pings mobs, items and spots. Lock on is just T",
-      "🏦 **Event Tier** weapons can go in your bank and shared bank",
-      "⚙️ New Extra Townsfolk setting and hidden capes. The full list is on the Mechanics page"
+      "🃏 **15 new memories listed**, such as Last Leaf, Samurai, Winterbane and Twelve Bells. Data from link-start.co, not confirmed yet",
+      "🔨 **Awakener:** awakening a Z-tier weapon is 30% more likely to work",
+      "📈 **Sword skills:** new proficiency numbers for one-handed sword and greatsword, plus some S-tier skills",
+      "🎯 New card on how weapon proficiency goes up: 155,548 hits and kills from 0 to 1,000",
+      "🧬 Race chances updated: Varenni 16%, Kaith 15%",
+      "🛡️ Craftsmanship 55 and 60 now have names: Riveted and Mail Links"
     ]
   },
   "es": {
-    "titulo": "Roadmap y parche de correcciones del PvP en la wiki",
+    "titulo": "15 memorias nuevas y competencia de skills actualizada",
     "itens": [
-      "🗺️ **Roadmap:** árboles de sword skills y base del gremio el 24 de diciembre a las 23:00 UTC, Black Iron Dungeon el 2 de enero y Piso 4 en enero",
-      "⚔️ Las **memorias activas** ya no funcionan en medio de un ataque o una sword skill, salvo las que te sacan del stun",
-      "🌀 **Maelstrom** se detiene si la desvían con un parry, y te mueves más lento mientras giras",
-      "❄️ Raza **Renegade**: +5% de probabilidad de botín, y Frost Breath pega un poco menos",
-      "📍 El botón central del ratón ahora marca monstruos, objetos y lugares. Fijar objetivo es solo con T",
-      "🏦 Las armas **Event Tier** pueden ir a tu banco y al compartido",
-      "⚙️ Opción nueva Extra Townsfolk y capas que se pueden ocultar. La lista completa está en la página de Mecánicas"
+      "🃏 **15 memorias nuevas en la lista**, como Last Leaf, Samurai, Winterbane y Twelve Bells. Datos de link-start.co, aún sin confirmar",
+      "🔨 **Awakener:** despertar un arma tier Z tiene un 30% más de probabilidad de funcionar",
+      "📈 **Sword skills:** números nuevos de competencia para espada de una mano y mandoble, y para algunas skills tier S",
+      "🎯 Tarjeta nueva sobre cómo sube la competencia: 155.548 golpes y muertes de 0 a 1.000",
+      "🧬 Probabilidades de raza actualizadas: Varenni 16%, Kaith 15%",
+      "🛡️ Craftsmanship 55 y 60 ya tienen nombre: Riveted y Mail Links"
     ]
   },
   "pt": {
-    "titulo": "Roadmap e patch de correções do PvP na wiki",
+    "titulo": "15 memórias novas e proficiência das skills atualizada",
     "itens": [
-      "🗺️ **Roadmap:** árvores de sword skills e base da guilda em 24 de dezembro, às 20h de Brasília, Black Iron Dungeon em 2 de janeiro e Andar 4 em janeiro",
-      "⚔️ As **memórias ativas** não funcionam mais no meio de um ataque ou de uma sword skill, menos as que tiram você do stun",
-      "🌀 A **Maelstrom** para se alguém aparar ela, e você anda mais devagar enquanto gira",
-      "❄️ Raça **Renegade**: +5% de chance de drop, e o Frost Breath bate um pouco menos",
-      "📍 O botão do meio do mouse agora marca monstros, itens e lugares. Travar a mira é só no T",
-      "🏦 As armas **Event Tier** podem ir para o seu banco e para o dividido",
-      "⚙️ Opção nova Extra Townsfolk e capas que dá para esconder. A lista completa está na página de Mecânicas"
+      "🃏 **15 memórias novas na lista**, como Last Leaf, Samurai, Winterbane e Twelve Bells. Dados do link-start.co, ainda sem confirmação",
+      "🔨 **Awakener:** despertar uma arma tier Z tem 30% mais chance de dar certo",
+      "📈 **Sword skills:** números novos de proficiência para espada de uma mão e espadão, e para algumas skills tier S",
+      "🎯 Cartão novo sobre como a proficiência sobe: 155.548 golpes e abates de 0 a 1.000",
+      "🧬 Chances de raça atualizadas: Varenni 16%, Kaith 15%",
+      "🛡️ Craftsmanship 55 e 60 agora têm nome: Riveted e Mail Links"
     ]
   },
   "botoes": [
-    [
-      "⚔️",
-      "Mechanics",
-      "mechanics"
-    ],
-    [
-      "🧬",
-      "Races",
-      "races"
-    ]
+    ["🃏", "Memories", "memories"],
+    ["⚔️", "Mechanics", "mechanics"]
   ]
 }
