@@ -1,47 +1,50 @@
-{"id":"1954969a7b4f","em":"2026-12-22T03:01:00Z",
+{"id":"d9c18b4229f4","em":"2026-12-22T19:30:45Z",
   "en": {
-    "titulo": "Quests now show how to do each step",
+    "titulo": "Roadmap and PvP fixes patch added",
     "itens": [
-      "📜 **All 248 quests reviewed:** where each monster is, where each item comes from, and what each quest unlocks",
-      "🧭 Main story steps now link to the quest that clears them, and every quest name is clickable",
-      "🎄 The Floor 35 quests now have their steps on the quests page too",
-      "🦌 **Rednose:** Reindeer Bells drop at 0.25%, and the mount runs at 1.5x your sprint",
-      "🏅 New titles listed: **Naughty List** and **Friend of Myujen**",
-      "🔎 Christmas shop items now show up in the search"
+      "🗺️ **Roadmap:** sword skill trees and guild base on December 24 at 23:00 UTC, Black Iron Dungeon on January 2, and Floor 4 in January",
+      "⚔️ **Active memories** no longer work in the middle of an attack or sword skill, except the ones that get you out of stun",
+      "🌀 **Maelstrom** stops if it gets parried, and you move slower while spinning",
+      "❄️ **Renegade** race: +5% drop chance, and Frost Breath hits slightly weaker",
+      "📍 Middle mouse button now pings mobs, items and spots. Lock on is just T",
+      "🏦 **Event Tier** weapons can go in your bank and shared bank",
+      "⚙️ New Extra Townsfolk setting and hidden capes. The full list is on the Mechanics page"
     ]
   },
   "es": {
-    "titulo": "Las misiones ahora explican cada paso",
+    "titulo": "Roadmap y parche de correcciones del PvP en la wiki",
     "itens": [
-      "📜 **Las 248 misiones revisadas:** dónde está cada monstruo, de dónde sale cada objeto y qué desbloquea cada misión",
-      "🧭 Los pasos de la historia llevan a la misión que los resuelve, y cada nombre de misión se puede tocar",
-      "🎄 Las misiones del Piso 35 ahora también tienen sus pasos en la página de misiones",
-      "🦌 **Rednose:** las Reindeer Bells caen con 0,25%, y la montura corre a 1,5x tu carrera",
-      "🏅 Títulos nuevos en la lista: **Naughty List** y **Friend of Myujen**",
-      "🔎 Los objetos de la tienda de Navidad ahora aparecen en la búsqueda"
+      "🗺️ **Roadmap:** árboles de sword skills y base del gremio el 24 de diciembre a las 23:00 UTC, Black Iron Dungeon el 2 de enero y Piso 4 en enero",
+      "⚔️ Las **memorias activas** ya no funcionan en medio de un ataque o una sword skill, salvo las que te sacan del stun",
+      "🌀 **Maelstrom** se detiene si la desvían con un parry, y te mueves más lento mientras giras",
+      "❄️ Raza **Renegade**: +5% de probabilidad de botín, y Frost Breath pega un poco menos",
+      "📍 El botón central del ratón ahora marca monstruos, objetos y lugares. Fijar objetivo es solo con T",
+      "🏦 Las armas **Event Tier** pueden ir a tu banco y al compartido",
+      "⚙️ Opción nueva Extra Townsfolk y capas que se pueden ocultar. La lista completa está en la página de Mecánicas"
     ]
   },
   "pt": {
-    "titulo": "As missões agora explicam cada passo",
+    "titulo": "Roadmap e patch de correções do PvP na wiki",
     "itens": [
-      "📜 **As 248 missões revisadas:** onde fica cada monstro, de onde vem cada item e o que cada missão libera",
-      "🧭 Os passos da história levam para a missão que resolve cada um, e todo nome de missão é clicável",
-      "🎄 As missões do Andar 35 agora também têm o passo a passo na página de missões",
-      "🦌 **Rednose:** as Reindeer Bells caem com 0,25%, e a montaria anda a 1,5x a sua corrida",
-      "🏅 Títulos novos na lista: **Naughty List** e **Friend of Myujen**",
-      "🔎 Os itens da loja de Natal agora aparecem na busca"
+      "🗺️ **Roadmap:** árvores de sword skills e base da guilda em 24 de dezembro, às 20h de Brasília, Black Iron Dungeon em 2 de janeiro e Andar 4 em janeiro",
+      "⚔️ As **memórias ativas** não funcionam mais no meio de um ataque ou de uma sword skill, menos as que tiram você do stun",
+      "🌀 A **Maelstrom** para se alguém aparar ela, e você anda mais devagar enquanto gira",
+      "❄️ Raça **Renegade**: +5% de chance de drop, e o Frost Breath bate um pouco menos",
+      "📍 O botão do meio do mouse agora marca monstros, itens e lugares. Travar a mira é só no T",
+      "🏦 As armas **Event Tier** podem ir para o seu banco e para o dividido",
+      "⚙️ Opção nova Extra Townsfolk e capas que dá para esconder. A lista completa está na página de Mecânicas"
     ]
   },
   "botoes": [
     [
-      "📜",
-      "Quests",
-      "quests"
+      "⚔️",
+      "Mechanics",
+      "mechanics"
     ],
     [
-      "🎄",
-      "Christmas event",
-      "christmas"
+      "🧬",
+      "Races",
+      "races"
     ]
   ]
 }
