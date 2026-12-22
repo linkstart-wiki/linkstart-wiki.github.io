@@ -1,44 +1,47 @@
-{"id":"557c9a422edb","em":"2026-12-21T21:45:06Z",
+{"id":"1954969a7b4f","em":"2026-12-22T03:01:00Z",
   "en": {
-    "titulo": "Christmas Eve: empowered Nicholas and 2x drops",
+    "titulo": "Quests now show how to do each step",
     "itens": [
-      "🎅 **Empowered Nicholas** lands <t:1798156800:F> (<t:1798156800:R>), at the giant fir in Myujen, with **2x drop rates**",
-      "🍬 **Double candy canes** from monsters in Santa hats, from <t:1798156500:f> to <t:1798243200:f>",
-      "🏅 Everyone in the game when he lands for the first time gets a **Christmas Eve title** that can't be earned again",
-      "⏰ Fixed: the wiki had the wrong start time for the double drops",
-      "❄️ **Snowfolk:** effects confirmed in game"
+      "📜 **All 248 quests reviewed:** where each monster is, where each item comes from, and what each quest unlocks",
+      "🧭 Main story steps now link to the quest that clears them, and every quest name is clickable",
+      "🎄 The Floor 35 quests now have their steps on the quests page too",
+      "🦌 **Rednose:** Reindeer Bells drop at 0.25%, and the mount runs at 1.5x your sprint",
+      "🏅 New titles listed: **Naughty List** and **Friend of Myujen**",
+      "🔎 Christmas shop items now show up in the search"
     ]
   },
   "es": {
-    "titulo": "Nochebuena: Nicholas fortalecido y drops x2",
+    "titulo": "Las misiones ahora explican cada paso",
     "itens": [
-      "🎅 **Nicholas fortalecido** baja <t:1798156800:F> (<t:1798156800:R>), en el abeto gigante de Myujen, con **el doble de probabilidad de drop**",
-      "🍬 **El doble de candy canes** de los monstruos con gorro de Papá Noel, de <t:1798156500:f> a <t:1798243200:f>",
-      "🏅 Quien esté en el juego cuando baje por primera vez gana un **título de Nochebuena** que no vuelve nunca más",
-      "⏰ Corregido: la wiki tenía mal la hora de inicio de los drops dobles",
-      "❄️ **Snowfolk:** efectos confirmados en el juego"
+      "📜 **Las 248 misiones revisadas:** dónde está cada monstruo, de dónde sale cada objeto y qué desbloquea cada misión",
+      "🧭 Los pasos de la historia llevan a la misión que los resuelve, y cada nombre de misión se puede tocar",
+      "🎄 Las misiones del Piso 35 ahora también tienen sus pasos en la página de misiones",
+      "🦌 **Rednose:** las Reindeer Bells caen con 0,25%, y la montura corre a 1,5x tu carrera",
+      "🏅 Títulos nuevos en la lista: **Naughty List** y **Friend of Myujen**",
+      "🔎 Los objetos de la tienda de Navidad ahora aparecen en la búsqueda"
     ]
   },
   "pt": {
-    "titulo": "Véspera de Natal: Nicholas fortalecido e drops em dobro",
+    "titulo": "As missões agora explicam cada passo",
     "itens": [
-      "🎅 **Nicholas fortalecido** desce <t:1798156800:F> (<t:1798156800:R>), no pinheiro gigante de Myujen, com **o dobro da chance de drop**",
-      "🍬 **O dobro de candy canes** dos monstros com gorro de Papai Noel, de <t:1798156500:f> até <t:1798243200:f>",
-      "🏅 Quem estiver no jogo quando ele descer pela primeira vez ganha um **título de Véspera de Natal** que não volta mais",
-      "⏰ Corrigido: a wiki estava com o horário errado do começo dos drops em dobro",
-      "❄️ **Snowfolk:** efeitos confirmados no jogo"
+      "📜 **As 248 missões revisadas:** onde fica cada monstro, de onde vem cada item e o que cada missão libera",
+      "🧭 Os passos da história levam para a missão que resolve cada um, e todo nome de missão é clicável",
+      "🎄 As missões do Andar 35 agora também têm o passo a passo na página de missões",
+      "🦌 **Rednose:** as Reindeer Bells caem com 0,25%, e a montaria anda a 1,5x a sua corrida",
+      "🏅 Títulos novos na lista: **Naughty List** e **Friend of Myujen**",
+      "🔎 Os itens da loja de Natal agora aparecem na busca"
     ]
   },
   "botoes": [
     [
+      "📜",
+      "Quests",
+      "quests"
+    ],
+    [
       "🎄",
       "Christmas event",
       "christmas"
-    ],
-    [
-      "❄️",
-      "Races",
-      "races"
     ]
   ]
 }
