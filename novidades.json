@@ -1,39 +1,36 @@
-{"id":"28147d57704a","em":"2026-12-23T01:41:44Z",
+{"id":"83b2dc287834","em":"2026-12-23T02:09:20Z",
   "en": {
-    "titulo": "Big fix day on the wiki",
+    "titulo": "Ready for December 24: Skill Trees and Guild Base",
     "itens": [
-      "🎟️ **FLOOR3 and BETA codes expired.** Active ones: CHRISTMAS and RELEASE (5 Race Rerolls and 15 candy canes)",
-      "💾 **Saved builds no longer vanish** if you use the same account on your PC and phone",
-      "🔎 The search now finds the Meta Builds: try dps, tank or luck",
-      "🧪 Recipes added for Pine Tar, Oak Resin, Hallowed Gem and the metal ingots, plus fishing levels for 5 fish",
-      "⚔️ **Drops fixed:** Candycane is 0.05%, and Stormcrown is forged, no longer an Asterius drop",
-      "📸 You can now send Floor 35 items, memories and NPCs on the Community page"
+      "🌳 **New Skill Trees page:** what was announced, what changes and the skills of each weapon",
+      "🏰 **New Guild Base page:** price, who can buy it, the buildings and how guilds work",
+      "🧮 A calculator shows how much Col each member puts in to reach the guild's goal",
+      "⏳ Both pages count down to the update in your local time",
+      "📸 Playing on day one? Send us screenshots of the trees and the base, and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "Día de arreglos en la wiki",
+    "titulo": "Listos para el 24 de diciembre: Árboles de skills y Base del gremio",
     "itens": [
-      "🎟️ **Los códigos FLOOR3 y BETA vencieron.** Activos: CHRISTMAS y RELEASE (5 Race Rerolls y 15 candy canes)",
-      "💾 **Las builds guardadas ya no se pierden** si usas la misma cuenta en la PC y en el celular",
-      "🔎 La búsqueda ahora encuentra las Meta Builds: prueba dps, tank o luck",
-      "🧪 Recetas de Pine Tar, Oak Resin, Hallowed Gem y los lingotes de metal, y el nivel de pesca de 5 peces",
-      "⚔️ **Drops corregidos:** Candycane es 0,05%, y Stormcrown se forja, ya no cae de Asterius",
-      "📸 Ya puedes enviar objetos del Piso 35, memorias y NPCs en la página Comunidad"
+      "🌳 **Página nueva, Árboles de skills:** lo que se anunció, qué cambia y las skills de cada arma",
+      "🏰 **Página nueva, Base del gremio:** precio, quién puede comprarla, las construcciones y cómo funciona el gremio",
+      "🧮 Una calculadora muestra cuánto Col pone cada miembro para llegar a la meta del gremio",
+      "⏳ Las dos páginas tienen cuenta atrás en tu hora local",
+      "📸 ¿Vas a jugar el primer día? Manda capturas de los árboles y de la base, y tu nombre entra en la wiki"
     ]
   },
   "pt": {
-    "titulo": "Dia de consertos na wiki",
+    "titulo": "Prontos para 24 de dezembro: Árvores de skills e Base da guilda",
     "itens": [
-      "🎟️ **Os códigos FLOOR3 e BETA expiraram.** Ativos: CHRISTMAS e RELEASE (5 Race Rerolls e 15 candy canes)",
-      "💾 **As builds salvas não somem mais** se você usa a mesma conta no PC e no celular",
-      "🔎 A busca agora acha as Meta Builds: tente dps, tank ou sorte",
-      "🧪 Entraram as receitas da Pine Tar, da Oak Resin, da Hallowed Gem e das barras de metal, e o nível de pesca de 5 peixes",
-      "⚔️ **Drops corrigidos:** a Candycane é 0,05%, e a Stormcrown é forjada, não cai mais do Asterius",
-      "📸 Já dá para mandar item do Andar 35, memória e NPC na página Comunidade"
+      "🌳 **Página nova, Árvores de skills:** o que foi anunciado, o que muda e as skills de cada arma",
+      "🏰 **Página nova, Base da guilda:** preço, quem pode comprar, as construções e como a guilda funciona",
+      "🧮 Uma calculadora mostra quanto Col cada membro põe para chegar na meta da guilda",
+      "⏳ As duas páginas têm contagem no seu horário",
+      "📸 Vai jogar no primeiro dia? Mande prints das árvores e da base, e seu nome entra na wiki"
     ]
   },
   "botoes": [
-    ["🎟️", "Codes", "codes"],
-    ["⚔️", "Meta Builds", "builds"]
+    ["🌳", "Skill Trees", "skill-trees"],
+    ["🏰", "Guild Base", "guild-base"]
   ]
 }
