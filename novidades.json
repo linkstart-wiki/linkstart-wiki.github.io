@@ -1,39 +1,39 @@
-{"id":"df4ee6106300","em":"2026-12-22T19:41:01Z",
+{"id":"28147d57704a","em":"2026-12-23T01:41:44Z",
   "en": {
-    "titulo": "15 new memories and updated skill proficiency",
+    "titulo": "Big fix day on the wiki",
     "itens": [
-      "🃏 **15 new memories listed**, such as Last Leaf, Samurai, Winterbane and Twelve Bells. Data from link-start.co, not confirmed yet",
-      "🔨 **Awakener:** awakening a Z-tier weapon is 30% more likely to work",
-      "📈 **Sword skills:** new proficiency numbers for one-handed sword and greatsword, plus some S-tier skills",
-      "🎯 New card on how weapon proficiency goes up: 155,548 hits and kills from 0 to 1,000",
-      "🧬 Race chances updated: Varenni 16%, Kaith 15%",
-      "🛡️ Craftsmanship 55 and 60 now have names: Riveted and Mail Links"
+      "🎟️ **FLOOR3 and BETA codes expired.** Active ones: CHRISTMAS and RELEASE (5 Race Rerolls and 15 candy canes)",
+      "💾 **Saved builds no longer vanish** if you use the same account on your PC and phone",
+      "🔎 The search now finds the Meta Builds: try dps, tank or luck",
+      "🧪 Recipes added for Pine Tar, Oak Resin, Hallowed Gem and the metal ingots, plus fishing levels for 5 fish",
+      "⚔️ **Drops fixed:** Candycane is 0.05%, and Stormcrown is forged, no longer an Asterius drop",
+      "📸 You can now send Floor 35 items, memories and NPCs on the Community page"
     ]
   },
   "es": {
-    "titulo": "15 memorias nuevas y competencia de skills actualizada",
+    "titulo": "Día de arreglos en la wiki",
     "itens": [
-      "🃏 **15 memorias nuevas en la lista**, como Last Leaf, Samurai, Winterbane y Twelve Bells. Datos de link-start.co, aún sin confirmar",
-      "🔨 **Awakener:** despertar un arma tier Z tiene un 30% más de probabilidad de funcionar",
-      "📈 **Sword skills:** números nuevos de competencia para espada de una mano y mandoble, y para algunas skills tier S",
-      "🎯 Tarjeta nueva sobre cómo sube la competencia: 155.548 golpes y muertes de 0 a 1.000",
-      "🧬 Probabilidades de raza actualizadas: Varenni 16%, Kaith 15%",
-      "🛡️ Craftsmanship 55 y 60 ya tienen nombre: Riveted y Mail Links"
+      "🎟️ **Los códigos FLOOR3 y BETA vencieron.** Activos: CHRISTMAS y RELEASE (5 Race Rerolls y 15 candy canes)",
+      "💾 **Las builds guardadas ya no se pierden** si usas la misma cuenta en la PC y en el celular",
+      "🔎 La búsqueda ahora encuentra las Meta Builds: prueba dps, tank o luck",
+      "🧪 Recetas de Pine Tar, Oak Resin, Hallowed Gem y los lingotes de metal, y el nivel de pesca de 5 peces",
+      "⚔️ **Drops corregidos:** Candycane es 0,05%, y Stormcrown se forja, ya no cae de Asterius",
+      "📸 Ya puedes enviar objetos del Piso 35, memorias y NPCs en la página Comunidad"
     ]
   },
   "pt": {
-    "titulo": "15 memórias novas e proficiência das skills atualizada",
+    "titulo": "Dia de consertos na wiki",
     "itens": [
-      "🃏 **15 memórias novas na lista**, como Last Leaf, Samurai, Winterbane e Twelve Bells. Dados do link-start.co, ainda sem confirmação",
-      "🔨 **Awakener:** despertar uma arma tier Z tem 30% mais chance de dar certo",
-      "📈 **Sword skills:** números novos de proficiência para espada de uma mão e espadão, e para algumas skills tier S",
-      "🎯 Cartão novo sobre como a proficiência sobe: 155.548 golpes e abates de 0 a 1.000",
-      "🧬 Chances de raça atualizadas: Varenni 16%, Kaith 15%",
-      "🛡️ Craftsmanship 55 e 60 agora têm nome: Riveted e Mail Links"
+      "🎟️ **Os códigos FLOOR3 e BETA expiraram.** Ativos: CHRISTMAS e RELEASE (5 Race Rerolls e 15 candy canes)",
+      "💾 **As builds salvas não somem mais** se você usa a mesma conta no PC e no celular",
+      "🔎 A busca agora acha as Meta Builds: tente dps, tank ou sorte",
+      "🧪 Entraram as receitas da Pine Tar, da Oak Resin, da Hallowed Gem e das barras de metal, e o nível de pesca de 5 peixes",
+      "⚔️ **Drops corrigidos:** a Candycane é 0,05%, e a Stormcrown é forjada, não cai mais do Asterius",
+      "📸 Já dá para mandar item do Andar 35, memória e NPC na página Comunidade"
     ]
   },
   "botoes": [
-    ["🃏", "Memories", "memories"],
-    ["⚔️", "Mechanics", "mechanics"]
+    ["🎟️", "Codes", "codes"],
+    ["⚔️", "Meta Builds", "builds"]
   ]
 }
