@@ -1,36 +1,43 @@
-{"id":"83b2dc287834","em":"2026-12-23T02:09:20Z",
+{"id":"910166ade062","em":"2026-12-24T22:30:36Z",
   "en": {
-    "titulo": "Ready for December 24: Skill Trees and Guild Base",
+    "titulo": "Full check-up: new info and fixes",
     "itens": [
-      "🌳 **New Skill Trees page:** what was announced, what changes and the skills of each weapon",
-      "🏰 **New Guild Base page:** price, who can buy it, the buildings and how guilds work",
-      "🧮 A calculator shows how much Col each member puts in to reach the guild's goal",
-      "⏳ Both pages count down to the update in your local time",
-      "📸 Playing on day one? Send us screenshots of the trees and the base, and your name goes on the wiki"
+      "⛓️ **Black Iron Dungeon:** opens January 2 at 23:00 UTC, and the Roblox event says \"Level Cap 50\"",
+      "🧠 **Memories:** Drilled Forms added (seen on link-start.co, not confirmed yet), and where Uninvited Guest, Frostbite, Quick Hands and Open Wounds drop",
+      "⚔️ **Bosses:** the phase 2 moves of Illfang, Nephila, Asterius and Baran",
+      "🍳 **Recipes:** the level each one asks for, and the second recipe for Ancient Resin",
+      "🏃 **Mechanics:** how sprinting, jumping and mounts work, plus the guild capes",
+      "🔧 **Fixed:** 8 sell prices, the low HP tip and Reindeer levels",
+      "📸 Skill trees and guild bases arrive today: send us screenshots and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "Listos para el 24 de diciembre: Árboles de skills y Base del gremio",
+    "titulo": "Revisión completa: información nueva y correcciones",
     "itens": [
-      "🌳 **Página nueva, Árboles de skills:** lo que se anunció, qué cambia y las skills de cada arma",
-      "🏰 **Página nueva, Base del gremio:** precio, quién puede comprarla, las construcciones y cómo funciona el gremio",
-      "🧮 Una calculadora muestra cuánto Col pone cada miembro para llegar a la meta del gremio",
-      "⏳ Las dos páginas tienen cuenta atrás en tu hora local",
-      "📸 ¿Vas a jugar el primer día? Manda capturas de los árboles y de la base, y tu nombre entra en la wiki"
+      "⛓️ **Black Iron Dungeon:** abre el 2 de enero a las 23:00 UTC, y el evento de Roblox dice \"Level Cap 50\"",
+      "🧠 **Memorias:** entró Drilled Forms (vista en link-start.co, todavía sin confirmar) y dónde caen Uninvited Guest, Frostbite, Quick Hands y Open Wounds",
+      "⚔️ **Jefes:** los golpes de la fase 2 de Illfang, Nephila, Asterius y Baran",
+      "🍳 **Recetas:** el nivel que pide cada una y la segunda receta de Ancient Resin",
+      "🏃 **Mecánicas:** cómo funcionan correr, saltar y las monturas, y las capas del gremio",
+      "🔧 **Corregido:** 8 precios de venta, el consejo de HP bajo y los niveles de Reindeer",
+      "📸 Los árboles de skills y las bases del gremio llegan hoy: manda capturas y tu nombre entra en la wiki"
     ]
   },
   "pt": {
-    "titulo": "Prontos para 24 de dezembro: Árvores de skills e Base da guilda",
+    "titulo": "Conferida geral: informação nova e consertos",
     "itens": [
-      "🌳 **Página nova, Árvores de skills:** o que foi anunciado, o que muda e as skills de cada arma",
-      "🏰 **Página nova, Base da guilda:** preço, quem pode comprar, as construções e como a guilda funciona",
-      "🧮 Uma calculadora mostra quanto Col cada membro põe para chegar na meta da guilda",
-      "⏳ As duas páginas têm contagem no seu horário",
-      "📸 Vai jogar no primeiro dia? Mande prints das árvores e da base, e seu nome entra na wiki"
+      "⛓️ **Black Iron Dungeon:** abre em 2 de janeiro às 23:00 UTC (20h em Brasília), e o evento no Roblox diz \"Level Cap 50\"",
+      "🧠 **Memórias:** entrou a Drilled Forms (vista no link-start.co, ainda sem confirmação) e de onde caem Uninvited Guest, Frostbite, Quick Hands e Open Wounds",
+      "⚔️ **Chefes:** os golpes da fase 2 do Illfang, da Nephila, do Asterius e do Baran",
+      "🍳 **Receitas:** o nível que cada uma pede e a segunda receita da Ancient Resin",
+      "🏃 **Mecânicas:** como funcionam correr, pular e montar, e as capas da guilda",
+      "🔧 **Consertado:** 8 preços de venda, a dica de HP baixo e os níveis da Reindeer",
+      "📸 As árvores de skills e as bases de guilda chegam hoje: mande prints e seu nome entra na wiki"
     ]
   },
   "botoes": [
-    ["🌳", "Skill Trees", "skill-trees"],
-    ["🏰", "Guild Base", "guild-base"]
+    ["🧠", "Memories", "memories"],
+    ["⚔️", "Bestiary", "bestiary"],
+    ["🏃", "Mechanics", "mechanics"]
   ]
 }
