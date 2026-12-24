@@ -1,43 +1,44 @@
-{"id":"910166ade062","em":"2026-12-24T22:30:36Z",
+{"id":"debee15d13ab","em":"2026-12-24T23:39:11Z",
   "en": {
-    "titulo": "Full check-up: new info and fixes",
+    "titulo": "Update 4.0 is on the wiki",
     "itens": [
-      "⛓️ **Black Iron Dungeon:** opens January 2 at 23:00 UTC, and the Roblox event says \"Level Cap 50\"",
-      "🧠 **Memories:** Drilled Forms added (seen on link-start.co, not confirmed yet), and where Uninvited Guest, Frostbite, Quick Hands and Open Wounds drop",
-      "⚔️ **Bosses:** the phase 2 moves of Illfang, Nephila, Asterius and Baran",
-      "🍳 **Recipes:** the level each one asks for, and the second recipe for Ancient Resin",
-      "🏃 **Mechanics:** how sprinting, jumping and mounts work, plus the guild capes",
-      "🔧 **Fixed:** 8 sell prices, the low HP tip and Reindeer levels",
-      "📸 Skill trees and guild bases arrive today: send us screenshots and your name goes on the wiki"
+      "🌳 **Skill Trees:** 1 Skill Point every 10 proficiency, 1 Major per weapon and what ranks up your skills",
+      "🧠 **No more weapon memories:** the wiki kept the old list for each weapon, because many moved into the trees",
+      "🏰 **Guild Base:** the Guild Hub, how to buy it, weekly contracts and guild tier",
+      "⚔️ **Combat:** crits at 1.25x, skills with 40+ damage hit less, bosses with 10% less HP",
+      "🧮 **Meta Builds redone:** more flat damage now that crits are weaker, and the calculator follows the new rules",
+      "🎒 You drop 25% of your items when you die, and Jade and Onyx cost 20 War Merit",
+      "📸 We still need screenshots of each tree and of the guild base. Send them and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "Revisión completa: información nueva y correcciones",
+    "titulo": "El Update 4.0 ya está en la wiki",
     "itens": [
-      "⛓️ **Black Iron Dungeon:** abre el 2 de enero a las 23:00 UTC, y el evento de Roblox dice \"Level Cap 50\"",
-      "🧠 **Memorias:** entró Drilled Forms (vista en link-start.co, todavía sin confirmar) y dónde caen Uninvited Guest, Frostbite, Quick Hands y Open Wounds",
-      "⚔️ **Jefes:** los golpes de la fase 2 de Illfang, Nephila, Asterius y Baran",
-      "🍳 **Recetas:** el nivel que pide cada una y la segunda receta de Ancient Resin",
-      "🏃 **Mecánicas:** cómo funcionan correr, saltar y las monturas, y las capas del gremio",
-      "🔧 **Corregido:** 8 precios de venta, el consejo de HP bajo y los niveles de Reindeer",
-      "📸 Los árboles de skills y las bases del gremio llegan hoy: manda capturas y tu nombre entra en la wiki"
+      "🌳 **Árboles de skills:** 1 Skill Point cada 10 de competencia, 1 Major por arma y qué sube el rango de tus skills",
+      "🧠 **Se acabaron las memorias de arma:** la wiki guardó la lista antigua de cada arma, porque muchas pasaron a los árboles",
+      "🏰 **Base del gremio:** el Guild Hub, cómo comprarla, los contratos semanales y el tier del gremio",
+      "⚔️ **Combate:** crítico a 1,25x, las skills de 40 o más de daño pegan menos, jefes con 10% menos de HP",
+      "🧮 **Meta Builds rehechas:** más daño fijo ahora que el crítico es más débil, y la calculadora sigue las reglas nuevas",
+      "🎒 Al morir sueltas el 25% de tus objetos, y Jade y Onyx cuestan 20 de War Merit",
+      "📸 Todavía faltan capturas de cada árbol y de la base del gremio. Mándalas y tu nombre entra en la wiki"
     ]
   },
   "pt": {
-    "titulo": "Conferida geral: informação nova e consertos",
+    "titulo": "O Update 4.0 já está na wiki",
     "itens": [
-      "⛓️ **Black Iron Dungeon:** abre em 2 de janeiro às 23:00 UTC (20h em Brasília), e o evento no Roblox diz \"Level Cap 50\"",
-      "🧠 **Memórias:** entrou a Drilled Forms (vista no link-start.co, ainda sem confirmação) e de onde caem Uninvited Guest, Frostbite, Quick Hands e Open Wounds",
-      "⚔️ **Chefes:** os golpes da fase 2 do Illfang, da Nephila, do Asterius e do Baran",
-      "🍳 **Receitas:** o nível que cada uma pede e a segunda receita da Ancient Resin",
-      "🏃 **Mecânicas:** como funcionam correr, pular e montar, e as capas da guilda",
-      "🔧 **Consertado:** 8 preços de venda, a dica de HP baixo e os níveis da Reindeer",
-      "📸 As árvores de skills e as bases de guilda chegam hoje: mande prints e seu nome entra na wiki"
+      "🌳 **Árvores de skills:** 1 Skill Point a cada 10 de proficiência, 1 Major por arma e o que sobe o rank das skills",
+      "🧠 **Acabaram as memórias de arma:** a wiki guardou a lista antiga de cada arma, porque muitas foram para as árvores",
+      "🏰 **Base da guilda:** o Guild Hub, como comprar, os contratos da semana e o tier da guilda",
+      "⚔️ **Combate:** crítico a 1,25x, skills de 40 ou mais de dano batem menos, chefes com 10% menos HP",
+      "🧮 **Meta Builds refeitas:** mais dano fixo agora que o crítico é menor, e a calculadora segue as regras novas",
+      "🎒 Ao morrer você derruba 25% dos itens, e Jade e Onyx custam 20 de War Merit",
+      "📸 Ainda faltam prints de cada árvore e da base da guilda. Mande e seu nome entra na wiki"
     ]
   },
   "botoes": [
-    ["🧠", "Memories", "memories"],
-    ["⚔️", "Bestiary", "bestiary"],
-    ["🏃", "Mechanics", "mechanics"]
+    ["🌳", "Skill Trees", "skill-trees"],
+    ["🏰", "Guild Base", "guild-base"],
+    ["⚔️", "Update 4.0", "mechanics"],
+    ["🧮", "Meta Builds", "builds"]
   ]
 }
