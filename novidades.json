@@ -1,52 +1,52 @@
-{"id":"7f2212873599","em":"2026-12-25T01:33:42Z",
+{"id":"2c673b360559","em":"2026-12-25T09:55:45Z",
   "en": {
-    "titulo": "Empowered Nicholas nerf and Renegade buff",
+    "titulo": "All 7 sword skill trees are on the wiki",
     "itens": [
-      "🎅 **Empowered Nicholas** has less HP: the bonus went from +70% to +20%",
-      "🧣 The **Crimson Renegade's Cape** (2% from empowered Nicholas) drops now. Have proof you should have gotten one? Open a life restore request with the game team",
-      "❄️ **Renegade race:** each Frost Breath hit gives you an ice shield worth 3% of your max HP for 8 s, even on bosses. Cane Followup went from 3% to 6%",
-      "🏰 Guild bases: themes, fog and the Stone Keep training area were fixed",
-      "⚡ Less lag: fewer effects from other players, and you only see your own pet and the 2 nearest",
-      "📸 Got the Crimson Renegade's Cape? Send a screenshot of its bonuses and your name goes on the wiki"
+      "🌳 **Skill trees:** every sword skill, upgrade and Major of all 7 weapons, with cost, proficiency and what it does",
+      "📈 Each upgrade shows its value at 0, 25, 50, 75 and 100 points in its stat",
+      "🧭 **Meta Builds** now have a route for all 100 Skill Points, for each weapon",
+      "🔎 Search any skill, upgrade or Major and the wiki opens the right spot in the tree",
+      "❄️ **Renegade** only counts for the character that bought it. A Race Reroll replaces it",
+      "📸 Tree data comes from link-start.co. Boss skills are still missing: found one? Send a screenshot and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "Nerf al Nicholas fortalecido y mejora de Renegade",
+    "titulo": "Los 7 árboles de sword skills ya están en la wiki",
     "itens": [
-      "🎅 El **Nicholas fortalecido** tiene menos HP: el extra bajó de +70% a +20%",
-      "🧣 La **Crimson Renegade's Cape** (2% del Nicholas fortalecido) ya cae. ¿Tienes la prueba de que debías recibir una? Abre una solicitud de life restore con el equipo del juego",
-      "❄️ **Raza Renegade:** cada golpe del Frost Breath te da un escudo de hielo del 3% de tu HP máx. durante 8 s, también contra jefes. Cane Followup subió de 3% a 6%",
-      "🏰 Bases del gremio: se corrigieron los temas, la niebla y la zona de entrenamiento del Stone Keep",
-      "⚡ Menos lag: menos efectos de otros jugadores, y solo ves tu mascota y las 2 más cercanas",
-      "📸 ¿Te salió la Crimson Renegade's Cape? Manda la captura de sus bonos y tu nombre entra en la wiki"
+      "🌳 **Árboles de skills:** todas las sword skills, mejoras y Majors de las 7 armas, con costo, competencia y lo que hacen",
+      "📈 Cada mejora muestra su valor con 0, 25, 50, 75 y 100 puntos en su atributo",
+      "🧭 Las **Meta Builds** ahora tienen una ruta para los 100 Skill Points, para cada arma",
+      "🔎 Busca cualquier skill, mejora o Major y la wiki abre el lugar exacto del árbol",
+      "❄️ **Renegade** solo vale para el personaje que la compró. Un Race Reroll la cambia",
+      "📸 Los datos de los árboles son de link-start.co. Faltan las skills de jefe: ¿encontraste una? Envía la captura y tu nombre entra en la wiki"
     ]
   },
   "pt": {
-    "titulo": "Nerf no Nicholas fortalecido e buff na Renegade",
+    "titulo": "As 7 árvores de sword skills estão na wiki",
     "itens": [
-      "🎅 O **Nicholas fortalecido** tem menos HP: o extra caiu de +70% para +20%",
-      "🧣 A **Crimson Renegade's Cape** (2% do Nicholas fortalecido) agora cai. Tem a prova de que devia ter ganhado uma? Abra um pedido de life restore com a equipe do jogo",
-      "❄️ **Raça Renegade:** cada acerto do Frost Breath dá um escudo de gelo de 3% do seu HP máx. por 8 s, até em chefes. O Cane Followup foi de 3% para 6%",
-      "🏰 Bases da guilda: os temas, a neblina e a área de treino do Stone Keep foram corrigidos",
-      "⚡ Menos lag: menos efeitos dos outros jogadores, e você só vê o seu pet e os 2 mais próximos",
-      "📸 Pegou a Crimson Renegade's Cape? Mande o print dos bônus dela e seu nome entra na wiki"
+      "🌳 **Árvores de skills:** todas as sword skills, melhorias e Majors das 7 armas, com custo, proficiência e o que cada uma faz",
+      "📈 Cada melhoria mostra o valor com 0, 25, 50, 75 e 100 pontos no atributo dela",
+      "🧭 As **Meta Builds** agora têm a rota dos 100 Skill Points, para cada arma",
+      "🔎 Busque qualquer skill, melhoria ou Major e a wiki abre o lugar certo da árvore",
+      "❄️ A **Renegade** vale só para o personagem que comprou. Um Race Reroll troca ela",
+      "📸 Os dados das árvores são do link-start.co. Faltam as skills de chefe: achou uma? Mande o print e seu nome entra na wiki"
     ]
   },
   "botoes": [
     [
-      "🎄",
-      "Christmas event",
-      "christmas"
+      "🌳",
+      "Skill trees",
+      "skill-trees"
     ],
     [
-      "❄️",
-      "Races",
-      "races"
+      "🧭",
+      "Meta Builds",
+      "builds"
     ],
     [
-      "📜",
-      "Patch notes",
-      "mechanics"
+      "📸",
+      "What's missing",
+      "missing"
     ]
   ]
 }
