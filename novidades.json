@@ -1,43 +1,43 @@
-{"id":"0e076585365b","em":"2026-12-26T00:06:49Z",
+{"id":"1098bf71b55a","em":"2026-12-26T21:27:47Z",
   "en": {
-    "titulo": "Tame chance for each creature, and more than 70 fixes",
+    "titulo": "Monster memories, controls and about 60 fixes",
     "itens": [
-      "🐾 **Taming:** each creature now has its own chance. Truffle Mole is 25% with Beast Tamer and 2.5% without, Storm Hornet is 1% and 0.1%",
-      "🔧 We reread the whole wiki, card by card, and fixed more than 70 mistakes",
-      "🛒 Item cards now show **every shop** and **every quest** that gives the item, not just the first 8",
-      "📜 Quests now point to the right monster, the right place and the shop in the same town",
-      "🧭 **Meta Builds:** the minimum level now counts the stat points each memory needs",
-      "🎄 Christmas Eve is over: the **Crimson Renegade's Cape** no longer drops. The event runs until December 28",
-      "📸 Got the active memory **Cut Free**? We still don't know what it does. Send a screenshot and your name goes on the wiki"
+      "🎄 **Christmas:** the event ends on December 28 at 1 AM in New York (06:00 UTC). The last full day is the 27th",
+      "🧠 Monster cards now show the **memories they can drop**",
+      "🛡️ Shields show **Parry** again: it came back in Patch 3.2",
+      "🎮 Controls: sprint, crouch, switch target and quick heal, from link-start.co",
+      "🛒 Item cards and the farm planner now point to the shop or the common monster first",
+      "🌊 **Floor 4:** canals and rivers, and the town is called Rovia, from the official badge",
+      "📸 The game was updated twice today and we haven't found the notes. Got them? Send them and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "Probabilidad de domar de cada criatura, y más de 70 correcciones",
+    "titulo": "Memorias de los monstruos, controles y unas 60 correcciones",
     "itens": [
-      "🐾 **Domar:** cada criatura ahora tiene su propia probabilidad. Truffle Mole es 25% con Beast Tamer y 2,5% sin él, Storm Hornet es 1% y 0,1%",
-      "🔧 Releímos toda la wiki, ficha por ficha, y corregimos más de 70 errores",
-      "🛒 Las fichas de objetos ahora muestran **todas las tiendas** y **todas las misiones** que dan el objeto, no solo las primeras 8",
-      "📜 Las misiones ahora señalan el monstruo correcto, el lugar correcto y la tienda de la misma ciudad",
-      "🧭 **Meta Builds:** el nivel mínimo ahora cuenta los puntos de atributo que pide cada memoria",
-      "🎄 La Nochebuena ya terminó: la **Crimson Renegade's Cape** ya no cae. El evento sigue hasta el 28 de diciembre",
-      "📸 ¿Tienes la memoria activa **Cut Free**? Todavía no sabemos qué hace. Manda la captura y tu nombre entra en la wiki"
+      "🎄 **Navidad:** el evento termina el 28 de diciembre a las 3 h en Buenos Aires (06:00 UTC). El último día completo es el 27",
+      "🧠 Las fichas de los monstruos ahora muestran las **memorias que pueden soltar**",
+      "🛡️ Los escudos vuelven a mostrar el **Parry**: volvió en el Patch 3.2",
+      "🎮 Controles: correr, agacharse, cambiar de objetivo y cura rápida, según link-start.co",
+      "🛒 Las fichas de objetos y el plan de farmeo ahora indican primero la tienda o el monstruo común",
+      "🌊 **Piso 4:** canales y ríos, y la ciudad se llama Rovia, según la insignia oficial",
+      "📸 El juego se actualizó dos veces hoy y no encontramos las notas. ¿Las tienes? Mándalas y tu nombre entra en la wiki"
     ]
   },
   "pt": {
-    "titulo": "Chance de domar de cada criatura, e mais de 70 correções",
+    "titulo": "Memórias dos monstros, controles e umas 60 correções",
     "itens": [
-      "🐾 **Domar:** cada criatura agora tem a própria chance. A Truffle Mole é 25% com Beast Tamer e 2,5% sem, a Storm Hornet é 1% e 0,1%",
-      "🔧 Relemos a wiki inteira, ficha por ficha, e corrigimos mais de 70 erros",
-      "🛒 As fichas dos itens agora mostram **todas as lojas** e **todas as missões** que dão o item, e não só as 8 primeiras",
-      "📜 As missões agora apontam o monstro certo, o lugar certo e a loja da mesma cidade",
-      "🧭 **Meta Builds:** o nível mínimo agora conta os pontos de atributo que cada memória pede",
-      "🎄 A Véspera de Natal acabou: a **Crimson Renegade's Cape** não cai mais. O evento vai até 28 de dezembro",
-      "📸 Tem a memória ativa **Cut Free**? Ainda não sabemos o que ela faz. Mande o print e seu nome entra na wiki"
+      "🎄 **Natal:** o evento acaba em 28 de dezembro, às 3h em Brasília (6h UTC). O último dia inteiro é 27",
+      "🧠 As fichas dos monstros agora mostram as **memórias que eles podem soltar**",
+      "🛡️ Os escudos voltaram a mostrar o **Parry**: ele voltou no Patch 3.2",
+      "🎮 Controles: correr, agachar, trocar de alvo e cura rápida, pelo link-start.co",
+      "🛒 As fichas dos itens e o farm agora indicam primeiro a loja ou o monstro comum",
+      "🌊 **Andar 4:** canais e rios, e a cidade se chama Rovia, pelo emblema oficial",
+      "📸 O jogo teve dois updates hoje e não achamos as notas. Você tem? Mande e seu nome entra na wiki"
     ]
   },
   "botoes": [
-    ["🐾", "Taming", "taming"],
-    ["🧭", "Meta Builds", "builds"],
+    ["🎄", "Christmas", "christmas"],
+    ["🎮", "Controls", "start"],
     ["📸", "What's missing", "missing"]
   ]
 }
