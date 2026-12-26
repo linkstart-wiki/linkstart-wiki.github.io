@@ -1,52 +1,43 @@
-{"id":"2c673b360559","em":"2026-12-25T09:55:45Z",
+{"id":"0e076585365b","em":"2026-12-26T00:06:49Z",
   "en": {
-    "titulo": "All 7 sword skill trees are on the wiki",
+    "titulo": "Tame chance for each creature, and more than 70 fixes",
     "itens": [
-      "🌳 **Skill trees:** every sword skill, upgrade and Major of all 7 weapons, with cost, proficiency and what it does",
-      "📈 Each upgrade shows its value at 0, 25, 50, 75 and 100 points in its stat",
-      "🧭 **Meta Builds** now have a route for all 100 Skill Points, for each weapon",
-      "🔎 Search any skill, upgrade or Major and the wiki opens the right spot in the tree",
-      "❄️ **Renegade** only counts for the character that bought it. A Race Reroll replaces it",
-      "📸 Tree data comes from link-start.co. Boss skills are still missing: found one? Send a screenshot and your name goes on the wiki"
+      "🐾 **Taming:** each creature now has its own chance. Truffle Mole is 25% with Beast Tamer and 2.5% without, Storm Hornet is 1% and 0.1%",
+      "🔧 We reread the whole wiki, card by card, and fixed more than 70 mistakes",
+      "🛒 Item cards now show **every shop** and **every quest** that gives the item, not just the first 8",
+      "📜 Quests now point to the right monster, the right place and the shop in the same town",
+      "🧭 **Meta Builds:** the minimum level now counts the stat points each memory needs",
+      "🎄 Christmas Eve is over: the **Crimson Renegade's Cape** no longer drops. The event runs until December 28",
+      "📸 Got the active memory **Cut Free**? We still don't know what it does. Send a screenshot and your name goes on the wiki"
     ]
   },
   "es": {
-    "titulo": "Los 7 árboles de sword skills ya están en la wiki",
+    "titulo": "Probabilidad de domar de cada criatura, y más de 70 correcciones",
     "itens": [
-      "🌳 **Árboles de skills:** todas las sword skills, mejoras y Majors de las 7 armas, con costo, competencia y lo que hacen",
-      "📈 Cada mejora muestra su valor con 0, 25, 50, 75 y 100 puntos en su atributo",
-      "🧭 Las **Meta Builds** ahora tienen una ruta para los 100 Skill Points, para cada arma",
-      "🔎 Busca cualquier skill, mejora o Major y la wiki abre el lugar exacto del árbol",
-      "❄️ **Renegade** solo vale para el personaje que la compró. Un Race Reroll la cambia",
-      "📸 Los datos de los árboles son de link-start.co. Faltan las skills de jefe: ¿encontraste una? Envía la captura y tu nombre entra en la wiki"
+      "🐾 **Domar:** cada criatura ahora tiene su propia probabilidad. Truffle Mole es 25% con Beast Tamer y 2,5% sin él, Storm Hornet es 1% y 0,1%",
+      "🔧 Releímos toda la wiki, ficha por ficha, y corregimos más de 70 errores",
+      "🛒 Las fichas de objetos ahora muestran **todas las tiendas** y **todas las misiones** que dan el objeto, no solo las primeras 8",
+      "📜 Las misiones ahora señalan el monstruo correcto, el lugar correcto y la tienda de la misma ciudad",
+      "🧭 **Meta Builds:** el nivel mínimo ahora cuenta los puntos de atributo que pide cada memoria",
+      "🎄 La Nochebuena ya terminó: la **Crimson Renegade's Cape** ya no cae. El evento sigue hasta el 28 de diciembre",
+      "📸 ¿Tienes la memoria activa **Cut Free**? Todavía no sabemos qué hace. Manda la captura y tu nombre entra en la wiki"
     ]
   },
   "pt": {
-    "titulo": "As 7 árvores de sword skills estão na wiki",
+    "titulo": "Chance de domar de cada criatura, e mais de 70 correções",
     "itens": [
-      "🌳 **Árvores de skills:** todas as sword skills, melhorias e Majors das 7 armas, com custo, proficiência e o que cada uma faz",
-      "📈 Cada melhoria mostra o valor com 0, 25, 50, 75 e 100 pontos no atributo dela",
-      "🧭 As **Meta Builds** agora têm a rota dos 100 Skill Points, para cada arma",
-      "🔎 Busque qualquer skill, melhoria ou Major e a wiki abre o lugar certo da árvore",
-      "❄️ A **Renegade** vale só para o personagem que comprou. Um Race Reroll troca ela",
-      "📸 Os dados das árvores são do link-start.co. Faltam as skills de chefe: achou uma? Mande o print e seu nome entra na wiki"
+      "🐾 **Domar:** cada criatura agora tem a própria chance. A Truffle Mole é 25% com Beast Tamer e 2,5% sem, a Storm Hornet é 1% e 0,1%",
+      "🔧 Relemos a wiki inteira, ficha por ficha, e corrigimos mais de 70 erros",
+      "🛒 As fichas dos itens agora mostram **todas as lojas** e **todas as missões** que dão o item, e não só as 8 primeiras",
+      "📜 As missões agora apontam o monstro certo, o lugar certo e a loja da mesma cidade",
+      "🧭 **Meta Builds:** o nível mínimo agora conta os pontos de atributo que cada memória pede",
+      "🎄 A Véspera de Natal acabou: a **Crimson Renegade's Cape** não cai mais. O evento vai até 28 de dezembro",
+      "📸 Tem a memória ativa **Cut Free**? Ainda não sabemos o que ela faz. Mande o print e seu nome entra na wiki"
     ]
   },
   "botoes": [
-    [
-      "🌳",
-      "Skill trees",
-      "skill-trees"
-    ],
-    [
-      "🧭",
-      "Meta Builds",
-      "builds"
-    ],
-    [
-      "📸",
-      "What's missing",
-      "missing"
-    ]
+    ["🐾", "Taming", "taming"],
+    ["🧭", "Meta Builds", "builds"],
+    ["📸", "What's missing", "missing"]
   ]
 }
