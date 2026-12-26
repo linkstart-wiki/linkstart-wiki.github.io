@@ -1,6 +1,10 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Memórias de qualquer monstro do Andar 1`,`Memories from any monster on Floor 1`,`Memorias de cualquier monstruo del Piso 1`],
+[`Memórias de qualquer monstro do Andar 2`,`Memories from any monster on Floor 2`,`Memorias de cualquier monstruo del Piso 2`],
+[`Memórias de qualquer monstro do Andar 3`,`Memories from any monster on Floor 3`,`Memorias de cualquier monstruo del Piso 3`],
+[`Memórias de qualquer monstro do Andar 35`,`Memories from any monster on Floor 35`,`Memorias de cualquier monstruo del Piso 35`],
 [`Os status dos escudos são fixos. Os números vêm do Trello da comunidade, de antes do lançamento. O Parry saiu no lançamento e voltou no Patch 3.2: ele soma no seu nível de parry, que conta para parar o Deathblow dos chefes (link-start.co). O seu veio diferente? Mande o print.`,`Shield stats are fixed. The numbers come from the community Trello, from before the launch. Parry was removed at launch and came back in Patch 3.2: it adds to your parry level, which counts toward stopping boss Deathblows (link-start.co). Is yours different? Send a screenshot.`,`Los stats de los escudos son fijos. Los números vienen del Trello de la comunidad, de antes del lanzamiento. El Parry se quitó en el lanzamiento y volvió en el Patch 3.2: se suma a tu nivel de parry, que cuenta para detener el Deathblow de los jefes (link-start.co). ¿El tuyo es diferente? Manda la captura.`],
 [`Update 3.3, com cidade, chefes, raças e pet novos. Acaba em 28 de dezembro, às 3h em Brasília (6h UTC): o último dia inteiro é 27.`,`Update 3.3, with a new town, bosses, races and pet. It ends on December 28 at 1 AM in New York (06:00 UTC): the last full day is the 27th.`,`Update 3.3, con ciudad, jefes, razas y mascota nuevos. Termina el 28 de diciembre a las 3 h en Buenos Aires (06:00 UTC): el último día completo es el 27.`],
 [`Só sai durante o evento de Natal (até 28 de dezembro, às 3h em Brasília)`,`Only rolls during the Christmas event (until December 28 at 1 AM in New York)`,`Solo sale durante el evento de Navidad (hasta el 28 de diciembre a las 3 h en Buenos Aires)`],
@@ -88,7 +92,6 @@ const TXT=[
 [`Jogue 8 na fogueira do Reindeer Nest para chamar o Rednose.`,`Throw 8 into the campfire at the Reindeer Nest to call Rednose.`,`Echa 8 en la fogata del Reindeer Nest para llamar a Rednose.`],
 [`Não venda: com Taming 75, use quando quiser e fique com o Rednose como montaria.`,`Don't sell them: with 75 Taming, use them any time and keep Rednose as a mount.`,`No los vendas: con Taming 75, úsalos cuando quieras y quédate con Rednose como montura.`],
 [`Memórias que podem cair`,`Memories it can drop`,`Memorias que puede soltar`],
-[`O efeito de cada uma está em <a href="#memorias">Memórias</a>.`,`What each one does is in <a href="#memorias">Memories</a>.`,`El efecto de cada una está en <a href="#memorias">Memorias</a>.`],
 [`Fica agarrado nos troncos das árvores gigantes. Reaparece 2 minutos depois de derrotado.`,`It clings to the trunks of the giant trees. It respawns 2 minutes after being defeated.`,`Se agarra a los troncos de los árboles gigantes. Reaparece 2 minutos después de derrotarlo.`],
 [`Reaparece 15 minutos depois de derrotado, pelo link-start.co.`,`It respawns 15 minutes after being defeated, per link-start.co.`,`Reaparece 15 minutos después de derrotarlo, según link-start.co.`],
 [`Reaparece 20 minutos depois de derrotado, pelo link-start.co.`,`It respawns 20 minutes after being defeated, per link-start.co.`,`Reaparece 20 minutos después de derrotarlo, según link-start.co.`],

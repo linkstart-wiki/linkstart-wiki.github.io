@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="Baal's Oath">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="a94bfd123646">
+<meta name="versao" content="37bb004627c9">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -318,6 +318,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 .dc .di{grid-row:1/3;width:48px;height:48px;border-radius:50%;background:var(--tile);border:1px solid var(--hov);display:grid;place-items:center}
 .dc .di svg{width:40px;height:40px}
 .dc b{font-size:15px;font-weight:600;line-height:1.2;align-self:end}.dc small{grid-column:2;font-size:12px;color:var(--mut);align-self:start}
+.dhm{margin-top:18px}.dmem{grid-template-columns:1fr!important}.dc .di .tier{width:32px;height:32px;font-size:15px}.dmg .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.dmg button.pill{cursor:pointer;font-family:inherit}
 .dc .rt{grid-column:3;grid-row:1/3;align-self:end;padding:3px 9px;border-radius:99px;font-weight:700;font-size:14px;font-variant-numeric:tabular-nums}
 .rt.b{background:#1d3f73;color:#b3d4ff}.rt.o{background:#4d3512;color:#ffc878}.rt.p{background:#3c2a66;color:#d6bfff}.rt.g{background:#1f4226;color:#a9e59a}
 
@@ -2980,11 +2981,22 @@ function renderList(){
 }
 const ICP='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19M4 9l5-5M15 20l5-5"/></svg>',
  ICD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4.5" r="2"/><path d="M8 21l3-6 3 2 1 4M6 12l3-4 4 1 2 4 3 1M3 9h4"/></svg>';
+/* memórias que cada criatura pode soltar, lidas dos cartões da página Memórias. MAND: as que caem de qualquer monstro do andar */
+const MCAI={},MAND={},MCD={};{const nm=new Set(Object.keys(B).flatMap(all).map(m=>m.n)),pt=(k,n)=>{const l=MCAI[k]||=[];if(!l.includes(n))l.push(n)};
+ for(const c of $('mems').children){const n=c.querySelector('b').textContent,tx=[...c.querySelectorAll(':scope>small')].map(s=>s.textContent),q=/(?:qualquer monstro|d[eo]s? monstros) do Andar (\d+)/.exec(tx.join(' ')),p=/^Cai [^.]*\(([\d,]+)%\)/.exec(tx[0]||'');
+  MCD[n]={c,t:c.querySelector('.mtr').textContent,e:c.querySelector('.mfx').innerHTML,p:p?+p[1].replace(',','.'):null};if(q)(MAND[q[1]]||=[]).push(n);
+  for(const s of tx)for(const r of s.matchAll(/(?:^Cai|Já caiu) d[eoa]:? ([^.(]+)/g))for(const x of r[1].split(', ')){const k=[x.trim(),'The '+x.trim()].find(y=>nm.has(y));if(k)pt(k,n)}}
+ for(const n of['Lesser Taurus Striker','Taurus Ironguard','Taurus Ringhurler','Nato the Colonel Taurus','Baran the General Taurus','Asterius the Taurus King'])pt(n,'Taurus Slayer');
+ for(const n of['Nato the Colonel Taurus','Baran the General Taurus','Asterius the Taurus King'])pt(n,'Royal Sidestep');
+ for(const n of['Treant Sapling','Elder Treant','Wilted Treant','Burl Lurker','The Indolent Treant','Nerius the Evil Treant'])pt(n,'Treefeller');
+ const o=n=>'ZSABC'.indexOf(MCD[n].t);for(const l of[...Object.values(MCAI),...Object.values(MAND)])l.sort((a,b)=>o(a)-o(b)||a.localeCompare(b))}
+const andDe=m=>Object.keys(B).find(f=>all(f).includes(m));
+const memDe=m=>{const l=MCAI[m.n]||[],f=andDe(m),g=(MAND[f]||[]).filter(n=>!l.includes(n));return(l.length?`<div class="dhead dhm"><b>Memórias que podem cair</b><i></i></div><div class="drops dmem">`+l.map((n,k)=>{const x=MCD[n];return`<button type="button" class="dc" data-mem="${esc(n)}" style="--k:${k}"><span class="di"><span class="tier t${x.t}" title="Tier ${x.t}">${x.t}</span></span><b data-noi18n>${esc(n)}</b><small>${x.e}</small>${x.p==null?'<span class="rt q" title="Chance ainda não registrada">?</span>':`<span class="rt ${rateCls(x.p)}">${String(x.p).replace('.',',')}%</span>`}</button>`}).join('')+'</div>':'')+(g.length?`<details class="fmd dmg"><summary><span>Memórias de qualquer monstro do Andar ${f}</span> <span data-noi18n>(${g.length})</span></summary><div class="chips">${g.map(n=>`<button type="button" class="pill" data-mem="${esc(n)}" data-noi18n>${esc(n)} · ${MCD[n].t}</button>`).join('')}</div></details>`:'')};
 function pane(m){
  if(st.tab==='mv')return m.mv?m.mv.map(([n,t,w,p,d,hd=0,ub=0])=>{const x=Math.min(100,w/1.2*100),y=Math.min(100,(w+hd)/1.2*100),f=s=>s.toFixed(2).replace('.',',');return`<div class="mv${ub?' ub':''}"><div><b>${esc(n)}</b><small>${esc(t)}</small></div><div><div class="wu"><i style="width:${x}%"></i>${hd?`<em style="left:${x}%;width:${y-x}%"></em>`:''}<u style="left:calc(${y}% - 1px)"></u></div><small>${f(w)} s de preparação${hd?` + ${f(hd)} s segurando`:''}${ub?' · não dá para bloquear':''}</small></div>${p==null?'':`<div class="ok"><span class="${p?'':'no'}" title="${p?'Pode ser aparado':'Não pode ser aparado'}">${ICP}</span><span class="${d?'':'no'}" title="${d?'Pode ser esquivado':'Não pode ser esquivado'}">${ICD}</span></div>`}</div>`}).join('')+
   `<div class="legend"><span><i></i>Preparação</span><span><i style="background:var(--acc)"></i>Segurando</span><span><i style="background:var(--ink);width:3px"></i>Golpe acerta</span><span><i style="background:#f3a5a2"></i>Não dá para bloquear</span><span><i style="background:#3d8fe0;border-radius:50%;width:10px;height:10px"></i>Pode aparar / esquivar</span><span><i style="background:var(--red);border-radius:50%;width:10px;height:10px"></i>Não pode</span></div>`+
   (m.wk?`<div class="wk"><b>Pontos fracos</b>${m.wk.map(x=>`<div>${esc(x)}</div>`).join('')}</div>`:''):'<p class="empty">Golpes ainda não registrados.</p>';
- if(st.tab==='drops')return m.dr?`<div class="lkr"><span>Ver com o set Meta Sorte</span><button type="button" class="lk${st.luck?' on':''}" data-luck aria-pressed="${!!st.luck}">${BIC.sorte}${st.luck?'Ligado':'Desligado'}</button></div><div class="dhead"><b>${m.exact?`Encontrados ${m.dr.length} de ${m.dr.length}`:m.dr.length===1?'1 drop conhecido':`${m.dr.length} drops conhecidos`}</b><i></i></div><div class="drops">`+m.dr.map((r,k)=>{const z=r[1]==null,p=z?0:st.luck?luckRate(r[1]):r[1];return`<button type="button" class="dc"${fi_('i',r[0])} style="--k:${k}"><span class="di">${dropIcon(r[0],r[2])}</span><b>${esc(r[0])}</b><small><span>${esc(r[2]||'Item')}</span>${st.luck&&!z&&p!==r[1]?` · <span class="was">antes ${String(r[1]).replace('.',',')}%</span>`:''}</small>${z&&TOPD.has(r[0])?'<span class="rt" title="Fica com quem causar mais dano ao chefe.">Mais dano</span>':z?'<span class="rt q" title="Chance ainda não registrada">?</span>':`<span class="rt ${rateCls(p)}">${String(p).replace('.',',')}%</span>`}</button>`}).join('')+'</div>'+(st.luck?'<p class="exact lkn">Com o set Meta Sorte completo: sorte de drop +64%. A chance é multiplicada, não somada: 1% vira 1,6%. É uma estimativa, porque o jogo não mostra a fórmula.</p>':'')+(m.exact?'<p class="exact">Taxas exatas: a entrada desta criatura está dominada (Mastered) no jogo.</p>':''):'<p class="empty">Drops ainda não registrados.</p>';
+ if(st.tab==='drops')return(m.dr?`<div class="lkr"><span>Ver com o set Meta Sorte</span><button type="button" class="lk${st.luck?' on':''}" data-luck aria-pressed="${!!st.luck}">${BIC.sorte}${st.luck?'Ligado':'Desligado'}</button></div><div class="dhead"><b>${m.exact?`Encontrados ${m.dr.length} de ${m.dr.length}`:m.dr.length===1?'1 drop conhecido':`${m.dr.length} drops conhecidos`}</b><i></i></div><div class="drops">`+m.dr.map((r,k)=>{const z=r[1]==null,p=z?0:st.luck?luckRate(r[1]):r[1];return`<button type="button" class="dc"${fi_('i',r[0])} style="--k:${k}"><span class="di">${dropIcon(r[0],r[2])}</span><b>${esc(r[0])}</b><small><span>${esc(r[2]||'Item')}</span>${st.luck&&!z&&p!==r[1]?` · <span class="was">antes ${String(r[1]).replace('.',',')}%</span>`:''}</small>${z&&TOPD.has(r[0])?'<span class="rt" title="Fica com quem causar mais dano ao chefe.">Mais dano</span>':z?'<span class="rt q" title="Chance ainda não registrada">?</span>':`<span class="rt ${rateCls(p)}">${String(p).replace('.',',')}%</span>`}</button>`}).join('')+'</div>'+(st.luck?'<p class="exact lkn">Com o set Meta Sorte completo: sorte de drop +64%. A chance é multiplicada, não somada: 1% vira 1,6%. É uma estimativa, porque o jogo não mostra a fórmula.</p>':'')+(m.exact?'<p class="exact">Taxas exatas: a entrada desta criatura está dominada (Mastered) no jogo.</p>':''):'<p class="empty">Drops ainda não registrados.</p>')+memDe(m);
  if(st.tab==='hab')return m.h?m.h.map(x=>`<div class="row">${esc(x)}</div>`).join('')+(m.t?`<p class="mut">${esc(m.t)}</p>`:''):'<p class="empty">Habitat ainda não registrado.</p>';
  return m.notes?m.notes.map(x=>`<div class="row" style="font-weight:400">${esc(x)}</div>`).join(''):'<p class="empty">Sem notas ainda. Mande o que você descobrir!</p>';
 }
@@ -4201,11 +4213,6 @@ const PSV={'Wolf Pup':'wolf','Ox Calf':'ox'};
 /* mostra 8 e guarda o resto num "ver mais" */
 const fiMais=(l,t)=>l.length>8?`<details class="fmd"><summary>${t}</summary>${fiRs(l.slice(8))}</details>`:'';
 const fiQs=l=>{const r=l.map(q=>fiR('',q[0],`<b class="cl0">!</b>`,fiS([q[4]?`<span data-noi18n>${esc(q[4])}</span>`:'',`Andar ${q[1]}`,q[2]>1?`Nível ${q[2]}`:'']),q[8]?`<em><b>${nmil(q[8])} EXP</b></em>`:'').replace('<div class="fr"',`<button type="button" class="fr" data-mq="${MUNDO.quest.indexOf(q)}"`).replace(/<\/div>$/,'</button>'));return fiRs(r.slice(0,8))+fiMais(r,`Ver mais ${r.length-8} missões`)};
-const MCAI={};{const nm=new Set(FMOB.map(o=>o.m.n)),pt=(k,n)=>{const l=MCAI[k]||=[];if(!l.includes(n))l.push(n)};
- for(const c of $('mems').children)for(const s of c.querySelectorAll(':scope>small'))for(const r of s.textContent.matchAll(/(?:^Cai|Já caiu) d[eoa]:? ([^.(]+)/g))for(const p of r[1].split(', ')){const k=[p.trim(),'The '+p.trim()].find(y=>nm.has(y));if(k)pt(k,c.querySelector('b').textContent)}
- for(const n of['Lesser Taurus Striker','Taurus Ironguard','Taurus Ringhurler','Nato the Colonel Taurus','Baran the General Taurus','Asterius the Taurus King'])pt(n,'Taurus Slayer');
- for(const n of['Nato the Colonel Taurus','Baran the General Taurus','Asterius the Taurus King'])pt(n,'Royal Sidestep');
- for(const n of['Treant Sapling','Elder Treant','Wilted Treant','Burl Lurker','The Indolent Treant','Nerius the Evil Treant'])pt(n,'Treefeller')}
 function fiMob({m,f}){
  const pn=t=>{const o=st.tab;st.tab=t;const h=pane(m);st.tab=o;return`<div class="pane">${h}</div>`};let big='';
  if(PH.has(m.id))big=phImg(m.id,esc(m.n));else if(MODELS[m.id])try{const F=MODELS[m.id](),u=V3.snap(F,360,F.yaw);if(u)big=`<img class="ph" src="${u}" alt="${esc(m.n)}">`}catch(_){}
@@ -4214,7 +4221,7 @@ function fiMob({m,f}){
  <p class="desc">${m.d?esc(m.d):'Descrição ainda não registrada.'}</p>${m.tip?`<div class="note"><b>Nota</b><p>${esc(m.tip)}</p></div>`:''}
  ${mnum(m)}<div class="cbtn"><button type="button" class="btn sm" data-best="${m.id}">Abrir no Bestiário</button></div></div>
  <div>${fiB('Onde encontrar',m.h?m.h.map(x=>`<div class="row">${esc(x)}</div>`).join('')+(m.t?`<p class="mut">${esc(m.t)}</p>`:''):'<p class="ob pend">Habitat ainda não registrado.</p>')}
- ${pet?fiB('Também dá para domar',fiRs([fiR('p',pet,ficon(pet),fiS([`Andar ${FTMF[pet]}`]))])):''}${fiB('Drops',pn('drops'))}${MCAI[m.n]?fiB('Memórias que podem cair',MCAI[m.n].map(x=>`<div class="row"><b data-noi18n>${esc(x)}</b> · <span data-noi18n>Tier ${MDB[x].t}</span></div>`).join('')+'<p class="mut">O efeito de cada uma está em <a href="#memorias">Memórias</a>.</p>'):''}${fiB('Missões',fiQs(MUNDO.quest.filter(q=>qPede(q,'D',m.n))))}${m.mv?fiB('Golpes',pn('mv')):''}</div>`}
+ ${pet?fiB('Também dá para domar',fiRs([fiR('p',pet,ficon(pet),fiS([`Andar ${FTMF[pet]}`]))])):''}${fiB('Drops',pn('drops'))}${fiB('Missões',fiQs(MUNDO.quest.filter(q=>qPede(q,'D',m.n))))}${m.mv?fiB('Golpes',pn('mv')):''}</div>`}
 const fiFarm=n=>{const on=fm.l.some(t=>nk(t.n)===nk(n));return`<div class="cbtn" data-fbx><button type="button" class="btn sm o" ${on?'data-go="farm"':`data-fmais="${esc(n)}"`}>${on?'Ver lista de farm':'Adicionar ao farm'}</button></div>`};
 /* ===== missões e NPCs (dados-mundo.js) ===== */
 const HIS=["Outside the Walls","Your First Weapon","The Fields","The Wolves at the Gate","Further Out","Big Game","The Base Camp","The Labyrinth","The First Floor","Ready for the Second Floor","The Hollow Mesa","The Roads Out","Trouble on the Roads","The Cow and the Canyon","South to Taran","Into the Jungle","The Taurus Maze","The Second Floor","Into the Elf War","The War in the Mists","The Way Up the Tree","The Third Floor","Trouble in Myujen"];
@@ -4326,6 +4333,8 @@ const QKX={codigos:'skilltree christmas release race reroll rerolls stat reset r
 let QL=null,qL=[],qAt=-1;const qop=$('qop'),QMOB='mob mobs monstro monstros monster monsters criatura criaturas creature creatures monstruo';
 const qPisca=(e,fica)=>{if(!e)return;if(!fica)e.scrollIntoView({block:'center',behavior:'instant'});e.classList.remove('acha');void e.offsetWidth;e.classList.add('acha');setTimeout(()=>e.classList.remove('acha'),2700)};
 const qVai=(id,e)=>{go(id);qPisca(e)};
+/* tocar numa memória da ficha ou do Bestiário leva ao cartão dela */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-mem]');if(!b)return;const c=MCD[b.dataset.mem];if(!c)return;if(fiD.open)fiD.close();$('mefl').children[0].click();qVai('memorias',c.c)});
 const qMob=o=>{st.floor=o.f;st.id=o.m.id;st.tab='drops';st.filt='all';[...$('filt').children].forEach(x=>x.classList.toggle('on',x.dataset.v==='all'));draw();go('bestiario');const dt=$('det');scrollTo({top:scrollY+dt.getBoundingClientRect().top-106,behavior:'instant'});qPisca(dt,1);const r=$('list').querySelector('.on');if(r&&innerWidth>=760){const c=$('list');if(c.scrollHeight>c.clientHeight)c.scrollTop+=r.getBoundingClientRect().top-c.getBoundingClientRect().top-c.clientHeight/2}};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-mq]');if(!b)return;const c=$('qsl').children[b.dataset.mq];if(fiD.open)fiD.close();for(const[id,v]of[['qsf',c.dataset.fl],['qst','t']])[...$(id).children].find(x=>x.dataset.v===v).click();qVai('missoes',c)});
 function qMonta(){const X=[],add=(n,tp,o)=>X.push({n,tp,k:norm(n),kw:'',...o}),lt=n=>`<span class="fot let">${esc(n[0])}</span>`,ft=h=>`<span class="fot">${h}</span>`,pg=(id,n,d,g,h)=>add(n,'Página',{o:0,pg:1,al:norm(ptx(n)),kw:(QKW[id]||'')+' '+(QKX[id]||''),d:`<span>${d}</span>`,ic:()=>`<span class="fot pgi" data-g="${g}">${icoOf(h||id)}</span>`,vai:()=>go(id)});
@@ -4847,7 +4856,7 @@ renderMb();renderCt();hsMostra();shShow();if(SH0)shLoad(SH0);
 })();
 }
 </script>
-<script src="idiomas.js?v=2c53e6b6"></script>
+<script src="idiomas.js?v=715ab859"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
