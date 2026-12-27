@@ -1,43 +1,49 @@
-{"id":"1098bf71b55a","em":"2026-12-26T21:27:47Z",
+{"id":"05a0c0e8cb5c","em":"2026-12-27T01:17:21Z",
   "en": {
-    "titulo": "Monster memories, controls and about 60 fixes",
+    "titulo": "Tree reset prices, Air Dash and solo boss tips",
     "itens": [
-      "🎄 **Christmas:** the event ends on December 28 at 1 AM in New York (06:00 UTC). The last full day is the 27th",
-      "🧠 Monster cards now show the **memories they can drop**",
-      "🛡️ Shields show **Parry** again: it came back in Patch 3.2",
-      "🎮 Controls: sprint, crouch, switch target and quick heal, from link-start.co",
-      "🛒 Item cards and the farm planner now point to the shop or the common monster first",
-      "🌊 **Floor 4:** canals and rivers, and the town is called Rovia, from the official badge",
-      "📸 The game was updated twice today and we haven't found the notes. Got them? Send them and your name goes on the wiki"
+      "🌳 **Skill tree reset:** we have the prices. A 3-point skill costs 1,000 Col to undo, and a 14-point one costs 4,000",
+      "💨 **Air Dash:** how to get it, step by step, on Floor 3",
+      "🗡️ **Fallen Elves:** how to join the third side of the war, and what you lose",
+      "👑 Asterius and Nerius solo: what changes when you fight alone",
+      "💥 Every monster move now shows damage, cooldown and range",
+      "🧠 What Cut Free does, and the cooldown of Counter Guard",
+      "⛏️ The fastest way to level each life skill",
+      "🎄 Which Christmas quest gives each memory. The event ends on December 28 at 1 AM in New York",
+      "🙏 Thanks to the videos by Sylv, Soraixx, Builderboy TV and DeadEye Davy"
     ]
   },
   "es": {
-    "titulo": "Memorias de los monstruos, controles y unas 60 correcciones",
+    "titulo": "Precio del reinicio del árbol, Air Dash y jefes en solitario",
     "itens": [
-      "🎄 **Navidad:** el evento termina el 28 de diciembre a las 3 h en Buenos Aires (06:00 UTC). El último día completo es el 27",
-      "🧠 Las fichas de los monstruos ahora muestran las **memorias que pueden soltar**",
-      "🛡️ Los escudos vuelven a mostrar el **Parry**: volvió en el Patch 3.2",
-      "🎮 Controles: correr, agacharse, cambiar de objetivo y cura rápida, según link-start.co",
-      "🛒 Las fichas de objetos y el plan de farmeo ahora indican primero la tienda o el monstruo común",
-      "🌊 **Piso 4:** canales y ríos, y la ciudad se llama Rovia, según la insignia oficial",
-      "📸 El juego se actualizó dos veces hoy y no encontramos las notas. ¿Las tienes? Mándalas y tu nombre entra en la wiki"
+      "🌳 **Reiniciar el árbol de skills:** ya tenemos los precios. Deshacer una skill de 3 puntos cuesta 1.000 Col, y una de 14, 4.000",
+      "💨 **Air Dash:** cómo conseguirla, paso a paso, en el Piso 3",
+      "🗡️ **Fallen Elves:** cómo entrar en el tercer lado de la guerra, y qué pierdes",
+      "👑 Asterius y Nerius en solitario: qué cambia cuando peleas solo",
+      "💥 Cada golpe de los monstruos ahora muestra daño, recarga y alcance",
+      "🧠 Qué hace Cut Free, y la recarga de Counter Guard",
+      "⛏️ La forma más rápida de subir cada life skill",
+      "🎄 Qué misión de Navidad da cada memoria. El evento termina el 28 de diciembre a las 3 h en Buenos Aires",
+      "🙏 Gracias a los videos de Sylv, Soraixx, Builderboy TV y DeadEye Davy"
     ]
   },
   "pt": {
-    "titulo": "Memórias dos monstros, controles e umas 60 correções",
+    "titulo": "Preço do reset da árvore, Air Dash e chefes sozinho",
     "itens": [
-      "🎄 **Natal:** o evento acaba em 28 de dezembro, às 3h em Brasília (6h UTC). O último dia inteiro é 27",
-      "🧠 As fichas dos monstros agora mostram as **memórias que eles podem soltar**",
-      "🛡️ Os escudos voltaram a mostrar o **Parry**: ele voltou no Patch 3.2",
-      "🎮 Controles: correr, agachar, trocar de alvo e cura rápida, pelo link-start.co",
-      "🛒 As fichas dos itens e o farm agora indicam primeiro a loja ou o monstro comum",
-      "🌊 **Andar 4:** canais e rios, e a cidade se chama Rovia, pelo emblema oficial",
-      "📸 O jogo teve dois updates hoje e não achamos as notas. Você tem? Mande e seu nome entra na wiki"
+      "🌳 **Reset da árvore de skills:** já temos os preços. Desfazer uma skill de 3 pontos custa 1.000 Col, e uma de 14, 4.000",
+      "💨 **Air Dash:** como pegar, passo a passo, no Andar 3",
+      "🗡️ **Fallen Elves:** como entrar no terceiro lado da guerra, e o que você perde",
+      "👑 Asterius e Nerius sozinho: o que muda quando você luta sem grupo",
+      "💥 Cada golpe dos monstros agora mostra dano, recarga e alcance",
+      "🧠 O que a Cut Free faz, e a recarga da Counter Guard",
+      "⛏️ O jeito mais rápido de subir cada life skill",
+      "🎄 Qual missão de Natal dá cada memória. O evento acaba em 28 de dezembro, às 3h em Brasília",
+      "🙏 Obrigado aos vídeos do Sylv, Soraixx, Builderboy TV e DeadEye Davy"
     ]
   },
   "botoes": [
-    ["🎄", "Christmas", "christmas"],
-    ["🎮", "Controls", "start"],
+    ["🌳", "Skill trees", "skill-trees"],
+    ["💨", "Floors", "floors"],
     ["📸", "What's missing", "missing"]
   ]
 }
