@@ -1,49 +1,34 @@
-{"id":"f416d11ee822","em":"2026-12-28T00:08:08Z",
+{"id":"d9191b84e89c","em":"2026-12-28T12:36:48Z",
   "en": {
-    "titulo": "December 27 patch, elves and solo boss tips",
+    "titulo": "Better search and the end of the Christmas event",
     "itens": [
-      "🩹 **December 27 patch:** every change is in the wiki, from the official notes",
-      "❤️ **Cardinal Heart:** new boss chances. Nerius 2.5%, Asterius 2%, Illfang 1.5%, Nato and Baran 0.2%. One from fishing can't be traded",
-      "❄️ **Frost:** it no longer slows. A full bar freezes the target and takes 5% of its max HP",
-      "🌳 **The Indolent Treant** now needs 50 parries in a row, and comes back 5 min after a Nerius fight",
-      "👑 **Fighting solo:** Asterius and Nerius now have a block that shows what changes when you're alone",
-      "🗡️ **Bestiary:** 10 elves from the Floor 3 war and 5 people from Medai, with HP and drops",
-      "🐾 **Pack Bond and Gentle Hand** are always on and take no slot. At rank III the Truffle Mole gives +26% drop luck, so the Meta Luck build is now at +68%",
-      "🏷️ 17 new titles, the names of 7 innate memories, and who teaches Air Dash: Mireth",
-      "🎄 The event ends on December 28 at 1 AM in New York. Everyone in Myujen goes to Floor 1"
+      "🔎 **New search:** it now finds the guides in the wiki, not just items, creatures and quests. Try \"fallen\", \"war merit\" or \"how to get jade\"",
+      "🧠 **Forge Hardened:** new innate memory, tier S, from Craftsmanship 80. The numbers come from link-start.co, not confirmed in the game yet",
+      "❄️ **Unwrapped** now builds frost on nearby enemies instead of slowing them",
+      "🎄 **The Christmas event is over.** Its page stays up as a record. We don't know yet if the CHRISTMAS code still works"
     ]
   },
   "es": {
-    "titulo": "Parche del 27 de diciembre, elfos y jefes en solitario",
+    "titulo": "Una búsqueda mejor y el fin del evento de Navidad",
     "itens": [
-      "🩹 **Parche del 27 de diciembre:** todos los cambios están en la wiki, según las notas oficiales",
-      "❤️ **Cardinal Heart:** probabilidades nuevas en los jefes. Nerius 2,5%, Asterius 2%, Illfang 1,5%, Nato y Baran 0,2%. El de la pesca no se puede intercambiar",
-      "❄️ **Hielo (Frost):** ya no ralentiza. Con la barra llena, congela al objetivo y le quita un 5% de su HP máx.",
-      "🌳 **The Indolent Treant** ahora pide 50 parries seguidos, y vuelve 5 min después de una pelea contra Nerius",
-      "👑 **Peleando solo:** Asterius y Nerius ahora tienen un bloque con lo que cambia cuando estás solo",
-      "🗡️ **Bestiario:** 10 elfos de la guerra del Piso 3 y 5 habitantes de Medai, con HP y drops",
-      "🐾 **Pack Bond y Gentle Hand** siempre están activas y no ocupan espacio. En rango III, la Truffle Mole da +26% de suerte de drop, y la Meta Suerte llega a +68%",
-      "🏷️ 17 títulos nuevos, el nombre de 7 memorias innatas y quién enseña Air Dash: Mireth",
-      "🎄 El evento termina el 28 de diciembre a las 3 h en Buenos Aires. Quien esté en Myujen va al Piso 1"
+      "🔎 **Búsqueda nueva:** ahora encuentra las guías de la wiki, no solo objetos, criaturas y misiones. Prueba \"fallen\", \"war merit\" o \"cómo conseguir jade\"",
+      "🧠 **Forge Hardened:** memoria innata nueva, tier S, de Craftsmanship 80. Los números son de link-start.co, aún sin confirmar en el juego",
+      "❄️ **Unwrapped** ahora acumula hielo en los enemigos cercanos en lugar de ralentizarlos",
+      "🎄 **El evento de Navidad terminó.** Su página queda como registro. Aún no sabemos si el código CHRISTMAS sigue funcionando"
     ]
   },
   "pt": {
-    "titulo": "Patch de 27 de dezembro, elfos e dicas para lutar sozinho contra chefes",
+    "titulo": "Busca melhor e o fim do evento de Natal",
     "itens": [
-      "🩹 **Patch de 27 de dezembro:** todas as mudanças estão na wiki, pelas notas oficiais",
-      "❤️ **Cardinal Heart:** chances novas nos chefes. Nerius 2,5%, Asterius 2%, Illfang 1,5%, Nato e Baran 0,2%. O da pesca não pode ser trocado",
-      "❄️ **Gelo (Frost):** não deixa mais lento. Com a barra cheia, congela o alvo e tira 5% do HP máx. dele",
-      "🌳 **The Indolent Treant** agora pede 50 parries seguidos, e volta 5 min depois de uma luta contra o Nerius",
-      "👑 **Lutando sozinho:** o Asterius e o Nerius ganharam um bloco com o que muda quando você está sem grupo",
-      "🗡️ **Bestiário:** 10 elfos da guerra do Andar 3 e 5 moradores de Medai, com HP e drops",
-      "🐾 **Pack Bond e Gentle Hand** valem sempre e não ocupam espaço. No rank III, a Truffle Mole dá +26% de sorte de drop, e a Meta Sorte chega a +68%",
-      "🏷️ 17 títulos novos, o nome de 7 memórias inatas e quem ensina a Air Dash: a Mireth",
-      "🎄 O evento acaba em 28 de dezembro, às 3h em Brasília. Quem estiver em Myujen vai para o Andar 1"
+      "🔎 **Busca nova:** agora ela acha os guias da wiki, não só itens, criaturas e missões. Teste \"fallen\", \"war merit\" ou \"como pegar jade\"",
+      "🧠 **Forge Hardened:** memória inata nova, tier S, de Craftsmanship 80. Os números são do link-start.co, ainda sem confirmação no jogo",
+      "❄️ **Unwrapped** agora acumula gelo nos inimigos perto, em vez de deixar mais lento",
+      "🎄 **O evento de Natal acabou.** A página dele fica como registro. Ainda não sabemos se o código CHRISTMAS continua valendo"
     ]
   },
   "botoes": [
-    ["🩹", "Patch notes", "mechanics"],
-    ["🗡️", "Bestiary", "bestiary"],
+    ["🧠", "Memories", "memories"],
+    ["🗺️", "Floors", "floors"],
     ["📸", "What's missing", "missing"]
   ]
 }
