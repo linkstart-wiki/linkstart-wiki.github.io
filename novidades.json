@@ -1,34 +1,41 @@
-{"id":"d9191b84e89c","em":"2026-12-28T12:36:48Z",
+{"id":"42345b75ef05","em":"2026-12-30T18:46:57Z",
   "en": {
-    "titulo": "Better search and the end of the Christmas event",
+    "titulo": "Guild tiers: prices and rewards",
     "itens": [
-      "🔎 **New search:** it now finds the guides in the wiki, not just items, creatures and quests. Try \"fallen\", \"war merit\" or \"how to get jade\"",
-      "🧠 **Forge Hardened:** new innate memory, tier S, from Craftsmanship 80. The numbers come from link-start.co, not confirmed in the game yet",
-      "❄️ **Unwrapped** now builds frost on nearby enemies instead of slowing them",
-      "🎄 **The Christmas event is over.** Its page stays up as a record. We don't know yet if the CHRISTMAS code still works"
+      "🏰 **Guild tiers:** the Guild Base page now shows what each tier costs, from I to V, and which areas it unlocks. From tier II to V it adds up to 31,000,000 Col",
+      "🎁 **Rewards:** all 12, with their prices and what they do, like the second forge, 50 more storage slots and the guild jukebox. Five of them aren't available yet",
+      "🧮 **Calculator:** pick a tier and see how much each member needs to put in",
+      "📸 The prices come from a fan site, not confirmed in the game yet. If your guild already has a base, send us a screenshot of the tier screen"
     ]
   },
   "es": {
-    "titulo": "Una búsqueda mejor y el fin del evento de Navidad",
+    "titulo": "Tiers del gremio: precios y recompensas",
     "itens": [
-      "🔎 **Búsqueda nueva:** ahora encuentra las guías de la wiki, no solo objetos, criaturas y misiones. Prueba \"fallen\", \"war merit\" o \"cómo conseguir jade\"",
-      "🧠 **Forge Hardened:** memoria innata nueva, tier S, de Craftsmanship 80. Los números son de link-start.co, aún sin confirmar en el juego",
-      "❄️ **Unwrapped** ahora acumula hielo en los enemigos cercanos en lugar de ralentizarlos",
-      "🎄 **El evento de Navidad terminó.** Su página queda como registro. Aún no sabemos si el código CHRISTMAS sigue funcionando"
+      "🏰 **Tiers del gremio:** la página Base del gremio ahora muestra cuánto cuesta cada tier, del I al V, y qué áreas desbloquea. Del tier II al V suman 31.000.000 de Col",
+      "🎁 **Recompensas:** las 12, con su precio y lo que hacen, como la segunda forja, 50 espacios más en el depósito y la rocola del gremio. Cinco aún no están disponibles",
+      "🧮 **Calculadora:** elige un tier y mira cuánto tiene que poner cada miembro",
+      "📸 Los precios vienen de un sitio de fans, aún sin confirmar en el juego. Si tu gremio ya tiene base, mándanos una captura de la pantalla de tiers"
     ]
   },
   "pt": {
-    "titulo": "Busca melhor e o fim do evento de Natal",
+    "titulo": "Tiers da guilda: preços e recompensas",
     "itens": [
-      "🔎 **Busca nova:** agora ela acha os guias da wiki, não só itens, criaturas e missões. Teste \"fallen\", \"war merit\" ou \"como pegar jade\"",
-      "🧠 **Forge Hardened:** memória inata nova, tier S, de Craftsmanship 80. Os números são do link-start.co, ainda sem confirmação no jogo",
-      "❄️ **Unwrapped** agora acumula gelo nos inimigos perto, em vez de deixar mais lento",
-      "🎄 **O evento de Natal acabou.** A página dele fica como registro. Ainda não sabemos se o código CHRISTMAS continua valendo"
+      "🏰 **Tiers da guilda:** a página Base da guilda agora mostra quanto custa cada tier, do I ao V, e quais áreas ele libera. Do tier II ao V são 31.000.000 de Col",
+      "🎁 **Recompensas:** as 12, com o preço e o que cada uma faz, como a segunda forja, 50 espaços a mais no depósito e a jukebox da guilda. Cinco ainda não foram liberadas",
+      "🧮 **Calculadora:** escolha um tier e veja quanto cada membro precisa pôr",
+      "📸 Os preços vêm de um site de fãs, ainda sem confirmação no jogo. Se a sua guilda já tem base, mande um print da tela de tiers"
     ]
   },
   "botoes": [
-    ["🧠", "Memories", "memories"],
-    ["🗺️", "Floors", "floors"],
-    ["📸", "What's missing", "missing"]
+    [
+      "🏰",
+      "Guild Base",
+      "guild-base"
+    ],
+    [
+      "📸",
+      "What's missing",
+      "missing"
+    ]
   ]
 }
