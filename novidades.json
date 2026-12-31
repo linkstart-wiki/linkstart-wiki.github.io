@@ -1,41 +1,38 @@
-{"id":"42345b75ef05","em":"2026-12-30T18:46:57Z",
+{"id":"0bcd27841540","em":"2026-12-31T16:01:05Z",
   "en": {
-    "titulo": "Guild tiers: prices and rewards",
+    "titulo": "Black Iron Dungeon: the official art is out",
     "itens": [
-      "🏰 **Guild tiers:** the Guild Base page now shows what each tier costs, from I to V, and which areas it unlocks. From tier II to V it adds up to 31,000,000 Col",
-      "🎁 **Rewards:** all 12, with their prices and what they do, like the second forge, 50 more storage slots and the guild jukebox. Five of them aren't available yet",
-      "🧮 **Calculator:** pick a tier and see how much each member needs to put in",
-      "📸 The prices come from a fan site, not confirmed in the game yet. If your guild already has a base, send us a screenshot of the tier screen"
+      "💀 **Black Iron Dungeon:** the Roblox event got new official art, with a hooded skeleton holding a scythe. It's probably the boss, but its name isn't out yet",
+      "📅 **When:** it opens on January 2, 23:00 UTC (6 PM in New York). The event says \"Level Cap 50\", so the max level should go from 40 to 50",
+      "🎁 **CHRISTMAS code:** the event is over, but most code lists still show it as active. Try it: it gives 2 Race Rerolls"
     ]
   },
   "es": {
-    "titulo": "Tiers del gremio: precios y recompensas",
+    "titulo": "Black Iron Dungeon: salió el arte oficial",
     "itens": [
-      "🏰 **Tiers del gremio:** la página Base del gremio ahora muestra cuánto cuesta cada tier, del I al V, y qué áreas desbloquea. Del tier II al V suman 31.000.000 de Col",
-      "🎁 **Recompensas:** las 12, con su precio y lo que hacen, como la segunda forja, 50 espacios más en el depósito y la rocola del gremio. Cinco aún no están disponibles",
-      "🧮 **Calculadora:** elige un tier y mira cuánto tiene que poner cada miembro",
-      "📸 Los precios vienen de un sitio de fans, aún sin confirmar en el juego. Si tu gremio ya tiene base, mándanos una captura de la pantalla de tiers"
+      "💀 **Black Iron Dungeon:** el evento en Roblox tiene arte oficial nuevo, con un esqueleto encapuchado y una guadaña. Debe de ser el jefe, pero su nombre aún no se sabe",
+      "📅 **Cuándo:** abre el 2 de enero, 23:00 UTC (20:00 en Buenos Aires). El evento dice \"Level Cap 50\", así que el nivel máximo debería pasar de 40 a 50",
+      "🎁 **Código CHRISTMAS:** el evento terminó, pero la mayoría de las listas de códigos aún lo da como activo. Pruébalo: da 2 Race Rerolls"
     ]
   },
   "pt": {
-    "titulo": "Tiers da guilda: preços e recompensas",
+    "titulo": "Black Iron Dungeon: saiu a arte oficial",
     "itens": [
-      "🏰 **Tiers da guilda:** a página Base da guilda agora mostra quanto custa cada tier, do I ao V, e quais áreas ele libera. Do tier II ao V são 31.000.000 de Col",
-      "🎁 **Recompensas:** as 12, com o preço e o que cada uma faz, como a segunda forja, 50 espaços a mais no depósito e a jukebox da guilda. Cinco ainda não foram liberadas",
-      "🧮 **Calculadora:** escolha um tier e veja quanto cada membro precisa pôr",
-      "📸 Os preços vêm de um site de fãs, ainda sem confirmação no jogo. Se a sua guilda já tem base, mande um print da tela de tiers"
+      "💀 **Black Iron Dungeon:** o evento no Roblox ganhou uma arte oficial nova, com um esqueleto encapuzado e uma foice. Deve ser o chefe, mas o nome dele ainda não saiu",
+      "📅 **Quando:** abre em 2 de janeiro, às 20h em Brasília. O evento diz \"Level Cap 50\", então o nível máximo deve passar de 40 para 50",
+      "🎁 **Código CHRISTMAS:** o evento acabou, mas a maioria das listas de códigos ainda dá ele como ativo. Tente: ele dá 2 Race Rerolls"
     ]
   },
   "botoes": [
     [
-      "🏰",
-      "Guild Base",
-      "guild-base"
+      "💀",
+      "What's coming",
+      "mechanics"
     ],
     [
-      "📸",
-      "What's missing",
-      "missing"
+      "🎁",
+      "Codes",
+      "codes"
     ]
   ]
 }
