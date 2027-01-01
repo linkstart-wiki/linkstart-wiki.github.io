@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="Baal's Oath">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="f226dc109ce2">
+<meta name="versao" content="de03a6f7ab30">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -694,7 +694,7 @@ main [hidden]{display:none!important}
 <body class="home">
 <style>
 /* ===== tema de Natal =====
-   Liga sozinho até 6 de janeiro de 2027 (window.NATAL, logo abaixo). Quem desligar fica com ls-natal=0.
+   Desligado desde 1/1/2027 (window.NATEPOCA, logo abaixo). Quem desligar pelo botão fica com ls-natal=0.
    O castelo vira a árvore: neve, pisca-pisca e estrela ficam no livingSky. */
 .natal{--fio:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='26'%3E%3Cpath d='M0 4Q60 18 120 8T240 4' fill='none' stroke='%232c3d63' stroke-width='1.6'/%3E%3Cpath d='M20.2 10h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='22' cy='17' rx='3.2' ry='4.6' fill='%23ff5d6c'/%3E%3Cpath d='M50.2 11h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='52' cy='18' rx='3.2' ry='4.6' fill='%23ffd37a'/%3E%3Cpath d='M82.2 8h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='84' cy='15' rx='3.2' ry='4.6' fill='%2358d68d'/%3E%3Cpath d='M112.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='114' cy='16' rx='3.2' ry='4.6' fill='%237cc4ff'/%3E%3Cpath d='M144.2 10h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='146' cy='17' rx='3.2' ry='4.6' fill='%23ff5d6c'/%3E%3Cpath d='M174.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='176' cy='16' rx='3.2' ry='4.6' fill='%23ffd37a'/%3E%3Cpath d='M206.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='208' cy='16' rx='3.2' ry='4.6' fill='%2358d68d'/%3E%3C/svg%3E");--fio2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='26'%3E%3Ccircle cx='22' cy='16' r='8' fill='%23ff5d6c' opacity='.35'/%3E%3Cpath d='M20.2 10h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='22' cy='17' rx='3.2' ry='4.6' fill='%23ff5d6c'/%3E%3Ccircle cx='52' cy='17' r='8' fill='%23ffd37a' opacity='.35'/%3E%3Cpath d='M50.2 11h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='52' cy='18' rx='3.2' ry='4.6' fill='%23ffd37a'/%3E%3Ccircle cx='84' cy='14' r='8' fill='%2358d68d' opacity='.35'/%3E%3Cpath d='M82.2 8h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='84' cy='15' rx='3.2' ry='4.6' fill='%2358d68d'/%3E%3Ccircle cx='114' cy='15' r='8' fill='%237cc4ff' opacity='.35'/%3E%3Cpath d='M112.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='114' cy='16' rx='3.2' ry='4.6' fill='%237cc4ff'/%3E%3Ccircle cx='146' cy='16' r='8' fill='%23ff5d6c' opacity='.35'/%3E%3Cpath d='M144.2 10h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='146' cy='17' rx='3.2' ry='4.6' fill='%23ff5d6c'/%3E%3Ccircle cx='176' cy='15' r='8' fill='%23ffd37a' opacity='.35'/%3E%3Cpath d='M174.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='176' cy='16' rx='3.2' ry='4.6' fill='%23ffd37a'/%3E%3Ccircle cx='208' cy='15' r='8' fill='%2358d68d' opacity='.35'/%3E%3Cpath d='M206.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='208' cy='16' rx='3.2' ry='4.6' fill='%2358d68d'/%3E%3C/svg%3E");--gorro:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 38'%3E%3Cpath d='M7 28C8 12 18 3 30 4c8 .6 13 7 14 16-4-5-7-6-9-5l5 13z' fill='%23d22f43'/%3E%3Cpath d='M30 4c8 .6 13 7 14 16-4-5-7-6-9-5z' fill='%23a41f31'/%3E%3Crect x='3' y='26' width='41' height='9' rx='4.500' fill='%23fff'/%3E%3Ccircle cx='44' cy='22' r='5' fill='%23fff'/%3E%3C/svg%3E");--monte:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='16'%3E%3Cpath d='M0 5C14 1 26 1 40 4S70 0 88 2s26 4 44 1 34-2 50 1 38-1 58 1V9c-8 0-9 5-16 5s-9-4-18-4-12 3-20 3-12-4-22-4-13 6-22 6-12-5-22-5-14 2-24 2-12-3-20-3-11 5-20 5-12-4-18-5S8 9 0 9z' fill='%23fff'/%3E%3Cpath d='M0 9c8 0 14-1 20 0s9 5 18 5 12-5 20-5 10 3 20 3 14-2 24-2 13 5 22 5 12-6 22-6 14 4 22 4 11-3 20-3 11 4 18 4 8-5 16-5' transform='translate(0 -1)' fill='none' stroke='%23b9cdea' stroke-width='1.4'/%3E%3C/svg%3E");--nr:#c8283c;--ng:#1d7a49;--no:#ffd37a}
 .natal #ing stop:nth-child(1){stop-color:#ff5d6c}.natal #ing stop:nth-child(2){stop-color:#ffd37a}.natal #ing stop:nth-child(3){stop-color:#58d68d}
@@ -728,8 +728,8 @@ main [hidden]{display:none!important}
 @media(max-width:760px){.nat{padding:196px 18px 20px;min-height:0}.nat .cena svg{bottom:auto;top:0;height:216px;min-height:0;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}}
 </style>
 <script>
-/* tema de Natal: de agora até 6 de janeiro; o botão no rodapé desliga e liga */
-(()=>{let q=null;try{q=localStorage.getItem('ls-natal')}catch(_){}window.NATEPOCA=Date.now()<+new Date(2027,0,7);window.NATAL=window.NATEPOCA&&q!=='0';document.documentElement.classList.toggle('natal',window.NATAL)})();
+/* tema de Natal: desligado em 1/1/2027. Para ligar de novo: window.NATEPOCA=Date.now()<+new Date(2028,0,7); o botão no rodapé volta junto */
+(()=>{let q=null;try{q=localStorage.getItem('ls-natal')}catch(_){}window.NATEPOCA=false;window.NATAL=window.NATEPOCA&&q!=='0';document.documentElement.classList.toggle('natal',window.NATAL)})();
 </script>
 <canvas id="sky" aria-hidden="true"></canvas><div id="dim" aria-hidden="true"></div><div class="neve" aria-hidden="true"><i></i><i></i></div>
 <div id="intro" aria-hidden="true" data-noi18n>
