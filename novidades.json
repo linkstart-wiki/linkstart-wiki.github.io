@@ -1,33 +1,36 @@
-{"id":"c727d210a08f","em":"2027-01-01T03:36:12Z",
+{"id":"cca129effee9","em":"2027-01-01T05:08:26Z",
   "en": {
-    "titulo": "The wiki ranking now shows the top 10",
+    "titulo": "Black Iron Dungeon: everything from the trailer",
     "itens": [
-      "🏆 **Top 10:** the ranking shows the 10 people with the most time on the wiki. Every hour is worth 1 level",
-      "✅ **No need to ask:** sign in to your account and you're in. If you're below 10th, only you see your position",
-      "👤 **Don't want to show up?** Tap \"Leave the ranking\" in My account. In the top 10, everyone sees your name, picture and time"
+      "🏰 **The dungeon:** under Floor 1, for you and up to 3 friends. It has 4 layers, and if you die your run is over",
+      "🌊 **Layers:** one floods and has a safe room with buffs, one has the Fallen Knight and the forge, and one turns the lights off while something hunts you",
+      "⚔️ **Also new:** max level 50, the scythe, crouching and sliding. We list the enemies seen so far and what is still a guess",
+      "📅 **When:** January 2, 23:00 UTC (6 PM in New York)"
     ]
   },
   "es": {
-    "titulo": "El ranking de la wiki ahora muestra el top 10",
+    "titulo": "Black Iron Dungeon: todo lo del tráiler",
     "itens": [
-      "🏆 **Top 10:** el ranking muestra a las 10 personas con más tiempo en la wiki. Cada hora vale 1 nivel",
-      "✅ **Sin pedirlo:** entra en tu cuenta y ya participas. Si estás por debajo del 10.º, solo tú ves tu posición",
-      "👤 **¿No quieres aparecer?** Toca \"Salir del ranking\" en Mi cuenta. En el top 10, todos ven tu nombre, tu foto y tu tiempo"
+      "🏰 **La mazmorra:** debajo del Piso 1, para ti y hasta 3 amigos. Tiene 4 capas, y si mueres termina el intento",
+      "🌊 **Capas:** una se inunda y tiene una sala segura con buffs, una tiene al Fallen Knight y la forja, y una apaga las luces mientras algo te caza",
+      "⚔️ **También nuevo:** nivel máximo 50, la guadaña, agacharse y deslizarse. Ponemos los enemigos vistos hasta ahora y lo que todavía es una suposición",
+      "📅 **Cuándo:** 2 de enero, 23:00 UTC (20:00 en Buenos Aires)"
     ]
   },
   "pt": {
-    "titulo": "O ranking da wiki agora mostra o top 10",
+    "titulo": "Black Iron Dungeon: tudo o que o trailer mostrou",
     "itens": [
-      "🏆 **Top 10:** o ranking mostra as 10 pessoas com mais tempo na wiki. Cada hora vale 1 nível",
-      "✅ **Sem precisar pedir:** entre na sua conta e você já participa. Abaixo do 10º, só você vê a sua posição",
-      "👤 **Não quer aparecer?** Toque em \"Sair do ranking\" em Minha conta. No top 10, todos veem o seu nome, a sua foto e o seu tempo"
+      "🏰 **A masmorra:** embaixo do Andar 1, para você e até 3 amigos. São 4 camadas, e se você morrer a tentativa acaba",
+      "🌊 **Camadas:** uma alaga e tem uma sala segura com buffs, uma tem o Fallen Knight e a forja, e uma apaga as luzes enquanto algo caça você",
+      "⚔️ **Também é novo:** nível máximo 50, a foice, agachar e deslizar. Listamos os inimigos já vistos e o que ainda é palpite",
+      "📅 **Quando:** 2 de janeiro, às 20h em Brasília"
     ]
   },
   "botoes": [
     [
-      "🏆",
-      "Ranking",
-      "account"
+      "🏰",
+      "Black Iron Dungeon",
+      "mechanics"
     ]
   ]
 }
