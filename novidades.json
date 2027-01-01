@@ -1,30 +1,33 @@
-{"id":"4928f0779aa2","em":"2027-01-01T02:38:31Z",
+{"id":"c727d210a08f","em":"2027-01-01T03:36:12Z",
   "en": {
-    "titulo": "The CHRISTMAS code has expired",
+    "titulo": "The wiki ranking now shows the top 10",
     "itens": [
-      "🎁 **CHRISTMAS:** it no longer works. We moved it to the expired codes",
-      "✅ **Still active:** SKILLTREE (5 Race Rerolls and 1 stat reset) and RELEASE (3 Race Rerolls)"
+      "🏆 **Top 10:** the ranking shows the 10 people with the most time on the wiki. Every hour is worth 1 level",
+      "✅ **No need to ask:** sign in to your account and you're in. If you're below 10th, only you see your position",
+      "👤 **Don't want to show up?** Tap \"Leave the ranking\" in My account. In the top 10, everyone sees your name, picture and time"
     ]
   },
   "es": {
-    "titulo": "El código CHRISTMAS expiró",
+    "titulo": "El ranking de la wiki ahora muestra el top 10",
     "itens": [
-      "🎁 **CHRISTMAS:** ya no funciona. Lo pasamos a los códigos expirados",
-      "✅ **Siguen activos:** SKILLTREE (5 Race Rerolls y 1 reinicio de atributos) y RELEASE (3 Race Rerolls)"
+      "🏆 **Top 10:** el ranking muestra a las 10 personas con más tiempo en la wiki. Cada hora vale 1 nivel",
+      "✅ **Sin pedirlo:** entra en tu cuenta y ya participas. Si estás por debajo del 10.º, solo tú ves tu posición",
+      "👤 **¿No quieres aparecer?** Toca \"Salir del ranking\" en Mi cuenta. En el top 10, todos ven tu nombre, tu foto y tu tiempo"
     ]
   },
   "pt": {
-    "titulo": "O código CHRISTMAS expirou",
+    "titulo": "O ranking da wiki agora mostra o top 10",
     "itens": [
-      "🎁 **CHRISTMAS:** não funciona mais. Ele foi para os códigos expirados",
-      "✅ **Ainda ativos:** SKILLTREE (5 Race Rerolls e 1 reset de atributos) e RELEASE (3 Race Rerolls)"
+      "🏆 **Top 10:** o ranking mostra as 10 pessoas com mais tempo na wiki. Cada hora vale 1 nível",
+      "✅ **Sem precisar pedir:** entre na sua conta e você já participa. Abaixo do 10º, só você vê a sua posição",
+      "👤 **Não quer aparecer?** Toque em \"Sair do ranking\" em Minha conta. No top 10, todos veem o seu nome, a sua foto e o seu tempo"
     ]
   },
   "botoes": [
     [
-      "🎁",
-      "Codes",
-      "codes"
+      "🏆",
+      "Ranking",
+      "account"
     ]
   ]
 }

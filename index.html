@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="Baal's Oath">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="de03a6f7ab30">
+<meta name="versao" content="26cdfd9a0aa9">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -125,7 +125,7 @@ button{font-family:inherit}
 .rkl{list-style:none!important;margin:0 0 12px!important;padding:0!important;display:grid;gap:6px}
 .rkl li{display:flex;align-items:center;gap:10px;margin:0!important;padding:8px 12px!important;border-radius:10px;background:var(--s2)}
 .rkl li::before{display:none!important}
-.rkl li.eu{outline:2px solid var(--acc)}
+.rkl li.eu{outline:2px solid var(--acc)}.rkl li.abx{margin-top:10px!important}
 .rkl .ctav{width:32px;height:32px;font-size:14px}
 .rkl b{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.25}
 .rkp{flex:none;width:24px;text-align:center;font:700 15px "Saira",sans-serif;color:var(--mut)}
@@ -1789,22 +1789,22 @@ main>.anv{width:auto;margin:12px 0 0}main>.anv p{max-width:none}.natal main>.anv
 <section class="sec win" id="conta" data-g="guia">
  <div class="wh"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-4.5 4-7 8-7s7.4 2.5 8 7"/></svg></span><h2>Minha conta</h2><span class="sub">Suas builds, sua lista de farm e seus envios em um lugar só.</span></div>
  <div class="ctg">
-  <div class="card" id="ctout"><h3>Entrar na wiki</h3><p>Com uma conta, suas builds e sua lista de farm aparecem em qualquer aparelho, e você envia itens para a Comunidade direto pelo site.</p><div class="ctbs" id="ctbs"></div><p class="mut" id="ctsafe">A wiki nunca vê a sua senha: quem confere é o serviço que você escolher.</p></div>
+  <div class="card" id="ctout"><h3>Entrar na wiki</h3><p>Com uma conta, suas builds e sua lista de farm aparecem em qualquer aparelho, e você envia itens para a Comunidade direto pelo site.</p><div class="ctbs" id="ctbs"></div><p class="mut" id="ctsafe">A wiki nunca vê a sua senha: quem confere é o serviço que você escolher. Quem entra participa do ranking: se você ficar entre os 10 primeiros, todos veem o seu nome, a sua foto e o seu tempo na wiki. Dá para sair quando quiser.</p></div>
   <div class="card" id="ctinn" hidden><div class="ctme" id="ctme"></div><p class="ctst off" id="ctst" role="status"></p><div class="cact"><button type="button" class="btn sm o" id="ctry" hidden>Tentar de novo</button><button type="button" class="btn sm" id="ctsair">Sair</button><button type="button" class="btn sm no" id="ctdel">Apagar minha conta</button></div><details class="ctcd" id="ctcd" hidden><summary>Código da conta</summary><p class="mut">Só serve para o dono da wiki dar acesso de administrador a você. Não é senha.</p><div><code id="ctid" data-noi18n></code><button type="button" class="btn sm" id="ctcp">Copiar código</button></div></details></div>
    <div class="card" id="ctadm" hidden><h3><span>Painel do administrador</span> <span class="cnum" id="ctpn">0</span></h3><p>Aqui você aprova, corrige, recusa e apaga os itens que as pessoas enviam.</p><a class="btn sm o" href="#comunidade">Abrir o painel</a></div>
-  <div class="card" id="rank" hidden><h3>Ranking da wiki</h3><p class="mut">Cada hora com a wiki aberta vale 1 nível. Só aparece quem pede.</p><ol class="rkl" id="rkl"></ol><p class="empty" id="rk0" hidden>Ninguém entrou no ranking ainda. Seja o primeiro!</p><button type="button" class="btn sm o" id="rkb" hidden>Aparecer no ranking</button><p class="mut" id="rkin">Entre na sua conta para aparecer no ranking.</p></div>
+  <div class="card" id="rank" hidden><h3>Ranking da wiki</h3><p class="mut">Os 10 com mais tempo na wiki. Cada hora com ela aberta vale 1 nível.</p><ol class="rkl" id="rkl"></ol><p class="empty" id="rk0" hidden>Ninguém entrou no ranking ainda. Seja o primeiro!</p><button type="button" class="btn sm o" id="rkb" hidden>Aparecer no ranking</button><p class="mut" id="rkin">Entre na sua conta e você já participa do ranking.</p></div>
   <div class="card"><h3>Minhas builds</h3><ul class="mbl" id="ctmb"></ul><a class="btn sm o" href="#calc">Abrir a calculadora</a></div>
   <div class="card" id="ctmy" hidden><h3>Meus envios</h3><ul class="mbl" id="ctmyl"></ul></div>
-  <div class="card"><h3>O que a wiki guarda</h3><ul><li>Suas builds salvas, sua lista de farm e seu tempo na wiki. Só você vê.</li><li>Se você entrar no ranking, todos veem o seu nome, a sua foto e o seu tempo na wiki. Dá para sair quando quiser.</li><li>Os itens que você envia para a Comunidade. O nick só aparece se você escrever.</li><li data-fora>No login com Discord, Google ou Roblox: o nome, a foto e o e-mail que o serviço informa, só para reconhecer você.</li></ul><p class="mut" data-fora>Sem login, tudo fica só neste navegador. Você pode apagar a conta quando quiser: builds, lista e pedidos somem na hora. Itens já aprovados continuam na wiki, sem o seu nick.</p></div>
+  <div class="card"><h3>O que a wiki guarda</h3><ul><li>Suas builds salvas e sua lista de farm. Só você vê.</li><li>Seu tempo na wiki. Com conta, ele vale para o ranking: se você ficar entre os 10 primeiros, todos veem o seu nome, a sua foto e esse tempo. Dá para sair quando quiser.</li><li>Os itens que você envia para a Comunidade. O nick só aparece se você escrever.</li><li data-fora>No login com Discord, Google ou Roblox: o nome, a foto e o e-mail que o serviço informa. O e-mail não aparece no site.</li></ul><p class="mut" data-fora>Sem login, tudo fica só neste navegador. Você pode apagar a conta quando quiser: builds, lista e pedidos somem na hora. Itens já aprovados continuam na wiki, sem o seu nick.</p></div>
  </div>
 </section>
 
 <section class="sec win" id="privacidade" data-g="guia">
  <div class="wh"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M12 10v4M12 8v.01"/></svg></span><h2>Privacidade</h2><span class="sub">O que a wiki guarda, para que serve e como apagar.</span></div>
- <p class="mut" style="margin:0 0 12px">Atualizada em 19 de dezembro de 2026.</p>
+ <p class="mut" style="margin:0 0 12px">Atualizada em 1 de janeiro de 2027.</p>
  <div class="ctg">
   <div class="card"><h3>Sem conta</h3><ul><li>Suas builds, sua lista de farm, o idioma e o seu tempo na wiki ficam só neste navegador.</li><li>Para apagar, limpe os dados do site no navegador.</li></ul></div>
-  <div class="card"><h3>Com conta</h3><ul><li>O serviço que você usa para entrar informa o seu nome, a sua foto e o seu e-mail. Servem só para reconhecer você.</li><li>Suas builds, sua lista de farm e o seu tempo na wiki vão junto, para abrir em outro aparelho.</li><li>O seu nome e a sua foto só aparecem no ranking se você entrar nele.</li></ul><p class="mut">Para apagar tudo, vá em <a href="#conta">Minha conta</a> e toque em Apagar minha conta. Itens já aprovados na Comunidade continuam, sem o seu nick.</p></div>
+  <div class="card"><h3>Com conta</h3><ul><li>O serviço que você usa para entrar informa o seu nome, a sua foto e o seu e-mail. Servem para reconhecer você. O nome e a foto também podem aparecer no ranking; o e-mail, não.</li><li>Suas builds, sua lista de farm e o seu tempo na wiki vão junto, para abrir em outro aparelho.</li><li>Quem entra na conta participa do ranking. Se você ficar entre os 10 primeiros, todos veem o seu nome, a sua foto e o seu tempo na wiki. Para não aparecer, toque em Sair do ranking, em Minha conta.</li></ul><p class="mut">Para apagar tudo, vá em <a href="#conta">Minha conta</a> e toque em Apagar minha conta. Itens já aprovados na Comunidade continuam, sem o seu nick.</p></div>
   <div class="card"><h3>Itens que você envia</h3><p>O que você manda para a Comunidade fica guardado e, se for aprovado, todos podem ver: texto, foto e o nick, se você escrever.</p></div>
   <div class="card"><h3>Quem está online</h3><p>A página manda um código sorteado para contar quantas pessoas estão com a wiki aberta. Ele não tem o seu nome nem a sua conta.</p></div>
   <div class="card"><h3>Serviços que a wiki usa</h3><ul><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Pages</a>: <span>guarda e mostra o site</span></li><li><a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a>: <span>contas, builds e envios</span></li><li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Fonts</a>: <span>as letras do site</span></li></ul><p class="mut">Como em qualquer site, esses serviços recebem o seu endereço IP quando a página abre.</p></div>
@@ -4471,7 +4471,7 @@ new MutationObserver(()=>{QL=null}).observe(document.documentElement,{attributes
 
 /* mensagem do sistema */
 const toast=$('toast');let tt;
-const say=t=>{$('toastp').textContent=t;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2400)};
+const say=(t,ms)=>{$('toastp').textContent=t;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),ms||2400)};
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-hair]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.hair);say('ID copiado. Cole no jogo.')}catch(_){say('Não deu para copiar. Abra no Roblox e copie o número do link.')}});
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-code]');if(!b)return;const c=b.dataset.code;try{await navigator.clipboard.writeText(c);say(`Código ${c} copiado. Cole no jogo.`)}catch(_){say(`Não deu para copiar. Digite ${c} no jogo.`)}});
 $('up').addEventListener('click',()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'}));
@@ -4903,17 +4903,18 @@ async function cSite(){if(CT.k==='claude')return;
  try{COMM=[...(await g(`/rest/v1/itens?select=${CCOL},tem_foto&estado=eq.ok&order=criado.desc&limit=150`)).map(cIn).filter(o=>o.nome),...fix];renderCo()}catch(_){COMM=fix;renderCo();if(!fix.length)$('colist').innerHTML='<p class="empty">Não deu para carregar os itens da comunidade.</p>'}
  if(cown)try{SUG=[{uid:'',items:(await sbA(`/rest/v1/itens?select=${CCOL},foto&estado=eq.novo&order=criado.asc&limit=60`)).map(o=>({...cDe(o),id:String(o.id),st:'novo'}))}];renderPend()}catch(_){}
  cMine()}
-/* ---- ranking: 1 nível por hora com a wiki aberta. Só entra quem pede (contas.no_ranking, banco.sql) ---- */
+/* ---- ranking: 1 nível por hora com a wiki aberta. Mostra o top 10 e, para quem está na conta, a linha da própria pessoa. Quem entra na conta participa sozinho, com aviso; quem sai (contas.saiu_ranking) não volta sem pedir. SQL em banco.sql ---- */
 let rkEu=null,rkT=0,rkL=[];
 function rkShow(){const me=CT.u&&CT.k==='sb';
- $('rkl').innerHTML=rkL.map((o,i)=>{const s=hsval(o.segundos),h=Math.floor(s/3600),eu=o.eu===true;return`<li${eu?' class="eu"':''}><span class="rkp" data-noi18n>${i+1}</span>${ctFace({n:o.nome,f:/^https:\/\/cdn\.discordapp\.com\//.test(o.foto||'')?o.foto:''})}<b data-noi18n>${esc(o.nome)}</b><span class="rkv" data-noi18n>Lv. ${h+1}</span><small data-noi18n>${h?h+' h ':''}${Math.floor(s/60)%60} min</small></li>`}).join('');
+ $('rkl').innerHTML=rkL.map((o,i)=>{const s=hsval(o.segundos),h=Math.floor(s/3600),eu=o.eu===true,n=+o.pos||i+1;return`<li${eu?` class="eu${n>10?' abx':''}"`:''}><span class="rkp" data-noi18n>${n}</span>${ctFace({n:o.nome,f:/^https:\/\/cdn\.discordapp\.com\//.test(o.foto||'')?o.foto:''})}<b data-noi18n>${esc(o.nome)}</b><span class="rkv" data-noi18n>Lv. ${h+1}</span><small data-noi18n>${h?h+' h ':''}${Math.floor(s/60)%60} min</small></li>`}).join('');
  $('rk0').hidden=rkL.length>0;$('rkin').hidden=!!me;$('rkb').hidden=!(me&&rkEu!==null);$('rkb').textContent=rkEu?'Sair do ranking':'Aparecer no ranking'}
 async function rkLoad(f){if(!sbOn||CT.k==='claude'){$('rank').hidden=true;return}if(!f&&Date.now()-rkT<60000)return;rkT=Date.now();
- try{const l=await (CT.u&&CT.k==='sb'?sbA:sbF)('/rest/v1/rpc/ranking_nivel',{m:'POST',body:{}});rkL=Array.isArray(l)?l.filter(o=>o&&typeof o.nome==='string'):[];$('rank').hidden=false;rkShow()}catch(_){$('rank').hidden=true}}
-async function rkMeu(){rkEu=null;if(CT.u&&CT.k==='sb')try{const r=await sbA('/rest/v1/contas?select=no_ranking');rkEu=!!(r&&r[0]&&r[0].no_ranking)}catch(_){}rkShow()}
+ try{const l=await (CT.u&&CT.k==='sb'?sbA:sbF)('/rest/v1/rpc/ranking_nivel',{m:'POST',body:{}});rkL=Array.isArray(l)?l.filter((o,i)=>o&&typeof o.nome==='string'&&(i<10||o.eu===true)):[];$('rank').hidden=false;rkShow()}catch(_){$('rank').hidden=true}}
+const rkPoe=v=>sbA('/rest/v1/contas?on_conflict=dono',{m:'POST',body:{dono:CT.u.id,no_ranking:v,saiu_ranking:!v},pref:'resolution=merge-duplicates,return=minimal'});
+async function rkMeu(){rkEu=null;let n=!!rkT;const id=CT.u&&CT.k==='sb'?CT.u.id:'',eu=()=>CT.u&&CT.u.id===id;if(id)try{const r=await sbA('/rest/v1/contas?select=no_ranking,saiu_ranking'),c=r&&r[0];if(!eu())return;rkEu=!!(c&&c.no_ranking);if(c&&!c.no_ranking&&!c.saiu_ranking){await hsConta();if(!eu())return;await rkPoe(true);if(!eu())return;rkEu=n=true;say('Você já está no ranking da wiki. Para sair, vá em Minha conta.',7000)}if(n)await rkLoad(1)}catch(_){}rkShow()}
 $('rkb').addEventListener('click',async e=>{const b=e.currentTarget;if(!CT.u||CT.k!=='sb'||rkEu===null)return;b.disabled=true;
- try{await hsConta();await sbA('/rest/v1/contas?on_conflict=dono',{m:'POST',body:{dono:CT.u.id,no_ranking:!rkEu},pref:'resolution=merge-duplicates,return=minimal'});rkEu=!rkEu;say(rkEu?'Você entrou no ranking.':'Você saiu do ranking.');await rkLoad(1)}catch(_){say('Não deu para mudar agora. Tente de novo.')}b.disabled=false;rkShow()});
-async function ctOn(){renderCt();ctPull();if(CT.k!=='sb')return;try{CT.adm=await sbA('/rest/v1/rpc/sou_admin',{m:'POST',body:{}})===true}catch(_){}renderCt();cSite();rkMeu()}
+ try{await hsConta();await rkPoe(!rkEu);rkEu=!rkEu;say(rkEu?'Você entrou no ranking.':'Você saiu do ranking.');await rkLoad(1)}catch(_){say('Não deu para mudar agora. Tente de novo.')}b.disabled=false;rkShow()});
+async function ctOn(){renderCt();const lido=ctPull();if(CT.k!=='sb')return;try{CT.adm=await sbA('/rest/v1/rpc/sou_admin',{m:'POST',body:{}})===true}catch(_){}renderCt();cSite();await lido;rkMeu()}
 async function ctClaude(db,id){if(!db||!id)return;CT.k='claude';const ref=db.doc('data/users/'+id+'/conta');CT.u={id,n:'Claude account',f:''};
  CT.get=async()=>{const s=await ref.get();if(!s.exists){if(s.metadata&&s.metadata.fromCache)throw 0;return null}return s.data().d||null};CT.put=p=>ref.set({d:p});ctOn()}
 async function ctSite(){
@@ -4943,7 +4944,7 @@ renderMb();renderCt();hsMostra();shShow();if(SH0)shLoad(SH0);
 })();
 }
 </script>
-<script src="idiomas.js?v=5478248f"></script>
+<script src="idiomas.js?v=7f874efb"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
