@@ -1,36 +1,33 @@
-{"id":"cca129effee9","em":"2027-01-01T05:08:26Z",
+{"id":"4a97f2b04512","em":"2027-01-02T07:42:30Z",
   "en": {
-    "titulo": "Black Iron Dungeon: everything from the trailer",
+    "titulo": "Where to train proficiency, and the Divine Stone",
     "itens": [
-      "🏰 **The dungeon:** under Floor 1, for you and up to 3 friends. It has 4 layers, and if you die your run is over",
-      "🌊 **Layers:** one floods and has a safe room with buffs, one has the Fallen Knight and the forge, and one turns the lights off while something hunts you",
-      "⚔️ **Also new:** max level 50, the scythe, crouching and sliding. We list the enemies seen so far and what is still a guess",
-      "📅 **When:** January 2, 23:00 UTC (6 PM in New York)"
+      "⚔️ **Proficiency:** three spots to train, one on Floor 1 and two on Floor 3. The fastest gives 30 to 45 levels per lap, according to Epfest's video",
+      "💎 **Divine Stone:** it's no longer in Illfang's drops in the in-game Bestiary. We also redid his rare drop table",
+      "🐌 **Floor 3 labyrinth:** the wiki now says which room has the Amber Slug, the Resin Moth and the Mistwood Squirrel",
+      "🏰 **Tonight:** the Black Iron Dungeon opens at 23:00 UTC (6 PM in New York)"
     ]
   },
   "es": {
-    "titulo": "Black Iron Dungeon: todo lo del tráiler",
+    "titulo": "Dónde entrenar la competencia, y la Divine Stone",
     "itens": [
-      "🏰 **La mazmorra:** debajo del Piso 1, para ti y hasta 3 amigos. Tiene 4 capas, y si mueres termina el intento",
-      "🌊 **Capas:** una se inunda y tiene una sala segura con buffs, una tiene al Fallen Knight y la forja, y una apaga las luces mientras algo te caza",
-      "⚔️ **También nuevo:** nivel máximo 50, la guadaña, agacharse y deslizarse. Ponemos los enemigos vistos hasta ahora y lo que todavía es una suposición",
-      "📅 **Cuándo:** 2 de enero, 23:00 UTC (20:00 en Buenos Aires)"
+      "⚔️ **Competencia:** tres lugares para entrenar, uno en el Piso 1 y dos en el Piso 3. El más rápido da de 30 a 45 niveles por vuelta, según el video de Epfest",
+      "💎 **Divine Stone:** ya no está en los drops de Illfang en el Bestiario del juego. También rehicimos su tabla de drops raros",
+      "🐌 **Laberinto del Piso 3:** la wiki ahora dice en qué sala están el Amber Slug, la Resin Moth y el Mistwood Squirrel",
+      "🏰 **Esta noche:** la Black Iron Dungeon abre a las 23:00 UTC (20:00 en Buenos Aires)"
     ]
   },
   "pt": {
-    "titulo": "Black Iron Dungeon: tudo o que o trailer mostrou",
+    "titulo": "Onde treinar proficiência, e a Divine Stone",
     "itens": [
-      "🏰 **A masmorra:** embaixo do Andar 1, para você e até 3 amigos. São 4 camadas, e se você morrer a tentativa acaba",
-      "🌊 **Camadas:** uma alaga e tem uma sala segura com buffs, uma tem o Fallen Knight e a forja, e uma apaga as luzes enquanto algo caça você",
-      "⚔️ **Também é novo:** nível máximo 50, a foice, agachar e deslizar. Listamos os inimigos já vistos e o que ainda é palpite",
-      "📅 **Quando:** 2 de janeiro, às 20h em Brasília"
+      "⚔️ **Proficiência:** três lugares para treinar, um no Andar 1 e dois no Andar 3. O mais rápido dá de 30 a 45 níveis por volta, segundo o vídeo do Epfest",
+      "💎 **Divine Stone:** ela não está mais nos drops do Illfang no Bestiário do jogo. Refizemos também a tabela de drops raros dele",
+      "🐌 **Labirinto do Andar 3:** a wiki agora diz em que sala ficam o Amber Slug, a Resin Moth e o Mistwood Squirrel",
+      "🏰 **Hoje à noite:** a Black Iron Dungeon abre às 20h em Brasília"
     ]
   },
   "botoes": [
-    [
-      "🏰",
-      "Black Iron Dungeon",
-      "mechanics"
-    ]
+    ["⚔️", "Mechanics", "mechanics"],
+    ["🐌", "Bestiary", "bestiary"]
   ]
 }
