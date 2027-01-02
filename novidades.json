@@ -1,33 +1,36 @@
-{"id":"4a97f2b04512","em":"2027-01-02T07:42:30Z",
+{"id":"8a7b893a3ba8","em":"2027-01-02T18:28:50Z",
   "en": {
-    "titulo": "Where to train proficiency, and the Divine Stone",
+    "titulo": "Normal mode or permadeath: you choose",
     "itens": [
-      "⚔️ **Proficiency:** three spots to train, one on Floor 1 and two on Floor 3. The fastest gives 30 to 45 levels per lap, according to Epfest's video",
-      "💎 **Divine Stone:** it's no longer in Illfang's drops in the in-game Bestiary. We also redid his rare drop table",
-      "🐌 **Floor 3 labyrinth:** the wiki now says which room has the Amber Slug, the Resin Moth and the Mistwood Squirrel",
-      "🏰 **Tonight:** the Black Iron Dungeon opens at 23:00 UTC (6 PM in New York)"
+      "🔵 **Normal mode:** infinite lives and your character can't be wiped. EXP and drops stay the same, and you can't find or use Cardinal Hearts",
+      "🔴 **Permadeath:** 3 lives, with 2x EXP, +50% drop rate and 2x Data if you get wiped. Dying to a boss or another permadeath player takes a life",
+      "📋 **On the wiki:** both modes side by side on the Lives page, and what we still don't know",
+      "🏰 **Black Iron Dungeon:** one more enemy from the official video, the Bone Soldier, Lv. 40",
+      "⏰ The choice and the dungeon arrive on January 2 at 23:00 UTC (6 PM in New York). Everything comes from the game's official TikTok"
     ]
   },
   "es": {
-    "titulo": "Dónde entrenar la competencia, y la Divine Stone",
+    "titulo": "Modo normal o permadeath: tú eliges",
     "itens": [
-      "⚔️ **Competencia:** tres lugares para entrenar, uno en el Piso 1 y dos en el Piso 3. El más rápido da de 30 a 45 niveles por vuelta, según el video de Epfest",
-      "💎 **Divine Stone:** ya no está en los drops de Illfang en el Bestiario del juego. También rehicimos su tabla de drops raros",
-      "🐌 **Laberinto del Piso 3:** la wiki ahora dice en qué sala están el Amber Slug, la Resin Moth y el Mistwood Squirrel",
-      "🏰 **Esta noche:** la Black Iron Dungeon abre a las 23:00 UTC (20:00 en Buenos Aires)"
+      "🔵 **Modo normal:** vidas infinitas y tu personaje no se puede borrar. La EXP y los drops siguen igual, y no se pueden encontrar ni usar Cardinal Hearts",
+      "🔴 **Permadeath:** 3 vidas, con 2x EXP, +50% de probabilidad de drop y 2x Data si pierdes el personaje. Morir ante un jefe u otro jugador de permadeath quita una vida",
+      "📋 **En la wiki:** los dos modos lado a lado en la página Vidas, y lo que aún no sabemos",
+      "🏰 **Black Iron Dungeon:** un enemigo más del video oficial, el Bone Soldier, Lv. 40",
+      "⏰ La elección y la mazmorra llegan el 2 de enero a las 23:00 UTC (20:00 en Buenos Aires). Todo viene del TikTok oficial del juego"
     ]
   },
   "pt": {
-    "titulo": "Onde treinar proficiência, e a Divine Stone",
+    "titulo": "Modo normal ou permadeath: você escolhe",
     "itens": [
-      "⚔️ **Proficiência:** três lugares para treinar, um no Andar 1 e dois no Andar 3. O mais rápido dá de 30 a 45 níveis por volta, segundo o vídeo do Epfest",
-      "💎 **Divine Stone:** ela não está mais nos drops do Illfang no Bestiário do jogo. Refizemos também a tabela de drops raros dele",
-      "🐌 **Labirinto do Andar 3:** a wiki agora diz em que sala ficam o Amber Slug, a Resin Moth e o Mistwood Squirrel",
-      "🏰 **Hoje à noite:** a Black Iron Dungeon abre às 20h em Brasília"
+      "🔵 **Modo normal:** vidas infinitas e o personagem não pode ser apagado. O EXP e os drops continuam iguais, e não dá para achar nem usar Cardinal Heart",
+      "🔴 **Permadeath:** 3 vidas, com 2x EXP, +50% de chance de drop e 2x Data se perder o personagem. Morrer para um chefe ou outro jogador de permadeath tira uma vida",
+      "📋 **Na wiki:** os dois modos lado a lado na página Vidas, e o que ainda não sabemos",
+      "🏰 **Black Iron Dungeon:** mais um inimigo do vídeo oficial, o Bone Soldier, Lv. 40",
+      "⏰ A escolha e a dungeon chegam em 2 de janeiro, às 20h em Brasília. Tudo vem do TikTok oficial do jogo"
     ]
   },
   "botoes": [
-    ["⚔️", "Mechanics", "mechanics"],
-    ["🐌", "Bestiary", "bestiary"]
+    ["🔴", "Lives", "lives"],
+    ["🏰", "Mechanics", "mechanics"]
   ]
 }
