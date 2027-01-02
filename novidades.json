@@ -1,36 +1,47 @@
-{"id":"8a7b893a3ba8","em":"2027-01-02T18:28:50Z",
+{"id":"d67117cc9738","em":"2027-01-02T20:34:48Z",
   "en": {
-    "titulo": "Normal mode or permadeath: you choose",
+    "titulo": "The calculator is now a full Builder",
     "itens": [
-      "🔵 **Normal mode:** infinite lives and your character can't be wiped. EXP and drops stay the same, and you can't find or use Cardinal Hearts",
-      "🔴 **Permadeath:** 3 lives, with 2x EXP, +50% drop rate and 2x Data if you get wiped. Dying to a boss or another permadeath player takes a life",
-      "📋 **On the wiki:** both modes side by side on the Lives page, and what we still don't know",
-      "🏰 **Black Iron Dungeon:** one more enemy from the official video, the Bone Soldier, Lv. 40",
-      "⏰ The choice and the dungeon arrive on January 2 at 23:00 UTC (6 PM in New York). Everything comes from the game's official TikTok"
+      "🛠️ **Whole build in one place:** stats, memories, sword skills, weapon, gear and a summary, each in its own tab",
+      "🧠 **Memories and sword skills:** tap to add or remove. It counts strain and Skill Points, and a skill brings the path to it",
+      "🔎 **Wiki on the side:** search any item, memory or skill and put it in the build without leaving the page",
+      "✅ **Progress:** where to get each thing in your build, with a mark for what you already have",
+      "💾 **Undo, save and share:** name your build, write a description and send the link. Old builds and old links still work",
+      "🎲 No ideas? Start from a Meta Build or roll a random one"
     ]
   },
   "es": {
-    "titulo": "Modo normal o permadeath: tú eliges",
+    "titulo": "La calculadora ahora es un Builder completo",
     "itens": [
-      "🔵 **Modo normal:** vidas infinitas y tu personaje no se puede borrar. La EXP y los drops siguen igual, y no se pueden encontrar ni usar Cardinal Hearts",
-      "🔴 **Permadeath:** 3 vidas, con 2x EXP, +50% de probabilidad de drop y 2x Data si pierdes el personaje. Morir ante un jefe u otro jugador de permadeath quita una vida",
-      "📋 **En la wiki:** los dos modos lado a lado en la página Vidas, y lo que aún no sabemos",
-      "🏰 **Black Iron Dungeon:** un enemigo más del video oficial, el Bone Soldier, Lv. 40",
-      "⏰ La elección y la mazmorra llegan el 2 de enero a las 23:00 UTC (20:00 en Buenos Aires). Todo viene del TikTok oficial del juego"
+      "🛠️ **Toda la build en un lugar:** atributos, memorias, sword skills, arma, equipo y un resumen, cada uno en su pestaña",
+      "🧠 **Memorias y sword skills:** toca para poner o quitar. Cuenta el strain y los Skill Points, y una skill trae el camino hasta ella",
+      "🔎 **La wiki al lado:** busca cualquier objeto, memoria o skill y ponlo en la build sin salir de la página",
+      "✅ **Progreso:** dónde conseguir cada cosa de tu build, con una marca para lo que ya tienes",
+      "💾 **Deshacer, guardar y compartir:** ponle nombre, escribe una descripción y envía el enlace. Las builds y los enlaces de antes siguen funcionando",
+      "🎲 ¿Sin ideas? Empieza con una Meta Build o sortea una"
     ]
   },
   "pt": {
-    "titulo": "Modo normal ou permadeath: você escolhe",
+    "titulo": "A calculadora virou um Builder completo",
     "itens": [
-      "🔵 **Modo normal:** vidas infinitas e o personagem não pode ser apagado. O EXP e os drops continuam iguais, e não dá para achar nem usar Cardinal Heart",
-      "🔴 **Permadeath:** 3 vidas, com 2x EXP, +50% de chance de drop e 2x Data se perder o personagem. Morrer para um chefe ou outro jogador de permadeath tira uma vida",
-      "📋 **Na wiki:** os dois modos lado a lado na página Vidas, e o que ainda não sabemos",
-      "🏰 **Black Iron Dungeon:** mais um inimigo do vídeo oficial, o Bone Soldier, Lv. 40",
-      "⏰ A escolha e a dungeon chegam em 2 de janeiro, às 20h em Brasília. Tudo vem do TikTok oficial do jogo"
+      "🛠️ **A build inteira num lugar só:** atributos, memórias, sword skills, arma, equipamento e um resumo, cada um na sua aba",
+      "🧠 **Memórias e sword skills:** toque para pôr ou tirar. Ele conta o strain e os Skill Points, e a skill já traz o caminho até ela",
+      "🔎 **A wiki do lado:** busque qualquer item, memória ou skill e ponha na build sem sair da página",
+      "✅ **Progresso:** onde conseguir cada coisa da sua build, com uma marca para o que você já tem",
+      "💾 **Desfazer, salvar e compartilhar:** dê um nome, escreva uma descrição e mande o link. As builds e os links de antes continuam funcionando",
+      "🎲 Sem ideia? Comece por uma Meta Build ou sorteie uma"
     ]
   },
   "botoes": [
-    ["🔴", "Lives", "lives"],
-    ["🏰", "Mechanics", "mechanics"]
+    [
+      "🛠️",
+      "Builder",
+      "builder"
+    ],
+    [
+      "⚔️",
+      "Meta Builds",
+      "builds"
+    ]
   ]
 }
